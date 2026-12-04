@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Return after a break</title>
-<meta name="description" content="Predicting return after a 7-day break, and breaks that a single platform cannot see, using public play records from Steam and Nintendo Switch">
+<title>Will they come back? It depends on whether the game has an ending.</title>
+<meta name="description" content="73,000 real seven-day breaks on Steam and Nintendo Switch: recent play predicts return, until the game has an ending.">
 <style>
 :root{--bg:#ffffff;--ink:#191919;--muted:#666666;--rule:#e6e6e6;--accent:#257de0;--panel:#f6f7f9;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--bg:#191919;--ink:#efefef;--muted:#9c9c9c;--rule:#333333;--accent:#338ced;--panel:#222326;color-scheme:dark}}
@@ -22,6 +22,7 @@ figcaption{color:var(--muted);font-size:.9rem;margin-top:.4rem}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:1.2rem 0}
 .card{border:1px solid var(--rule);border-radius:6px;padding:12px 14px}
 .card b{display:block;font-size:1.6rem;line-height:1.3}
+.card b.story{color:#c46b2a}.card b.open{color:#1f6f8b}
 .card span{color:var(--muted);font-size:.9rem}
 .table-wrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:.93rem;margin:.8rem 0}
@@ -35,85 +36,78 @@ footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid 
 </head>
 <body>
 <main>
-<h1>Do players come back after a 7-day break?</h1>
-<p class="sub">Predicting return after a break, and checking for "invisible" breaks, using public play records from Steam and Nintendo Switch</p>
+<h1>Will they come back? It depends on whether the game has an ending.</h1>
+<p class="sub">What 73,000 real seven-day breaks on Steam and Nintendo Switch say about who returns, and why the usual stories about it don't hold up</p>
 
-<p class="lead">Whether a player returns after a 7-day break is largely decided by <b>how they have been playing that game recently</b>. Adding personal rhythm or activity in other games improved prediction by <b>less than 1%</b> on both Steam and Switch. And in about one in six weeks with no Steam activity at all, the player was playing on Switch.</p>
-
-<div class="cards">
-  <div class="card"><b>9.1% / 7.0%</b><span>Improvement from that game's history alone (Steam / Switch)</span></div>
-  <div class="card"><b>&lt; 1%</b><span>Gain from adding other information (upper bound of interval)</span></div>
-  <div class="card"><b>16.6%</b><span>Share of silent Steam weeks with play on Switch</span></div>
-</div>
+<p class="lead">Every retention team knows the rule: <b>the more someone played recently, the more likely they are to come back.</b> I tested it on the consented play logs of 2,545 Steam and 1,613 Switch players. The rule holds, until the game has an ending.</p>
 
 <figure>
-  <img src="figures/overview.png" alt="Left: a model using only that game's history improves the Brier score over a constant baseline by 9.1% on Steam and 7.0% on Switch. Right: the gains from adding personal rhythm or activity in other games all have 95% upper bounds below 1%.">
-  <figcaption>Left: improvement over a baseline that gives everyone the same probability. Right: gain from adding further information (dot = estimate, line = player-level 95% interval). Numbers match the tables below.</figcaption>
+  <img src="figures/return_by_type.png" alt="Return within 7 days by days played in the previous 28 days. In replayable games the return rate climbs from about 12% to 40% on Steam and 45% on Switch; in story games it flattens out around 25% and 30%.">
+  <figcaption>Share of 7-day breaks followed by a return to the same game within 7 days. Bands: 95% intervals from resampling players.</figcaption>
 </figure>
 
-<h2>Question and data</h2>
-<p>At the moment a player has gone 7 days without playing a game, predict whether they return to it in the next 7 days. Does information beyond that game's own history improve the prediction?</p>
-<p>The data are real play records shared with participants' consent through <a href="https://github.com/digital-wellbeing/open-play">Open Play</a>, a research project at the University of Oxford.</p>
+<div class="cards">
+  <div class="card"><b class="open">40% / 45%</b><span>Heavy players of replayable games who come back after a week away (Steam / Switch)</span></div>
+  <div class="card"><b class="story">25% / 29%</b><span>The same, for story games: the curve flattens</span></div>
+  <div class="card"><b>&lt; 1%</b><span>Prediction gain from rhythm, other games or weekly timing</span></div>
+  <div class="card"><b>1 in 6</b><span>Silent Steam weeks in which the player was on Switch</span></div>
+</div>
+
+<h2>The rule, and where it breaks</h2>
+<p>A <i>break</i> starts when a player has not touched a game for 7 days; the question is whether they return to it in the next 7. Players who had touched the game on only one day in the previous month come back about 10–12% of the time in both kinds of game. After that the two diverge. Comparing breaks only within the same title, each doubling of prior play days multiplies the odds of return by:</p>
 <div class="table-wrap"><table>
-<tr><th></th><th>Steam</th><th>Switch</th></tr>
-<tr><td>Record format</td><td>Times at which a change in cumulative playtime was observed</td><td>Actual session start and end times (Nintendo titles only)</td></tr>
-<tr><td>Breaks analyzed</td><td class="num">2,545 players, 36,429 breaks</td><td class="num">1,613 players, 36,785 breaks</td></tr>
-<tr><td>Test period</td><td>Aug–Sep 2025 (1,995 players, 15,065 breaks)</td><td>2025 (1,301 players, 10,684 breaks)</td></tr>
-<tr><td>Return rate in test period</td><td class="num">20.4%</td><td class="num">18.8%</td></tr>
+<tr><th></th><th>Story / campaign</th><th>Open-ended / replayable</th><th>Difference (log-odds slope, 95% interval)</th></tr>
+<tr><td>Steam</td><td class="num">×1.24</td><td class="num">×1.45</td><td class="num">+0.22 (0.11 to 0.30)</td></tr>
+<tr><td>Switch</td><td class="num">×1.40</td><td class="num">×1.57</td><td class="num">+0.17 (0.10 to 0.23)</td></tr>
+</table></div>
+<p>So it is not that some titles happen to attract unusual players: within one title, extra play predicts return more weakly when the game has an ending. Past a point, many heavy players of a story game are probably simply done.</p>
+
+<h2>Three intuitions that didn't survive</h2>
+<div class="table-wrap"><table>
+<tr><th>The intuition</th><th>What the data say</th></tr>
+<tr><td><b>"Players who binge right before a break have burned out."</b></td><td>It looked true at first. But on Steam, 77% of those late bursts belong to players first seen less than four weeks earlier: newcomers trying a game. Accounting for that, the effect disappears on Steam (odds ratio 1.02); on Switch a weak version survives among long-time players (0.81, interval up to 1.01). Not established.</td></tr>
+<tr><td><b>"A short first session after coming back means they're about to leave."</b></td><td>The opposite. On Switch, a first session under half the player's usual length goes with a <b>3.6-point lower</b> chance of vanishing for the next 14 days (95% interval −7.1 to −0.1). Short sessions look like routine check-ins.</td></tr>
+<tr><td><b>"Playing a story game in between is just a palate cleanser."</b></td><td>On Steam, breaks spent mostly on a story game come back 19.3% of the time, as rarely as breaks spent on a newly started live-service game (19.1%). Rotating back to a game already being played: 22.6%. No other play at all: 27.2%.</td></tr>
+</table></div>
+<p>These are associations, not effects.</p>
+
+<h2>Fancy signals don't beat the simple rule</h2>
+<figure>
+  <img src="figures/overview.png" alt="Left: a model using only the game's own history improves the Brier score over a constant baseline by 9.1% on Steam and 7.0% on Switch. Right: adding personal rhythm, activity in other games or weekly timing gains less than 1%.">
+  <figcaption>Left: improvement over a baseline that gives everyone the same probability. Right: gain from adding further information (dot = estimate, line = player-level 95% interval).</figcaption>
+</figure>
+<p>At the moment a break is confirmed, personal play rhythm, activity in other games and weekly timing each add less than 1% to a model that already knows the game's recent history, on both platforms. This is the classic recency/frequency result from customer-base analysis, reproduced on games. It survives removing story games: on replayable Steam games alone the gain is +0.59% (0.21% to 1.00%).</p>
+
+<h2>The player you can't see</h2>
+<p>Among 655 players with records on both platforms, there were 1,386 weeks (477 players) with no Steam activity at all. In <b>16.6%</b> of them (95% interval 13.5–20.2%) the player was playing on Switch that same week. Switch records cover Nintendo titles only, so the true share is probably higher. This is concurrent play, not proof of switching.</p>
+
+<h2>What it means for a live-ops team</h2>
+<div class="table-wrap"><table>
+<tr><th>Finding</th><th>Supports</th><th>Does not support</th></tr>
+<tr><td>Recent play predicts return far better in replayable games</td><td>Different win-back expectations per game type; for story games, a quiet heavy player may simply have finished</td><td>Treating every quiet heavy player as an at-risk churner</td></tr>
+<tr><td>Recency and frequency are enough for return prediction</td><td>Simple segmentation before building cross-title pipelines</td><td>Choosing who gets a notification: that needs a randomized test</td></tr>
+<tr><td>Short first sessions after return are not a warning sign</td><td>Not over-reading a quick check-in</td><td>Claims about what makes a "good" first session</td></tr>
+<tr><td>Silence on one platform is not churn</td><td>Per-person churn where identity can be linked</td><td>"They switched to the competitor"</td></tr>
 </table></div>
 
-<h2>Finding 1: most of the signal comes from recent play of that game</h2>
-<p>The same 7-day break means very different things for different players. Return rate in the Steam test period by days played in the 28 days before the break:</p>
-<div class="table-wrap"><table>
-<tr><th>Days played in previous 28 days</th><th>Cases</th><th>Return rate</th></tr>
-<tr><td>1</td><td class="num">5,087</td><td class="num">10.7%</td></tr>
-<tr><td>2–3</td><td class="num">3,875</td><td class="num">17.7%</td></tr>
-<tr><td>4–7</td><td class="num">3,287</td><td class="num">24.2%</td></tr>
-<tr><td>8 or more</td><td class="num">2,816</td><td class="num">37.0%</td></tr>
-</table></div>
-
-<h2>Finding 2: adding other information gains less than 1%</h2>
-<div class="table-wrap"><table>
-<tr><th>Added information</th><th>Gain (relative Brier improvement)</th><th>95% interval</th></tr>
-<tr><td>Steam: personal rhythm + activity in other games</td><td class="num">+0.36%</td><td class="num">−0.02% to +0.73%</td></tr>
-<tr><td>Switch: personal rhythm + activity in other games</td><td class="num">+0.20%</td><td class="num">−0.11% to +0.54%</td></tr>
-<tr><td>Switch: day-of-week × time-of-day regularity</td><td class="num">−0.03%</td><td class="num">−0.09% to +0.03%</td></tr>
-</table></div>
-<p>Switch histories are longer, so personal rhythm could be computed for 46% of training cases (6% on Steam). It still added nothing, so rhythm did not fail because it could not be computed; it carried no information beyond recent play.</p>
-
-<h2>Finding 3: silence on one platform is not necessarily churn</h2>
-<p>Among 655 players with records on both platforms, there were 1,386 windows (477 players) with no Steam activity for the next 7 days. In <b>16.6%</b> of them (95% interval 13.5–20.2%) the player played on Switch in the same 7 days. Switch records cover Nintendo titles only, so the true share of play elsewhere is probably higher. This is not a "switching rate", though.</p>
-
-<h2>Finding 4: coming back is not the same as recovering</h2>
-<p>Of 7,232 returns within 7 days on Switch, 38.5% played on only 1 day in the following 14 days, and 42.3% on 3 or more days.</p>
-
-<h2>Business implications</h2>
-<div class="table-wrap"><table>
-<tr><th>Finding</th><th>Supports</th><th>Does not support</th><th>Test next</th></tr>
-<tr><td>Most signal comes from that game's history</td><td>Little need for a new cross-title data pipeline just for return prediction. A simple segmentation by recent days played is enough</td><td>Who should get a notification (likely returners may return without one)</td><td>Randomize notifications within each segment</td></tr>
-<tr><td>Silence on one platform is not necessarily churn</td><td>Define churn per person. Expect single-platform churn rates to be inflated</td><td>"They switched to Switch"</td><td>Re-estimate churn where the same person can be identified across platforms</td></tr>
-<tr><td>Coming back is not recovering</td><td>Evaluate win-back measures by "played on 3+ days within 14 days", not "logged in"</td><td>"The measure restored the habit"</td><td>Compare the two metrics' conclusions within an experiment</td></tr>
-</table></div>
-
-<h2>Method highlights</h2>
+<h2>How it was done</h2>
 <ul>
-<li><b>Separate "no record" from "not playing"</b>: reconstruct plausibly observable periods from account linking and visibility status, and keep only cases where the span from 28 days before the break to the end of the outcome window falls inside one.</li>
-<li><b>Predict at the decision point</b>: use only information available before "7 days without play" is confirmed.</li>
-<li><b>Add information one block at a time, on the same cases</b>: that game's history → + personal rhythm → + activity volume in other games → + its composition.</li>
-<li><b>Split by time</b>: train on the past, evaluate once on a later period.</li>
-<li><b>Player-level intervals</b>: take the per-case difference in error between two models and resample by player.</li>
+<li><b>Data</b>: <a href="https://github.com/digital-wellbeing/open-play">Open Play</a> (University of Oxford), real play records shared under consent. Steam 36,429 breaks; Switch 36,785 breaks, Nintendo titles only.</li>
+<li><b>"No record" vs "not playing"</b>: Steam only records changes in cumulative playtime; only breaks inside a plausibly observable period are kept.</li>
+<li><b>No look-ahead</b>: predictions use only what was known when the break was confirmed; trained on the past, evaluated once on a later period.</li>
+<li><b>Player-level intervals</b>: repeated breaks by one player are not independent, so every interval resamples players.</li>
+<li><b>Game types</b>: each Steam title's six most-voted store tags; hand labels for the main Switch titles.</li>
 </ul>
 
 <h2>Limitations</h2>
 <ul>
-<li>Exploratory results. The Steam test period had been viewed before, and the Switch quality-check rule was aligned with the upstream definition after a first look (the pre-revision results are kept; the conclusion is the same).</li>
-<li>Switch records cover Nintendo titles only.</li>
-<li>The cross-platform comparison involves overlapping participants, not an independent sample.</li>
-<li>Participants chose to share their records for research and may not represent all players.</li>
-<li>Predictive results; they do not show causal effects.</li>
+<li>Exploratory: the prediction test period had been viewed before, and the game-type analysis tried several cuts, none pre-registered.</li>
+<li>Game types come from tags and hand labels; some titles are misclassified.</li>
+<li>Switch records cover Nintendo titles only; participants chose to share their data.</li>
+<li>Association and prediction only; nothing here shows what an intervention would cause.</li>
 </ul>
 
-<footer>Code, pre-specified protocols and aggregate results: <a href="https://github.com/Geraldine120712/openplay-pause-return">GitHub repository</a>. Data come from Open Play (CC0, with a no-re-identification clause) and are not included on this site. Generative AI was used for implementing, reviewing and documenting the code.</footer>
+<footer>Code, protocols and aggregate results: <a href="https://github.com/Geraldine120712/openplay-pause-return">GitHub repository</a>. Data come from Open Play (CC0, with a no-re-identification clause) and are not included on this site. Generative AI was used for implementing, reviewing and documenting the code.</footer>
 </main>
 </body>
 </html>
