@@ -1,0 +1,5 @@
+platform,compared_with,spearman_c14,titles_with_both_estimates,titles_listed
+Steam,fb_c14,0.8928571428571429,7,12
+Steam,player_equal_c14,0.9440559440559443,12,12
+Switch,fb_c14,0.9035714285714285,15,18
+Switch,player_equal_c14,0.9731682146542827,18,18

@@ -37,13 +37,20 @@ Each item gives the original claim, what was wrong, and what replaces it. Supers
 - **Why it moved down:** much of the gap is the obvious one (players finish story games), and the follow-up checks above weakened the type-based explanations around it.
 - **Now:** the main line is the gap between coming back and coming back to play, which matters directly for live-service operations.
 
-### Corrected in the separate audit package (not in this repository)
+### Live-service silence analyses (now in [`live_service/`](live_service/))
 
-An audit package shared privately in December 2026 (subtype dormancy boundaries, title return curves, recovery by length of silence) had further issues. They are listed here so the record is complete:
-- **Weighting.** The "player-equal" weights combined a prior-activity weight with 1 / (breaks per player), so players did not weigh equally and the activity mix moved off its target. They should have been called mixed weights.
-- **Recovery horizon.** The recovery-by-silence table counted returns after day 180 in its total and treated returns without 14 observed days as not recovered. With returns capped at day 180 and occupied bins, full recovery moves from 30.1% to 29.4%. The share of recoveries that came after 14+ days of silence moves from 55% to 52%.
-- **Labels.** The one-year return table ran before the label fixes and still counted Pokémon Scarlet/Violet and Sword/Shield as story. With revised labels, heavy-player story return within a year is about 67% rather than 72%.
-- **Rank agreement.** First-break rank correlations rested on 7 of 12 (Steam) and 15 of 18 (Switch) titles with paired estimates, not on all listed titles.
-- **Risk sets.** "At least 30 breaks at risk" is not 30 independent players, and tail points of the curves should not carry a story.
+These analyses were first shared in a private audit package. They are now in the repository, with the audit's corrections applied ([`live_service/RESULTS.md`](live_service/RESULTS.md#how-this-stage-was-revised)):
 
-The ranking of subtypes by a single "dormancy boundary" is not used as a headline result anywhere in this repository.
+- **Weighting.** The "player-equal" curves combined a prior-activity weight with 1 / (breaks per player), so players did not weigh equally. They are replaced by a pure player-equal estimand, reported beside each-break and first-break. Rank agreement with each-break *c*<sub>14</sub>: 0.94 (Steam) and 0.97 (Switch).
+- **Labels.** The one-year return table ran before the label fixes and counted Pokémon Scarlet/Violet and Sword/Shield as story. Heavy-player story return within a year moves from **72.0% to 67.4%**; the two Pokémon titles get their own row (84.8%).
+- **Rank agreement.** First-break rank correlations rest on 7 of 12 (Steam) and 15 of 18 (Switch) titles with paired estimates. The table now says so.
+- **Risk sets.** "At least 30 breaks at risk" is not 30 independent players, so players at risk are now reported. Tail points of the curves are not interpreted.
+- **Recovery by length of silence** mixed horizons and activity measures. With returns capped at day 180 and occupied bins, full recovery moves from 30.1% to 29.4%. The share of recoveries that came after 14+ days of silence moves from 55% to 52%. The analysis moved to [`reengagement/`](reengagement/).
+- **Single thresholds.** The ranking of subtypes by one "dormancy boundary" is kept as a secondary column. *c*<sub>14</sub> (silent 14 days, back within 30) is the primary measure.
+- **Earlier fixes, before the audit.** A first 60-day-window pass had too few Steam breaks at risk, and its "26–31 day" boundaries are void. A bootstrap bug dropped resamples that never crossed 50%. Dead by Daylight and the Pokémon titles were mislabelled.
+
+### Readings corrected in discussion (never published)
+
+- **Mario Kart 8 Deluxe's "long tail".** A flat chance of returning in the next 30 days is what a memoryless process gives, so it is not evidence of a heavy tail.
+- **"Win-back must happen early".** A low natural return rate after a long silence says nothing about what an intervention would achieve.
+- **Pokémon Scarlet/Violet DLC weeks.** They had 14 and 15 long-gap returns, but three weeks without a release had 16–17, so they do not show a DLC effect.

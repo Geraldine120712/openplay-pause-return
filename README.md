@@ -11,7 +11,7 @@ Live-service dashboards count returning users. In the consented play logs of Ope
 - **85% come back within half a year; 29% come back to how they played before.** Of 4,739 breaks in open-ended titles (909 players, at least 4 active days in the prior 4 weeks), 85.4% [84.0, 86.7] ended with a return before day 180. Only 29.4% [27.7, 30.9] were followed by two weeks at the player's prior frequency. With each player weighted equally, the figures are 71.8% and 20.5%.
 - **The later the return, the more often it is a single visit.** Comparing the same titles and prior activity, returns after 30–179 days are a one-day visit 47.9% of the time, against 27.8% for returns after 7–13 days (**+20.1 points [+15.9, +23.9]**). They come back to prior frequency 13.6 points less often [−17.3, −9.7].
 - **Titles differ in what happens after the return, not in getting players back.** Mario Kart 8 Deluxe and the Mario Party titles get about 90% of lapsed players back, but only 25–31% of those returns turn into play at the old frequency. Splatoon 3, Animal Crossing and Smash Bros. keep 38–42%.
-- **Two earlier headline claims are withdrawn after an independent review** ("a short first session is not a warning sign", "pre-break burnout"). Details in [REVISIONS.md](REVISIONS.md).
+- **This is the project's eighth stage.** Earlier findings, including a one-year return analysis and silence windows by live-service subtype and title, and the claims withdrawn after an independent review, are kept in [How this project got here](#how-this-project-got-here).
 
 These are associations. They describe what tends to happen, not what a notification or an event would cause.
 
@@ -72,33 +72,69 @@ Splatoon 3's position depends on counting. Unstandardized, 40% of its returns pe
 | Late returns are more often single visits | Expecting a long-lapsed cohort to return mostly as visitors; planning what the first session after a long gap offers | "Win-back must happen early". A low natural rate after a long gap says nothing about what an intervention would do; that needs a randomized test |
 | Titles differ in conversion, not in return | Looking at post-return engagement per title before copying a reactivation playbook from one title to another | Ranking titles by design quality: title-level logs cannot tell a party from a PvP session from a check-in |
 
-## Corrections
+## How this project got here
 
-An independent audit and a follow-up review in December 2026 re-ran everything from the same inputs and reproduced the numbers. They also found definitions and readings that did not hold. Main changes ([REVISIONS.md](REVISIONS.md)):
+The current headline is the eighth stage of this project. Each stage answered the previous one's weak point, and several conclusions along the way were later revised or withdrawn. They are kept here on purpose.
 
-- **"A short first session after a return is not a warning sign": withdrawn.** It counted a restart within 24 hours as continued play. Excluding that first day, short first sessions go with *more* disappearance (+5.0 points [+1.1, +9.2]).
-- **"Burnout before a break": withdrawn.** The "cooling / late burst" groups were a single share that labels steady weekly play as cooling, and cannot label anyone with 11+ prior active days as a late burst.
-- **"A story game in between pulls players away": not supported.** Novelty in what was played during the break fits better than game type.
-- **Recovery after return: rebuilt.** The same measure of active days is now used before and after, with fixed horizons ([`reengagement/`](reengagement/)).
+| # | Stage | Question | What it found at the time | Status now |
+|---|---|---|---|---|
+| 1 | Prediction study ([`steam_v04/`](steam_v04/), [`switch_v05/`](switch_v05/)) | At the moment a 7-day break is confirmed, does anything beyond the game's own recent play predict a return? | Rhythm, other games and weekly timing add **less than 1%**. In 1 of 6 silent Steam weeks the player was on Switch | **Holds** |
+| 2 | "That sounds dumb": recent play dominates almost any behaviour series ([`game_types/`](game_types/)) | Where does "recent play predicts return" break? | Within the same title it is weaker in **story games** (log-odds slope +0.22 Steam, +0.17 Switch) | **Holds**, but mostly the obvious reason: players finish them |
+| 3 | "Isn't that just finishing the game?" | Does the < 1% result depend on story games? | Refit on replayable Steam games only: **+0.59%** [0.21, 1.00], still at most 1% | **Holds** |
+| 4 | Three intuitions about why players don't return | Burnout before the break? A short first session as a warning? A story game in between? | Burnout "not established"; short first sessions "not a warning sign"; story games in between "pull players away" | **All three withdrawn or not supported** (below) |
+| 5 | One year out ([`live_service/`](live_service/RESULTS.md)) | Do heavy players come back eventually? | Open-ended **91.7%** vs story **72.0%** within a year (Switch, 8+ prior days) | **Revised**: story 67.4% once the Pokémon titles are labelled correctly |
+| 6 | Pivot to live service: "story findings are obvious and useless for live ops" ([`live_service/`](live_service/RESULTS.md)) | How long can a player stay silent and still come back, by subtype and named title? | Competitive titles keep the window open longest: Steam PvP 47% back within 30 days after 14 silent days; Switch Smash 58%, Splatoon 3 59%. Story about 22–30% | **Holds as description**. Single-threshold rankings demoted; interval rule, labels and weighting corrected |
+| 7 | Titles that differ from their peers ([`live_service/`](live_service/RESULTS.md#4-titles-that-differ-from-their-peers)) | Which titles behave unlike their own subtype? | Balatro +23, Helldivers 2 +19, PEAK +15 points above peers; Schedule I −14 | **Exploratory**: cases to investigate, about 2 of 41 expected by chance |
+| 8 | Independent audit and review ([`reengagement/`](reengagement/)) | Does a return mean the player is back? | 85% come back within half a year; 29% come back to how they played before | **Current main line** |
 
-## Earlier results in this repository
+### Earlier findings that still stand
 
-**Recent play predicts return; finer signals add little** ([`steam_v04/`](steam_v04/), [`switch_v05/`](switch_v05/)).
-- The first study asked whether anything beyond a game's own recent history predicts a return after a 7-day break. Personal play rhythm, activity in other games and weekly timing improve prediction by less than 1% on both platforms (Steam +0.36% [−0.02, +0.73]; Switch +0.20% [−0.11, +0.54]). That analysis used 36,429 Steam and 36,785 Switch breaks.
-- The protocols were written before fitting.
+**Recent play is almost all you need for prediction** (stage 1). Each block of information was added to the same model and evaluated once on a later period:
 
 ![Prediction gains](docs/figures/overview.png)
 
-**Recent play predicts return more weakly in story games** ([`game_types/`](game_types/)). Within the same title:
+| Added information | Relative Brier gain | 95% interval |
+|---|---|---|
+| Steam: personal rhythm + activity in other games | +0.36% | −0.02% to +0.73% |
+| Switch: personal rhythm + activity in other games | +0.20% | −0.11% to +0.54% |
+| Switch: day-of-week × time-of-day regularity | −0.03% | −0.09% to +0.03% |
 
-| | Odds of return per doubling of prior days, story | Open-ended | Difference (log-odds slope) |
+**The rule is weaker in story games** (stage 2). Odds of return per doubling of prior play days, within the same title:
+
+| | Story | Open-ended | Difference (log-odds slope) |
 |---|---|---|---|
 | Steam | ×1.24 | ×1.45 | +0.22 [0.11, 0.30] |
 | Switch | ×1.40 | ×1.57 | +0.17 [0.10, 0.23] |
 
-This was the earlier headline. It holds, but most of it is the obvious explanation: players finish story games.
+**Silence on one platform is not churn** (stage 1). Among 655 players with records on both platforms, the player was playing on Switch in 16.6% [13.5, 20.2] of 1,386 silent Steam weeks.
 
-**Silence on one platform is not churn.** Among players with records on both platforms, in 16.6% [13.5, 20.2] of the 1,386 weeks with no Steam activity at all, the player was playing on Switch.
+**Competitive live-service titles keep lapsed players reachable longest** (stage 6). Heavy players silent for 14 days, back within the next 30:
+
+![By subtype](docs/figures/live_subtypes.png)
+
+**Some titles beat their own genre** (stage 7):
+
+![Titles minus peers](docs/figures/live_titles_vs_peers.png)
+
+### Claims that did not survive, as first written
+
+> *"A short first session after coming back means they're about to leave." The opposite. On Switch, when a returning player's first session in a replayable game is less than half their usual length, they are **3.6 points less likely** to vanish for the next 14 days (95% interval −7.1 to −0.1). Short sessions look like routine check-ins, not disappointment.*
+
+**Withdrawn.** A restart within 24 hours counted as continued play, and short first sessions are often followed by exactly that and nothing more (15.7% vs 6.9%). Excluding the first 24 hours, short first sessions go with *more* disappearance: +5.0 points [+1.1, +9.2].
+
+> *"Players who binge right before a break have burned out." It looked true at first: in replayable games, breaks preceded by a late burst of play came back less often. But on Steam, 77% of those bursts belong to players first seen less than four weeks earlier… Not established.*
+
+**Withdrawn as a reading.** The groups were a single share of prior days in the last week. It labels steady weekly play as "cooling", and cannot put anyone with 11+ prior active days into "late burst". The numbers are unchanged, but they say nothing about burnout.
+
+> *"Playing a story game in between is just a palate cleanser." On Steam, breaks spent mostly on a story game come back 19.3% of the time, as rarely as breaks spent on a newly started live-service game (19.1%).*
+
+**Not supported.** Story destinations were not split into recently played vs new, so game type was confounded with novelty. Splitting both, a destination new in the last 28 days goes with less return (−3.5 points [−5.2, −1.8]); being a story game adds little.
+
+> *"It depends on whether the game has an ending."* (the earlier headline)
+
+**Holds, demoted.** The within-title result was reproduced by the audit, but it mostly says that players finish story games.
+
+All corrections, with old and new numbers: [REVISIONS.md](REVISIONS.md).
 
 ## How it was done
 
@@ -112,6 +148,7 @@ This was the earlier headline. It holds, but most of it is the obvious explanati
 - **Exploratory.** The re-engagement analysis follows definitions corrected after review. It was not pre-registered, and no new period was held out.
 - **Switch only for re-engagement**, and Nintendo first-party titles only. The cohort needs half a year of observation after the break.
 - **The re-engagement bar rises with prior frequency.** A player active on all 28 prior days must be active on all 14 days afterwards. Mean active days are reported alongside for that reason.
+- **Steam observation is short** (3–12 months per account), so Steam silence curves stop around day 45, and the re-engagement funnel could not be built for Steam.
 - **Selection.** Participants chose to share their data and may not represent all players.
 - **No causal claims.** Nothing here shows what a notification, update or event would cause.
 
@@ -119,6 +156,7 @@ This was the earlier headline. It holds, but most of it is the obvious explanati
 
 ```
 reengagement/   Main line: came back vs came back to play (Switch)
+live_service/   Silence and return by live-service subtype and title; titles vs peers
 game_types/     Follow-up by game type (story vs open-ended)
 steam_v04/      Steam prediction study (code, protocol, results, aggregate outputs)
 switch_v05/     Switch replication and cross-platform check
@@ -138,7 +176,7 @@ bash scripts/run_all.sh
 
 **Use the versions in requirements.txt.** pandas 3.x changed the internal datetime unit, which breaks the day arithmetic in the prediction studies; `run_all.sh` checks this and stops.
 
-`run_all.sh` runs: data download (verified by SHA-256) → Steam study → Switch study → game-type follow-up → re-engagement → figures. A full run takes about a quarter of an hour on CPU.
+`run_all.sh` runs: data download (verified by SHA-256) → Steam study → Switch study → game-type follow-up → live-service silence → re-engagement → figures. A full run takes about a quarter of an hour on CPU.
 
 ## Data and ethics
 

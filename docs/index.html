@@ -96,22 +96,24 @@ footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid 
 <tr><td>Titles differ in conversion, not return</td><td>Checking post-return engagement per title before copying a reactivation playbook</td><td>Ranking titles by design quality from title-level logs</td></tr>
 </table></div>
 
-<h2>Corrections</h2>
-<p>An independent audit and a follow-up review (December 2026) re-ran everything from the same inputs and reproduced the numbers. They also found definitions and readings that did not hold:</p>
-<ul>
-<li><b>"A short first session after a return is not a warning sign": withdrawn.</b> It counted a restart within 24 hours as continued play. Excluding that first day, short first sessions go with <i>more</i> disappearance (+5.0 points [+1.1, +9.2]).</li>
-<li><b>"Burnout before a break": withdrawn.</b> The groups labelled steady weekly play as "cooling", and could not label anyone with 11+ prior active days as a "late burst".</li>
-<li><b>"A story game in between pulls players away": not supported.</b> Novelty in what was played fits better than game type.</li>
-<li><b>Recovery after return: rebuilt</b>, with the same activity measure before and after and fixed horizons.</li>
-</ul>
-<p>Full log: <a href="https://github.com/Geraldine120712/openplay-pause-return/blob/main/REVISIONS.md">REVISIONS.md</a>.</p>
-
-<h2>Earlier results</h2>
-<ul>
-<li><b>Recent play predicts return; finer signals add little.</b> Personal rhythm, other games and weekly timing improve prediction by less than 1% on Steam (36,429 breaks) and Switch (36,785 breaks).</li>
-<li><b>Recent play predicts return more weakly in story games</b>, within the same title (log-odds slope difference +0.22 [0.11, 0.30] Steam, +0.17 [0.10, 0.23] Switch). This was the earlier headline; it holds, but most of it is the obvious explanation that players finish story games.</li>
-<li><b>Silence on one platform is not churn.</b> In 16.6% [13.5, 20.2] of silent Steam weeks, the same player was playing on Switch.</li>
-</ul>
+<h2>How this project got here</h2>
+<p>The current headline is the eighth stage. Earlier conclusions are kept, including the ones that were later withdrawn.</p>
+<div class="table-wrap"><table>
+<tr><th>#</th><th>Question</th><th>What it found at the time</th><th>Status now</th></tr>
+<tr><td>1</td><td>Beyond recent play, does anything predict a return after a 7-day break?</td><td>Rhythm, other games, weekly timing add &lt; 1%. In 1 of 6 silent Steam weeks the player was on Switch</td><td><b>Holds</b></td></tr>
+<tr><td>2</td><td>Where does "recent play predicts return" break?</td><td>Within the same title it is weaker in story games (+0.22 Steam, +0.17 Switch)</td><td><b>Holds</b>, mostly because players finish them</td></tr>
+<tr><td>3</td><td>Is the &lt; 1% result just story games?</td><td>Replayable Steam games only: +0.59%, still ≤ 1%</td><td><b>Holds</b></td></tr>
+<tr><td>4</td><td>Burnout? Short first session as a warning? Story game in between?</td><td>"Not established"; "not a warning sign" (−3.6 pts); "story games pull players away"</td><td><b>Withdrawn / not supported</b></td></tr>
+<tr><td>5</td><td>Do heavy players come back within a year?</td><td>Open-ended 91.7% vs story 72.0% (Switch)</td><td><b>Revised</b>: story 67.4% after label fixes</td></tr>
+<tr><td>6</td><td>How long can players stay silent and still come back, by live-service subtype and title?</td><td>Competitive titles longest: Steam PvP 47%, Smash 58%, Splatoon 3 59% back within 30 days after 14 silent days; story 22–30%</td><td><b>Holds as description</b>; single thresholds demoted, weighting fixed</td></tr>
+<tr><td>7</td><td>Which titles differ from their own genre?</td><td>Balatro +23, Helldivers 2 +19, PEAK +15 points; Schedule I −14</td><td><b>Exploratory</b> cases</td></tr>
+<tr><td>8</td><td>Does a return mean the player is back?</td><td>85% come back; 29% come back to play</td><td><b>Current main line</b></td></tr>
+</table></div>
+<figure>
+  <img src="figures/live_subtypes.png" alt="Return within 30 days after 14 days of silence, by live-service subtype, heavy players. Competitive subtypes are highest on both platforms; story games lowest.">
+  <figcaption>Stage 6: heavy players silent for 14 days, back within the next 30, by subtype.</figcaption>
+</figure>
+<p><b>Withdrawn after independent review:</b> "short first sessions are not a warning sign" (it counted a restart within 24 hours as continued play; excluding it, short first sessions go with <i>more</i> disappearance, +5.0 points); "burnout before a break" (the groups could not measure a trajectory); "a story game in between pulls players away" (novelty fits better than game type). Full log: <a href="https://github.com/Geraldine120712/openplay-pause-return/blob/main/REVISIONS.md">REVISIONS.md</a>.</p>
 
 <h2>Limits</h2>
 <ul>
