@@ -250,11 +250,16 @@ def slope_by_type(F4, F5):
     pd.DataFrame(rows).to_csv(OUT / 'slope_by_type_within_title.csv', index=False)
 
 
-# ------------------------------------------------------------ 2. saturation
+# ------------------------------------------------------------ 2. share of prior active days in the last week
+# Groups by the share of the 28-day active days that fell in the last 7 days. Earlier versions called
+# these "cooling / even / late burst"; that naming was wrong. Steady play of 2 days every week gives
+# 2/8 = 25% and lands in the low group, and the high group (> 2/3) is impossible once a player has
+# 11+ prior active days (7/11 < 2/3). The model also caps prior days at 15. These groups describe
+# where activity sat in time; they do not identify burnout or a trajectory.
 def _shape(F):
     F = F[F.focal_days28 >= 3].copy()
     s = F.focal_recent7_days / F.focal_days28
-    F['shape'] = np.select([s <= 1 / 3, s > 2 / 3], ['early-heavy (cooling)', 'late burst'], 'even')
+    F['shape'] = np.select([s <= 1 / 3, s > 2 / 3], ['low last-week share', 'high last-week share'], 'middle last-week share')
     F['stratum'] = pd.cut(F.focal_days28, [2, 7, 28], labels=['3-7', '8+'])
     F['new'] = F.focal_seen_days < 28
     return F
@@ -262,7 +267,7 @@ def _shape(F):
 
 def saturation(F4, F5):
     def fit(d, adj):
-        cols = [(d['shape'] == 'early-heavy (cooling)').astype(float), (d['shape'] == 'late burst').astype(float), np.log1p(d.focal_minutes28)]
+        cols = [(d['shape'] == 'low last-week share').astype(float), (d['shape'] == 'high last-week share').astype(float), np.log1p(d.focal_minutes28)]
         if adj:
             cols += [np.log1p(d.focal_seen_days), d.new.astype(float)]
         return _logit(_design(d, cols, [d.appid, d.focal_days28.clip(upper=15)]), d.returned)[:2]
@@ -278,8 +283,8 @@ def saturation(F4, F5):
         for lab, sub, adj, seed in [('unadjusted', d, False, 3), ('adjusted for tenure', d, True, 5),
                                     ('players first seen >=90 days before', d[d.focal_seen_days >= 90].reset_index(drop=True), False, 5)]:
             est, bs = fit(sub, adj), np.exp(_player_boot(sub, lambda z: fit(z, adj), 150, seed))
-            for j, nm in enumerate(['early-heavy (cooling)', 'late burst']):
-                odds.append({'platform': plat, 'type': 'open_ended', 'model': lab, 'shape_vs_even': nm, 'breaks': len(sub),
+            for j, nm in enumerate(['low last-week share', 'high last-week share']):
+                odds.append({'platform': plat, 'type': 'open_ended', 'model': lab, 'group_vs_middle': nm, 'breaks': len(sub),
                              'n_shape': int((sub['shape'] == nm).sum()), 'odds_ratio': np.exp(est[j]),
                              'lo': np.quantile(bs[:, j], .025), 'hi': np.quantile(bs[:, j], .975)})
     pd.concat(rates).to_csv(OUT / 'saturation_rates.csv', index=False)

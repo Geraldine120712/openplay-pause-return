@@ -1,13 +1,13 @@
-platform,type,model,shape_vs_even,breaks,n_shape,odds_ratio,lo,hi
-Steam,open_ended,unadjusted,early-heavy (cooling),9311,4865,0.8818712179359406,0.777025955852725,0.9628273143760212
-Steam,open_ended,unadjusted,late burst,9311,1749,0.8938131841147942,0.7927791999739322,1.0414501519569326
-Steam,open_ended,adjusted for tenure,early-heavy (cooling),9311,4865,0.8369271662282162,0.7487105922472255,0.9181282556771138
-Steam,open_ended,adjusted for tenure,late burst,9311,1749,1.021531190643428,0.8808123320651579,1.1878555869317597
-Steam,open_ended,players first seen >=90 days before,early-heavy (cooling),1634,963,0.9265516542010984,0.6453341300066473,1.1978775537853779
-Steam,open_ended,players first seen >=90 days before,late burst,1634,187,1.1585559789831166,0.7969304574311457,1.873362860014869
-Switch,open_ended,unadjusted,early-heavy (cooling),7485,3848,0.8741022548297611,0.7630978593194507,0.9578017900125886
-Switch,open_ended,unadjusted,late burst,7485,1381,0.8002957433053091,0.6720512568478243,0.953462855350671
-Switch,open_ended,adjusted for tenure,early-heavy (cooling),7485,3848,0.8648293096446986,0.7614229280829174,0.945469906847454
-Switch,open_ended,adjusted for tenure,late burst,7485,1381,0.8325979407700866,0.7211694260633774,0.9871411354316401
-Switch,open_ended,players first seen >=90 days before,early-heavy (cooling),4725,2490,0.8895400577260817,0.7706066870084349,1.0136022304209782
-Switch,open_ended,players first seen >=90 days before,late burst,4725,750,0.8125195057762103,0.6654047894123697,1.0130693675141598
+platform,type,model,group_vs_middle,breaks,n_shape,odds_ratio,lo,hi
+Steam,open_ended,unadjusted,low last-week share,9311,4865,0.8818712179359406,0.777025955852725,0.9628273143760212
+Steam,open_ended,unadjusted,high last-week share,9311,1749,0.8938131841147942,0.7927791999739322,1.0414501519569326
+Steam,open_ended,adjusted for tenure,low last-week share,9311,4865,0.8369271662282162,0.7487105922472255,0.9181282556771138
+Steam,open_ended,adjusted for tenure,high last-week share,9311,1749,1.021531190643428,0.8808123320651579,1.1878555869317597
+Steam,open_ended,players first seen >=90 days before,low last-week share,1634,963,0.9265516542010984,0.6453341300066473,1.1978775537853779
+Steam,open_ended,players first seen >=90 days before,high last-week share,1634,187,1.1585559789831166,0.7969304574311457,1.873362860014869
+Switch,open_ended,unadjusted,low last-week share,7485,3848,0.8741022548297611,0.7630978593194507,0.9578017900125886
+Switch,open_ended,unadjusted,high last-week share,7485,1381,0.8002957433053091,0.6720512568478243,0.953462855350671
+Switch,open_ended,adjusted for tenure,low last-week share,7485,3848,0.8648293096446986,0.7614229280829174,0.945469906847454
+Switch,open_ended,adjusted for tenure,high last-week share,7485,1381,0.8325979407700866,0.7211694260633774,0.9871411354316401
+Switch,open_ended,players first seen >=90 days before,low last-week share,4725,2490,0.8895400577260817,0.7706066870084349,1.0136022304209782
+Switch,open_ended,players first seen >=90 days before,high last-week share,4725,750,0.8125195057762103,0.6654047894123697,1.0130693675141598

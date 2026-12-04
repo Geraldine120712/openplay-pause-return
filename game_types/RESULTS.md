@@ -23,11 +23,13 @@ Within the same title (logistic regression of return on log prior days with one 
 
 The gap does not come from which titles fall into each group.
 
-## 2. Burnout before a break: not established
+## 2. Where prior activity sat in time: says nothing about burnout
 
-Breaks with at least 3 prior play days, by the share of those days that fell in the last 7: early-heavy (cooling, at most 1/3), even, or late burst (over 2/3). Open-ended games; odds ratios against "even", holding title, exact prior days and prior minutes fixed; 150 player resamples (`saturation_odds.csv`).
+> **Corrected December 2026.** These groups were first called "cooling / even / late burst" and read as evidence about burnout. That naming was wrong, and the burnout reading is withdrawn. See [REVISIONS.md](../REVISIONS.md).
 
-| Platform | Model | Cooling | Late burst |
+Breaks with at least 3 prior play days, grouped by the share of those days that fell in the last 7 of the 28: low (at most 1/3), middle, or high (over 2/3). Open-ended games; odds ratios against "middle", holding title, prior days (capped at 15) and prior minutes fixed; 150 player resamples (`saturation_odds.csv`).
+
+| Platform | Model | Low last-week share | High last-week share |
 |---|---|---|---|
 | Steam | unadjusted | 0.88 [0.78, 0.96] | 0.89 [0.79, 1.04] |
 | Steam | adjusted for how new the player is | 0.84 [0.75, 0.92] | 1.02 [0.88, 1.19] |
@@ -35,9 +37,15 @@ Breaks with at least 3 prior play days, by the share of those days that fell in 
 | Switch | adjusted for how new the player is | 0.86 [0.76, 0.95] | 0.83 [0.72, 0.99] |
 | Switch | players first seen ≥ 90 days before | 0.89 [0.77, 1.01] | 0.81 [0.67, 1.01] |
 
-On Steam, 77% of late-burst breaks in open-ended games belong to players first seen less than 28 days before the break (`saturation_rates.csv`): newcomers trying a game. Once that is accounted for, the late-burst effect disappears on Steam. On Switch a weaker effect remains among long-time players, but its interval reaches 1. A cooling pattern goes with less return on both platforms.
+Why these groups cannot measure a trajectory:
+- A player who plays 2 days every week has 2 of 8 days (25%) in the last week and lands in the "low" group, which was called "cooling".
+- The "high" group is impossible for anyone with 11 or more prior active days, because the last week holds at most 7 (7/11 < 2/3). It is therefore mostly light and new players. On Steam, 77% of its open-ended breaks belong to players first seen less than 28 days earlier (`saturation_rates.csv`).
 
-## 3. Coming back vs recovering
+A trajectory would need the direction of play across all four weeks, which this split does not give.
+
+## 3. Coming back vs recovering (superseded)
+
+> **Superseded by [`reengagement/`](../reengagement/RESULTS.md).** This section counts active days after a return by the 24-hour bin in which each session *starts*, while activity before the break counts every bin a session *occupies*. It also has no fixed follow-up horizon. The re-engagement analysis fixes both. The table is kept as the record.
 
 Frequency ratio = (days played in the 14 days after return ÷ 14) ÷ (days played in the 28 days before the break ÷ 28). Returns whose 14 days were not fully observed are left out (`recovery_by_type.csv`).
 
@@ -50,7 +58,11 @@ Frequency ratio = (days played in the 14 days after return ÷ 14) ÷ (days playe
 
 The ratio falls with prior activity partly by construction (a player with one prior day who returns for one day is already "fully recovered"), so compare types within a row only.
 
-**First session after return (Switch).** When the first session after a return is under half the player's usual session length, the share who do not play again in the following 14 days is 3.6 points lower than after a usual-length session in open-ended games (95% interval −7.1 to −0.1; 3,735 returns, averaged over prior-activity strata, 500 player resamples), and 2.5 points lower in story games (−6.7 to +1.9). Follow-up starts when that first session ends (`first_session_summary.csv`).
+**First session after return (Switch): withdrawn.** The earlier claim was that a short first session (under half the usual length) is followed by *less* disappearance: −3.6 points [−7.1, −0.1]. Two problems undo it:
+- "Usual length" was measured in a window anchored to the return, not to the break.
+- More importantly, a restart within the first 24 hours counted as continued play. After a short first session, 15.7% of returners play again only within those 24 hours, against 6.9% after a usual one.
+
+Once that first day no longer counts, the sign flips: short first sessions go with *more* disappearance, +5.0 points [+1.1, +9.2]. See [`reengagement/RESULTS.md`](../reengagement/RESULTS.md#5-first-session-after-a-return-the-answer-depends-on-the-endpoint). `first_session_*.csv` here keep the original definition as the record.
 
 ## 4. Steam: what was played during a break of an open-ended game
 
@@ -65,6 +77,15 @@ Each break is assigned by what took most of the other-game time during the break
 | an open-ended game not played in the previous 28 days | 5,722 | 19.1% | 19.1% |
 
 *Standardized to the same mix of prior activity and time spent on other games. Switch is left out because its records cover Nintendo titles only.
+
+> **Caution added December 2026.** The table splits open-ended destinations into "already played in the previous 28 days" and "not played", but it does not split story destinations the same way. Comparing "a story game" with the open-ended rows therefore mixes game type with novelty.
+>
+> An independent review split both types symmetrically and controlled for title, prior activity, quarter and other-game time. Its result:
+> - A destination *not played in the previous 28 days* goes with less return: −3.5 points [−5.2, −1.8].
+> - Story vs open-ended among recently played destinations: −1.6 points [−4.4, +1.2].
+> - Type × novelty interaction: −0.1 points [−4.4, +4.2].
+>
+> So the earlier reading, "a story game in between pulls players away", is not supported. Recent novelty in what was played fits better. That review's code is not part of this repository.
 
 ## 5. The prediction result does not depend on story games
 
@@ -85,3 +106,4 @@ On replayable Steam games the gain is now reliably above zero, but still at most
 - Game types are rules on store tags and hand labels, not an official taxonomy.
 - Exploratory: several cuts were tried and none was pre-registered.
 - Associations, not effects.
+- Corrections made after independent review are listed in [REVISIONS.md](../REVISIONS.md).

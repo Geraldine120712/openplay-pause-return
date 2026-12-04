@@ -1,108 +1,144 @@
-# Will they come back? It depends on whether the game has an ending.
+# Coming back is not the same as coming back to play
 
-**What 73,000 real seven-day breaks on Steam and Nintendo Switch say about who returns, and why the usual stories about it don't hold up**
+**What 4,739 real seven-day breaks on Nintendo Switch say about the gap between a returning player and a re-engaged one**
 
 One-page version: **https://geraldine120712.github.io/openplay-pause-return/**
 
-Every retention team knows the rule: *the more someone played recently, the more likely they are to come back.* I tested it on the consented play logs of 2,545 Steam and 1,613 Switch players. The rule holds, until the game has an ending.
+Live-service dashboards count returning users. In the consented play logs of Open Play, most players who take a week off an open-ended Switch game do come back. But a return is usually not a comeback.
 
-![Return rate after a 7-day break, by recent play and game type](docs/figures/return_by_type.png)
+![Came back vs came back to prior frequency; late returns as single visits; titles](docs/figures/reengagement.png)
 
-- **In replayable games, the most engaged players come back 40% (Steam) and 45% (Switch) of the time** after a week away (12–17 days played in the previous 28). **In story games, only 25% and 29% do.** The curve flattens: past a point, playing more stops predicting a return, because many of those players are probably done. The gap holds when each title is compared only with itself.
-- **Three intuitive explanations failed:** "they burned out", "a short first session means they're leaving", and "a story game in between is just a palate cleanser" ([below](#three-intuitions-that-didnt-survive)).
-- **Fancier signals don't beat the simple rule.** Personal play rhythm, activity in other games and weekly timing improve prediction by **less than 1%** over recent play alone, on both platforms.
-- **Silence is not churn.** In **1 in 6** weeks with no Steam activity at all, the same person was playing on Switch.
+- **85% come back within half a year; 29% come back to how they played before.** Of 4,739 breaks in open-ended titles (909 players, at least 4 active days in the prior 4 weeks), 85.4% [84.0, 86.7] ended with a return before day 180. Only 29.4% [27.7, 30.9] were followed by two weeks at the player's prior frequency. With each player weighted equally, the figures are 71.8% and 20.5%.
+- **The later the return, the more often it is a single visit.** Comparing the same titles and prior activity, returns after 30–179 days are a one-day visit 47.9% of the time, against 27.8% for returns after 7–13 days (**+20.1 points [+15.9, +23.9]**). They come back to prior frequency 13.6 points less often [−17.3, −9.7].
+- **Titles differ in what happens after the return, not in getting players back.** Mario Kart 8 Deluxe and the Mario Party titles get about 90% of lapsed players back, but only 25–31% of those returns turn into play at the old frequency. Splatoon 3, Animal Crossing and Smash Bros. keep 38–42%.
+- **Two earlier headline claims are withdrawn after an independent review** ("a short first session is not a warning sign", "pre-break burnout"). Details in [REVISIONS.md](REVISIONS.md).
 
-## The rule, and where it breaks
+These are associations. They describe what tends to happen, not what a notification or an event would cause.
 
-For each player and game, a *break* starts when the player has not touched that game for 7 days. The question is whether they come back to it in the next 7 days.
+## Two numbers, not one
 
-In both kinds of game, a player who had touched the game on only one day in the previous month comes back about 10–12% of the time. After that the two kinds diverge. Comparing breaks within the same title (logistic regression with one fixed effect per title, intervals from resampling players), each doubling of prior play days multiplies the odds of return by:
+For each player and title, a *break* starts after 7 days without playing it. Then two questions are asked:
 
-| | Story / campaign | Open-ended / replayable | Difference (log-odds slope, 95% interval) |
+1. **Did they come back?** First session of the title before day 14, 30, 90 or 180.
+2. **Did they come back to play?** In the 14 days from the first return, were they active at least as often as in the 28 days before the break? (Active days ≥ half the prior count; an active day is an occupied 24-hour bin, counted the same way on both sides.)
+
+Every break in the cohort is observed for at least 194 days afterwards, so the denominator never changes across horizons.
+
+| Open-ended titles, first return before | Day 14 | Day 30 | Day 180 |
 |---|---|---|---|
-| Steam | ×1.24 | ×1.45 | +0.22 (0.11 to 0.30) |
-| Switch | ×1.40 | ×1.57 | +0.17 (0.10 to 0.23) |
+| Came back (each break) | 36.6% | 60.1% | 85.4% |
+| Came back to prior frequency (each break) | 14.2% | 22.2% | 29.4% |
+| Came back (each player equal) | 24.6% | 43.0% | 71.8% |
+| Came back to prior frequency (each player equal) | 8.4% | 13.5% | 20.5% |
 
-So the gap is not because Pokémon or Baldur's Gate 3 happen to have unusual players: within one title, extra play predicts return more weakly when the game has an ending.
+Between day 30 and day 180, another quarter of breaks see a return, but only 7 points more of them come back to prior frequency. Among everyone who came back before day 180, 36% played on exactly one day in the following two weeks.
 
-Game types come from each Steam title's six most-voted store tags and from hand labels for the main Switch titles. The full list is in [`game_types/outputs/title_type_labels.csv`](game_types/outputs/title_type_labels.csv).
+Full tables, with intervals and a third estimand (each player's first break): [`reengagement/RESULTS.md`](reengagement/RESULTS.md).
 
-## Three intuitions that didn't survive
+## Late returns are visits
 
-| The intuition | What the data say |
-|---|---|
-| **"Players who binge right before a break have burned out."** | It looked true at first: in replayable games, breaks preceded by a late burst of play came back less often. But on Steam, 77% of those bursts belong to players first seen less than four weeks earlier: newcomers trying a game, not veterans burning out. Accounting for that, the effect disappears on Steam (odds ratio 1.02). On Switch a weak version survives among long-time players (0.81, interval up to 1.01). Not established. |
-| **"A short first session after coming back means they're about to leave."** | The opposite. On Switch, when a returning player's first session in a replayable game is less than half their usual length, they are **3.6 points *less* likely** to vanish for the next 14 days (95% interval −7.1 to −0.1). Short sessions look like routine check-ins, not disappointment. |
-| **"Playing a story game in between is just a palate cleanser."** | On Steam, breaks spent mostly on a story game come back **19.3%** of the time, as rarely as breaks spent on a newly started live-service game (19.1%). Players who rotated back to a game they were already playing return more (22.6%), and those with no other play at all return most (27.2%). This holds with prior activity and time spent on other games held equal. |
+| In the 14 days after the first return | Back after 7–13 days | Back after 30–179 days | Late − early |
+|---|---|---|---|
+| One active day only | 27.8% | 47.9% | +20.1 [+15.9, +23.9] |
+| In between | 31.0% | 24.5% | −6.5 [−9.6, −3.2] |
+| Back to prior frequency | 41.2% | 27.6% | −13.6 [−17.3, −9.7] |
 
-These are associations, not effects: they say what tends to precede a return, not what causes one.
+The comparison uses 2,550 returns in 19 title × prior-activity cells where both kinds of return occur, standardized to the same mix. It is not an experiment: late returners may differ in life circumstances, tenure, or what the game released in between.
 
-## Fancy signals don't beat the simple rule
+A further exploratory pattern: after a short break, players who had been very active come back very active (4.9 active days in 14, against 3.2 for light players). After a long break, both groups come back at about 2.4–2.9 days. Across players this is clear (interaction −0.45 [−0.70, −0.18] per 5 prior days). Within the same player and title it is borderline (−0.42 [−0.80, −0.04]; an audit's alternative specification crosses zero). So it is not established that a long gap erases a person's own habit.
 
-Before the game-type analysis, the main study asked a prediction question: at the moment a 7-day break is confirmed, does anything beyond the game's own recent history help predict a return? Each block of information was added to the same model, evaluated once on a later period.
+## Which titles turn returns into play
 
-![Prediction gains](docs/figures/overview.png)
+Re-engaged share of returners by day 180, standardized to a common prior-activity mix:
 
-| Added information | Gain (relative Brier improvement) | 95% interval |
-| --- | --- | --- |
-| Steam: personal rhythm + activity in other games | +0.36% | −0.02% to +0.73% |
-| Switch: personal rhythm + activity in other games | +0.20% | −0.11% to +0.54% |
-| Switch: day-of-week × time-of-day regularity | −0.03% | −0.09% to +0.03% |
+| Title | Breaks | Came back by day 180 | Back to prior frequency, of those who came back | One-day visits |
+|---|---|---|---|---|
+| Splatoon 3 | 429 | 89% | 42% [36, 47] | 27% |
+| Animal Crossing NH | 1,426 | 82% | 38% [35, 42] | 33% |
+| Smash Bros. Ultimate | 512 | 90% | 38% [33, 42] | 30% |
+| Mario Kart 8 Deluxe | 1,057 | 89% | 30% [27, 33] | 41% |
+| Switch Sports | 164 | 86% | 27% [19, 34] | 48% |
+| Mario Party Jamboree | 274 | 90% | 25% [19, 32] | 44% |
 
-Every upper bound is below 1%. This is the classic recency/frequency result from customer-base analysis, reproduced on games: once you know how recently and how often someone played, the finer structure adds little. It also survives removing story games: refit on replayable games only, the gain on Steam is +0.59% (0.21% to 1.00%), still at most 1%.
+These are cases to investigate, not explanations. One hypothesis: party and casual titles are played on occasions (visitors, holidays), while Splatoon 3 and Animal Crossing run on their own schedules (seasons, daily loops). Calendar dates could test this; the table does not.
 
-## The player you can't see
-
-Among 655 players with records on both platforms, there were 1,386 seven-day windows (477 players) with no Steam activity at all. In **16.6%** of them (95% interval 13.5–20.2%), the player was playing on Switch during the same week. Switch records cover Nintendo titles only, so the true share of play elsewhere is probably higher. This is concurrent play, not proof of "switching".
+Splatoon 3's position depends on counting. Unstandardized, 40% of its returns per break come back to prior frequency, but 26% when only each player's first break counts (103 players): a few players pause and return many times. Mario Kart 8 Deluxe is low under every estimand.
 
 ## What it means for a live-ops team
 
 | Finding | Supports | Does not support |
-| --- | --- | --- |
-| Recent play predicts return far better in replayable than in story games | Different win-back expectations per game type. For story games, a heavy player going quiet may simply have finished; sequels, DLC and new games may matter more than reminders | Treating all quiet heavy players as at-risk churners |
-| Recency and frequency are enough for return prediction | A simple segmentation (recent days played) before building cross-title or cross-platform pipelines | Deciding who should get a notification: likely returners may return anyway. That needs a randomized test |
-| Short first sessions after return are not a warning sign | Not over-reading a quick check-in | Claims about what makes the first session after return "good" |
-| Silence on one platform is not churn | Defining churn per person where identity can be linked; expecting single-platform churn to be overstated | "They switched to the competitor" |
+|---|---|---|
+| 85% come back; 29% come back to play | Reporting reactivations and re-engagement as separate KPIs; judging a win-back campaign by the second | Treating a returning-user count as recovered engagement |
+| Late returns are more often single visits | Expecting a long-lapsed cohort to return mostly as visitors; planning what the first session after a long gap offers | "Win-back must happen early". A low natural rate after a long gap says nothing about what an intervention would do; that needs a randomized test |
+| Titles differ in conversion, not in return | Looking at post-return engagement per title before copying a reactivation playbook from one title to another | Ranking titles by design quality: title-level logs cannot tell a party from a PvP session from a check-in |
+
+## Corrections
+
+An independent audit and a follow-up review in December 2026 re-ran everything from the same inputs and reproduced the numbers. They also found definitions and readings that did not hold. Main changes ([REVISIONS.md](REVISIONS.md)):
+
+- **"A short first session after a return is not a warning sign": withdrawn.** It counted a restart within 24 hours as continued play. Excluding that first day, short first sessions go with *more* disappearance (+5.0 points [+1.1, +9.2]).
+- **"Burnout before a break": withdrawn.** The "cooling / late burst" groups were a single share that labels steady weekly play as cooling, and cannot label anyone with 11+ prior active days as a late burst.
+- **"A story game in between pulls players away": not supported.** Novelty in what was played during the break fits better than game type.
+- **Recovery after return: rebuilt.** The same measure of active days is now used before and after, with fixed horizons ([`reengagement/`](reengagement/)).
+
+## Earlier results in this repository
+
+**Recent play predicts return; finer signals add little** ([`steam_v04/`](steam_v04/), [`switch_v05/`](switch_v05/)).
+- The first study asked whether anything beyond a game's own recent history predicts a return after a 7-day break. Personal play rhythm, activity in other games and weekly timing improve prediction by less than 1% on both platforms (Steam +0.36% [−0.02, +0.73]; Switch +0.20% [−0.11, +0.54]). That analysis used 36,429 Steam and 36,785 Switch breaks.
+- The protocols were written before fitting.
+
+![Prediction gains](docs/figures/overview.png)
+
+**Recent play predicts return more weakly in story games** ([`game_types/`](game_types/)). Within the same title:
+
+| | Odds of return per doubling of prior days, story | Open-ended | Difference (log-odds slope) |
+|---|---|---|---|
+| Steam | ×1.24 | ×1.45 | +0.22 [0.11, 0.30] |
+| Switch | ×1.40 | ×1.57 | +0.17 [0.10, 0.23] |
+
+This was the earlier headline. It holds, but most of it is the obvious explanation: players finish story games.
+
+**Silence on one platform is not churn.** Among players with records on both platforms, in 16.6% [13.5, 20.2] of the 1,386 weeks with no Steam activity at all, the player was playing on Switch.
 
 ## How it was done
 
-- **Data**: [Open Play](https://github.com/digital-wellbeing/open-play), a University of Oxford research project with real play records shared under consent, pinned to commit `7e55b04`. Steam: 36,429 breaks. Switch: 36,785 breaks, Nintendo titles only.
-- **"No record" vs "not playing"**: Steam only records changes in cumulative playtime, and nothing while a profile is private. I reconstructed the periods each account was plausibly observable and kept only breaks whose whole window fell inside one.
-- **No look-ahead**: predictions use only what was known when the break was confirmed. Models are trained on the past and evaluated once on a later period.
-- **Honest uncertainty**: repeated breaks by one player are not independent, so every interval resamples players, not breaks.
-- **Pre-specified, then revised in the open**: protocols were written before fitting ([Steam](steam_v04/PROTOCOL_en.md), [Switch](switch_v05/PROTOCOL_en.md)); a later quality-check fix is documented with the earlier results kept.
+- **Data.** [Open Play](https://github.com/digital-wellbeing/open-play), a University of Oxford research project with real play records shared under consent, pinned to commit `7e55b04`. Switch sessions cover Nintendo first-party titles. Steam records only changes in cumulative playtime.
+- **"No record" vs "not playing".** Only periods in which an account was plausibly observable are used; every follow-up is censored at the end of the account's coverage.
+- **Honest uncertainty.** Repeated breaks by one player are not independent, so every interval resamples players, not breaks. Where players with many breaks could drive a result, the estimate is also shown with each player weighted equally, and with each player's first break only.
+- **Revised in the open.** Protocols ([Steam](steam_v04/PROTOCOL_en.md), [Switch](switch_v05/PROTOCOL_en.md)) were written before the prediction study. Every later correction is logged in [REVISIONS.md](REVISIONS.md), and superseded tables are kept.
 
 ## Limitations
 
-- **Exploratory.** The prediction test period had been looked at before; the game-type analysis tried several cuts, none pre-registered.
-- Game types come from store tags and hand labels, not an official taxonomy; some titles are misclassified.
-- Switch records cover Nintendo titles only.
-- Participants chose to share their data and may not represent all players.
-- Everything here is association or prediction. None of it shows what a notification, an update or a game design change would cause.
+- **Exploratory.** The re-engagement analysis follows definitions corrected after review. It was not pre-registered, and no new period was held out.
+- **Switch only for re-engagement**, and Nintendo first-party titles only. The cohort needs half a year of observation after the break.
+- **The re-engagement bar rises with prior frequency.** A player active on all 28 prior days must be active on all 14 days afterwards. Mean active days are reported alongside for that reason.
+- **Selection.** Participants chose to share their data and may not represent all players.
+- **No causal claims.** Nothing here shows what a notification, update or event would cause.
 
 ## Repository layout
 
 ```
+reengagement/   Main line: came back vs came back to play (Switch)
+game_types/     Follow-up by game type (story vs open-ended)
 steam_v04/      Steam prediction study (code, protocol, results, aggregate outputs)
-switch_v05/     Switch replication and cross-platform check (same)
-game_types/     Follow-up: where the rule breaks, by game type
+switch_v05/     Switch replication and cross-platform check
 scripts/        data download, full run, overview figure
 docs/           one-page version (GitHub Pages)
+REVISIONS.md    corrections after independent review
 ```
 
 Each folder's README describes its files. The protocols were originally written in Chinese (`PROTOCOL.md`) and are kept unchanged as the record, with English translations in `PROTOCOL_en.md`.
 
 ## Reproducing
 
-The analysis ran on Python 3.12 with the versions pinned in requirements.txt; a full run takes a few minutes to a quarter of an hour on CPU.
-
 ```bash
 python -m pip install -r steam_v04/requirements.txt
 bash scripts/run_all.sh
 ```
 
-**Use the versions in requirements.txt.** pandas 3.x changed the internal datetime unit, which breaks the day arithmetic in the main analysis code (`run_all.sh` checks this and stops). `run_all.sh` runs data download (verified by SHA-256) → Steam study → Switch study → game-type follow-up → figures.
+**Use the versions in requirements.txt.** pandas 3.x changed the internal datetime unit, which breaks the day arithmetic in the prediction studies; `run_all.sh` checks this and stops.
+
+`run_all.sh` runs: data download (verified by SHA-256) → Steam study → Switch study → game-type follow-up → re-engagement → figures. A full run takes about a quarter of an hour on CPU.
 
 ## Data and ethics
 
@@ -110,4 +146,4 @@ The data are not included here. Open Play data are released under CC0 with **a c
 
 ## Use of generative AI
 
-Generative AI (ChatGPT, Claude) was used for implementing, reviewing, and documenting the code. The research questions, analysis decisions, interpretation of results, and limitations are my own.
+Generative AI (ChatGPT, Claude, Gemini) was used for implementing, reviewing, and documenting the code. The research questions, analysis decisions, interpretation of results, and limitations are my own.
