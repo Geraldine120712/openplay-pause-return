@@ -1,0 +1,40 @@
+{
+  "platform": "Steam",
+  "commit": "7e55b04db889bfc2b2b1df5632271bd048dbe602",
+  "cutoff": "2025-10-01 00:00:00+00:00",
+  "input_rows": 837041,
+  "input_players": 2801,
+  "raw_players": 3027,
+  "coverage_intervals": 56672,
+  "clean_records_outside_inferred_intervals": 5324,
+  "excluded_software_rows": 23677,
+  "excluded_software_titles": 83,
+  "demo_test_events": 1466,
+  "candidate_pause_events": 53431,
+  "right_censored_global": 5594,
+  "excluded_coverage_or_history28": 11046,
+  "excluded_filtered_focal_increments_or_resets": 362,
+  "eligible_events": 36429,
+  "eligible_players": 2545,
+  "games": 4596,
+  "returns": 7340,
+  "rhythm_missing": 27776,
+  "coverage_under90": 20863,
+  "survey_players": 1365,
+  "chosen_C": {
+    "A": 0.1,
+    "B": 0.1,
+    "C": 0.1,
+    "D": 0.1,
+    "A_activity": 0.1
+  },
+  "checks": {
+    "coverage_state_boundary": "passed",
+    "time_boundary": "passed",
+    "independent_clean_event_checks": 100
+  },
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0"
+}

@@ -1,0 +1,11 @@
+comparison,weighting,relative_gain,ci_low,ci_high,threshold,interpretation
+AB minus A,event,0.002954724541392284,0.0007188599698104464,0.005342263218528945,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+AB minus A,player,0.0014699657115553654,-0.0012302474514101392,0.004566368168420012,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+ACD minus A,event,-0.0007271095984643879,-0.0025592929819025626,0.0010470309263513747,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+ACD minus A,player,-0.001847327852510151,-0.004234584228741672,-6.73740974287738e-05,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+ABCD minus A,event,0.002319001162692278,-0.0006323747863480117,0.005226984297819646,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+ABCD minus A,player,-0.0003445408277714168,-0.0037229231913823092,0.0031905521242367734,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+ACDTR minus ACDT,event,-0.0012829607631418818,-0.003147045585700785,0.0007064000711629086,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+ACDTR minus ACDT,player,-0.0014052786220392392,-0.0037583477934127686,0.0011982263338762235,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+ACD minus AC,event,0.0007156885826222516,-0.0008430051194746589,0.0021517417961624897,0.01,gain_at_least_1pct_excluded_under_interval_assumptions
+ACD minus AC,player,-0.000845951291153265,-0.002388434581004028,0.00048365182818660077,0.01,gain_at_least_1pct_excluded_under_interval_assumptions

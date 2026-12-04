@@ -1,0 +1,18 @@
+CROSS PLATFORM {'events': 9332, 'players': 655, 'quiet_events': 1386, 'quiet_players': 477, 'quiet_positive': 230, 'quiet_unique_positive_players': 107}
+EVENTS {'candidate_pauses': 38352, 'excluded_followup': 720, 'excluded_history28': 761, 'excluded_raw_focal_activity': 11284} eligible 25587 players 1594
+FEATURES 0 14
+FEATURES 250 7267
+FEATURES 500 11734
+FEATURES 750 16625
+FEATURES 1000 20952
+FEATURES 1250 23737
+FEATURES 1500 25320
+SPLITS [{'split': 'train', 'events': 6899, 'players': 569, 'games': 126, 'return_rate': np.float64(0.10943615016669082), 'rhythm_available': 3032, 'weekly_profile_available': 4491, 'alignment_available': 3550}, {'split': 'validation', 'events': 10732, 'players': 1376, 'games': 146, 'return_rate': np.float64(0.11013790532985464), 'rhythm_available': 4845, 'weekly_profile_available': 6727, 'alignment_available': 5501}, {'split': 'refit', 'events': 17739, 'players': 1468, 'games': 154, 'return_rate': np.float64(0.10953266813236372), 'rhythm_available': 7919, 'weekly_profile_available': 11281, 'alignment_available': 9101}, {'split': 'test', 'events': 7580, 'players': 1242, 'games': 136, 'return_rate': np.float64(0.09868073878627968), 'rhythm_available': 3464, 'weekly_profile_available': 4823, 'alignment_available': 3921}]
+MODEL A C 0.1 {'brier': 0.08487377629313339, 'log_loss': 0.30114012911353133, 'auc': 0.6936725882603414, 'observed_rate': np.float64(0.09868073878627968), 'predicted_rate': np.float64(0.10491238582454226)}
+MODEL AB C 0.1 {'brier': 0.08462299766339941, 'log_loss': 0.3003246111860571, 'auc': 0.6964041111973851, 'observed_rate': np.float64(0.09868073878627968), 'predicted_rate': np.float64(0.10563911883039978)}
+MODEL AC C 0.1 {'brier': 0.08499631972612695, 'log_loss': 0.3014705642411541, 'auc': 0.6927753869804255, 'observed_rate': np.float64(0.09868073878627968), 'predicted_rate': np.float64(0.10508493764956696)}
+MODEL ABCD C 0.1 {'brier': 0.08467695390722753, 'log_loss': 0.30037462651022157, 'auc': 0.6972829183834488, 'observed_rate': np.float64(0.09868073878627968), 'predicted_rate': np.float64(0.10628800455072838)}
+MODEL ACD C 0.1 {'brier': 0.08493548883053403, 'log_loss': 0.30117859344414644, 'auc': 0.6949073407306291, 'observed_rate': np.float64(0.09868073878627968), 'predicted_rate': np.float64(0.10568855311200488)}
+MODEL ACDT C 0.1 {'brier': 0.08484507563711222, 'log_loss': 0.3009190995993347, 'auc': 0.6956086644792044, 'observed_rate': np.float64(0.09868073878627968), 'predicted_rate': np.float64(0.10549272129417327)}
+MODEL ACDTR C 0.1 {'brier': 0.08495392854010045, 'log_loss': 0.30142826395867356, 'auc': 0.693411352991271, 'observed_rate': np.float64(0.09868073878627968), 'predicted_rate': np.float64(0.10548790826057966)}
+COMPLETE

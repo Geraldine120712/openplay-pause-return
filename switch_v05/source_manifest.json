@@ -1,0 +1,31 @@
+{
+  "created_at_utc": "2026-12-01T12:08:39.617597+00:00",
+  "upstream_commit": "7e55b04db889bfc2b2b1df5632271bd048dbe602",
+  "protocol_sha256_before_model_run": "bfd09c0b9e2a6b8b4f62a68c5e208c4d0810b7fbf451039db3aadc4410b3ce26",
+  "inputs": [
+    {
+      "name": "steam_v04_features.csv.gz",
+      "sha256": "bc4eceaa1d839445439a70429d514293195133000c7102bfc3b2e16cb9a0430d",
+      "bytes": 4168776
+    },
+    {
+      "name": "nintendo.csv.gz",
+      "sha256": "941738a760d86a7c61c97ba408f912feb7aec99b0b4f892994b32c8149c77424",
+      "bytes": 5452763
+    },
+    {
+      "name": "telemetry_nintendo_raw.csv.gz",
+      "sha256": "8dd5972717f78884f7e36d8bf0244f0072486599b63e9e8255811db2b968b9fb",
+      "bytes": 12355656
+    },
+    {
+      "name": "survey_intake.csv.gz",
+      "sha256": "294ee5598e928805626b78b4eb4c2e0905ba3cfe128c6d4fcd5b28dcf228a485",
+      "bytes": 1265389
+    }
+  ],
+  "raw_nintendo_url": "https://raw.githubusercontent.com/digital-wellbeing/open-play/7e55b04db889bfc2b2b1df5632271bd048dbe602/data/raw/telemetry_nintendo_raw.csv.gz",
+  "initial_protocol_sha256": "074238dac75dfa30c0a3b2aa9aa42e9404fb2f20720f70a137ce01e0373cfef5",
+  "quality_amendment_at_utc": "2026-12-01T12:15:07.968942+00:00",
+  "quality_amendment_reason": "Align raw QC to documented upstream >=1 minute activity definition; preserve initial >0 diagnostic run."
+}

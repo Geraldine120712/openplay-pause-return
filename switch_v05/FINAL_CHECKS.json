@@ -1,0 +1,8 @@
+{
+  "shape_and_split_checks": "passed",
+  "feature_time_and_coverage_checks": "passed",
+  "probability_ranges": "passed",
+  "steam_v04_code_unchanged": "passed",
+  "rendered_report": "passed",
+  "original_model_results_preserved": true
+}

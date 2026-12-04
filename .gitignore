@@ -1,0 +1,25 @@
+# Public data are not committed (fetched by scripts/download_data.py)
+steam_v04/data/
+switch_v05/data/
+
+# Intermediate outputs with player IDs or per-case timestamps are not published (regenerated on rerun)
+steam_v04/outputs/events.csv.gz
+steam_v04/outputs/features.csv.gz
+steam_v04/outputs/test_predictions.csv.gz
+steam_v04/outputs/inferred_coverage_intervals.csv.gz
+switch_v05/outputs*/events.csv.gz
+switch_v05/outputs*/features.csv.gz
+switch_v05/outputs*/test_predictions.csv.gz
+switch_v05/outputs*/crossplatform_event_audit.csv.gz
+switch_v05/outputs*/return_persistence.csv.gz
+switch_v05/outputs*/quiet_interval_union.csv
+switch_v05/outputs*/account_coverage.csv
+
+# HTML made by build_report.py (the public version is docs/index.html)
+steam_v04/*.html
+switch_v05/*.html
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

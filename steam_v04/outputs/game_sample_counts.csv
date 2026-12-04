@@ -1,0 +1,4597 @@
+appid,game_name,events,players,returns,rhythm_estimable,test_events,test_players
+3527290,PEAK,907,469,262,297,571.0,363.0
+2767030,Marvel Rivals,741,337,249,247,264.0,160.0
+3241660,R.E.P.O.,660,320,154,157,161.0,104.0
+730,Counter-Strike 2,595,267,240,201,235.0,145.0
+553850,HELLDIVERS™ 2,499,224,173,202,229.0,162.0
+1086940,Baldur's Gate 3,440,245,108,133,197.0,138.0
+2379780,Balatro,410,186,129,142,167.0,105.0
+413150,Stardew Valley,346,208,78,73,133.0,97.0
+381210,Dead by Daylight,332,138,122,145,145.0,81.0
+3164500,Schedule I,326,215,53,45,61.0,52.0
+3081410,Battlefield™ 6 Open Beta,310,304,6,57,310.0,304.0
+2357570,Overwatch® 2,246,114,105,89,98.0,65.0
+739630,Phasmophobia,234,122,62,45,86.0,63.0
+1091500,Cyberpunk 2077,218,133,50,64,100.0,73.0
+105600,Terraria,212,127,44,60,77.0,58.0
+2622380,ELDEN RING NIGHTREIGN,209,105,68,106,94.0,59.0
+230410,Warframe,203,106,62,82,87.0,59.0
+359550,Tom Clancy's Rainbow Six® Siege X,201,101,58,83,73.0,46.0
+1245620,ELDEN RING,201,115,37,55,68.0,50.0
+960090,Bloons TD 6,196,103,39,64,82.0,59.0
+2246340,Monster Hunter Wilds,191,96,43,56,62.0,44.0
+286160,Tabletop Simulator,187,101,39,31,85.0,55.0
+294100,RimWorld,175,104,40,60,90.0,68.0
+252950,Rocket League,175,64,87,79,70.0,40.0
+1144200,Ready or Not,173,95,39,48,92.0,63.0
+3224770,Umamusume: Pretty Derby,171,112,51,78,103.0,70.0
+250900,The Binding of Isaac: Rebirth,169,91,43,44,72.0,54.0
+438100,VRChat,168,81,49,50,60.0,44.0
+646570,Slay the Spire,164,78,56,49,65.0,47.0
+632360,Risk of Rain 2,163,98,26,39,73.0,52.0
+1172470,Apex Legends,158,88,51,58,62.0,48.0
+1085660,Destiny 2,147,72,47,52,61.0,36.0
+1174180,Red Dead Redemption 2,142,81,29,50,51.0,41.0
+440,Team Fortress 2,139,69,41,41,62.0,41.0
+480,Spacewar,138,73,28,35,49.0,33.0
+1422450,Deadlock,137,95,34,37,94.0,76.0
+550,Left 4 Dead 2,133,86,21,21,57.0,45.0
+108600,Project Zomboid,131,79,23,34,36.0,29.0
+489830,The Elder Scrolls V: Skyrim Special Edition,129,87,23,35,48.0,35.0
+1903340,Clair Obscur: Expedition 33,126,75,33,50,33.0,28.0
+2707930,Palia,121,59,33,41,51.0,36.0
+1966720,Lethal Company,119,80,21,21,36.0,29.0
+367520,Hollow Knight,117,83,23,50,81.0,69.0
+548430,Deep Rock Galactic,117,71,21,29,45.0,33.0
+2623190,The Elder Scrolls IV: Oblivion Remastered,116,80,17,29,29.0,23.0
+3240220,Grand Theft Auto V Enhanced,115,57,34,37,34.0,24.0
+1237950,STAR WARS™ Battlefront™ II,113,71,27,26,34.0,24.0
+275850,No Man's Sky,111,89,16,35,78.0,68.0
+1938090,Call of Duty®,111,61,37,21,34.0,24.0
+2001120,Split Fiction,111,64,23,19,17.0,11.0
+2073850,THE FINALS,110,69,28,27,45.0,38.0
+1671210,DELTARUNE,106,67,20,43,44.0,33.0
+2183900,"Warhammer 40,000: Space Marine 2",105,58,26,36,47.0,35.0
+2694490,Path of Exile 2,104,78,10,30,65.0,61.0
+4000,Garry's Mod,101,61,14,22,43.0,33.0
+570,Dota 2,99,41,35,35,35.0,25.0
+394360,Hearts of Iron IV,95,43,37,39,36.0,21.0
+1222670,The Sims™ 4,94,59,19,27,29.0,25.0
+1158310,Crusader Kings III,92,48,26,36,36.0,23.0
+945360,Among Us,92,58,15,19,30.0,23.0
+252490,Rust,91,46,21,26,26.0,21.0
+311210,Call of Duty: Black Ops III,91,54,17,15,41.0,30.0
+22380,Fallout: New Vegas,91,56,14,24,35.0,27.0
+892970,Valheim,90,66,10,25,40.0,36.0
+1361210,"Warhammer 40,000: Darktide",90,48,28,25,35.0,24.0
+1623730,Palworld,88,62,11,21,32.0,25.0
+976730,Halo: The Master Chief Collection,88,57,21,11,37.0,27.0
+427410,Abiotic Factor,87,53,26,35,57.0,42.0
+1290000,PowerWash Simulator,87,49,12,23,22.0,17.0
+289070,Sid Meier's Civilization VI,85,55,19,24,38.0,28.0
+1517290,Battlefield™ 2042,83,61,18,25,64.0,48.0
+251570,7 Days to Die,83,60,13,13,29.0,26.0
+2252570,Football Manager 2024,82,38,24,21,39.0,25.0
+2507950,Delta Force,82,47,19,20,38.0,27.0
+526870,Satisfactory,82,50,17,28,34.0,26.0
+271590,Grand Theft Auto V Legacy,81,44,21,15,21.0,16.0
+3191030,Nubby's Number Factory,80,44,21,21,20.0,13.0
+2142790,Fields of Mistria,80,48,18,24,42.0,31.0
+1304930,The Outlast Trials,80,45,21,19,35.0,26.0
+578080,PUBG: BATTLEGROUNDS,79,39,31,27,30.0,20.0
+227300,Euro Truck Simulator 2,79,45,17,23,31.0,20.0
+377160,Fallout 4,77,47,16,19,29.0,19.0
+2141910,Magic: The Gathering Arena,77,44,23,23,33.0,23.0
+1142710,Total War: WARHAMMER III,77,42,20,31,30.0,22.0
+2709570,Supermarket Together,77,46,14,12,32.0,25.0
+431240,Golf With Your Friends,76,43,20,20,33.0,22.0
+322330,Don't Starve Together,76,51,15,4,29.0,24.0
+236390,War Thunder,76,41,19,29,22.0,17.0
+1172710,Dune: Awakening,75,54,15,24,34.0,24.0
+1190970,House Flipper 2,75,39,23,12,32.0,21.0
+2670630,Supermarket Simulator,73,42,16,13,30.0,20.0
+49520,Borderlands 2,73,50,8,14,33.0,28.0
+427520,Factorio,72,48,15,21,35.0,28.0
+281990,Stellaris,70,42,19,21,25.0,17.0
+3716600,Mage Arena,69,64,3,3,69.0,64.0
+270880,American Truck Simulator,69,40,12,15,28.0,20.0
+292030,The Witcher 3: Wild Hunt,69,44,13,15,20.0,16.0
+1151340,Fallout 76,69,38,23,17,28.0,17.0
+261550,Mount & Blade II: Bannerlord,69,40,17,26,28.0,18.0
+291550,Brawlhalla,67,32,17,18,27.0,18.0
+1771300,Kingdom Come: Deliverance II,67,36,12,21,16.0,13.0
+284160,BeamNG.drive,67,32,23,17,24.0,13.0
+1794680,Vampire Survivors,66,46,14,16,35.0,25.0
+244210,Assetto Corsa,63,27,21,15,19.0,14.0
+2456740,inZOI,62,41,10,8,23.0,17.0
+1145350,Hades II,62,38,12,16,23.0,17.0
+1604030,V Rising,60,38,12,18,16.0,14.0
+613100,House Flipper,60,39,6,12,18.0,16.0
+218,Source SDK Base 2007,60,34,18,10,19.0,14.0
+236850,Europa Universalis IV,60,29,16,23,22.0,15.0
+397540,Borderlands 3,60,34,12,21,26.0,19.0
+8930,Sid Meier's Civilization V,59,30,14,15,27.0,16.0
+2437170,SMITE 2,59,28,18,23,17.0,14.0
+529340,Victoria 3,59,28,20,21,25.0,18.0
+39210,FINAL FANTASY XIV Online,59,31,24,23,23.0,19.0
+648800,Raft,58,39,15,7,18.0,13.0
+2642680,Half Sword Demo,58,31,16,16,23.0,14.0
+2201320,Date Everything!,57,38,10,13,30.0,22.0
+1426210,It Takes Two,57,37,11,5,20.0,13.0
+2138720,REMATCH,57,33,13,30,34.0,25.0
+1238840,Battlefield™ 1,56,34,14,14,31.0,25.0
+504230,Celeste,55,22,13,18,21.0,15.0
+1364780,Street Fighter™ 6,55,24,17,25,25.0,18.0
+594650,Hunt: Showdown 1896,54,26,18,23,22.0,14.0
+2452280,Mecha BREAK,53,44,7,12,16.0,10.0
+2918300,Splitgate 2 Beta,53,38,9,12,8.0,6.0
+990080,Hogwarts Legacy,52,32,11,15,20.0,15.0
+1942280,Brotato,52,24,17,16,25.0,13.0
+686810,Hell Let Loose,52,32,11,11,18.0,13.0
+374320,DARK SOULS™ III,52,35,9,7,16.0,14.0
+3061570,Persona5: The Phantom X,50,42,7,23,17.0,12.0
+264710,Subnautica,50,33,7,15,21.0,18.0
+1449850,Yu-Gi-Oh!  Master Duel,50,24,16,17,20.0,11.0
+3097560,Liar's Bar,50,26,10,10,21.0,12.0
+1401590,Disney Dreamlight Valley,49,21,17,19,32.0,17.0
+1374490,RuneScape: Dragonwilds,49,34,5,5,9.0,7.0
+2943650,FragPunk,49,35,10,6,5.0,5.0
+1599600,PlateUp!,49,35,4,9,24.0,19.0
+949230,Cities: Skylines II,49,23,13,20,19.0,13.0
+2386720,STRAFTAT,48,27,9,8,27.0,17.0
+2185060,Two Point Museum,48,33,7,15,25.0,16.0
+1850570,DEATH STRANDING DIRECTOR'S CUT,48,35,7,6,11.0,9.0
+1778820,TEKKEN 8,48,22,16,18,22.0,13.0
+238960,Path of Exile,47,36,7,11,17.0,13.0
+322170,Geometry Dash,47,29,14,17,25.0,17.0
+3070070,TCG Card Shop Simulator,47,38,6,13,23.0,20.0
+1384160,GUILTY GEAR -STRIVE-,46,23,13,16,21.0,16.0
+394690,Tower Unite,46,26,8,5,21.0,16.0
+813780,Age of Empires II: Definitive Edition,45,25,8,4,15.0,11.0
+255710,Cities: Skylines,44,26,13,10,15.0,12.0
+1435790,Escape Simulator,44,29,7,7,23.0,17.0
+393380,Squad,44,26,9,7,21.0,16.0
+1240440,Halo Infinite,44,18,14,18,22.0,14.0
+306130,The Elder Scrolls Online,44,30,9,7,20.0,14.0
+1040200,Crime Scene Cleaner,44,30,4,13,25.0,23.0
+703080,Planet Zoo,43,27,8,12,11.0,8.0
+2139460,Once Human,43,32,7,11,11.0,9.0
+2113850,Spirit City: Lofi Sessions,43,21,14,11,12.0,9.0
+1295660,Sid Meier's Civilization VII,43,26,9,12,25.0,16.0
+1569580,Blue Prince,43,29,7,8,11.0,10.0
+379430,Kingdom Come: Deliverance,42,32,4,3,16.0,16.0
+1284210,Guild Wars 2,42,25,8,13,17.0,13.0
+1145360,Hades,42,30,5,6,12.0,10.0
+2186680,"Warhammer 40,000: Rogue Trader",41,26,12,14,24.0,20.0
+3432970,REMATCH BETA TEST,41,34,1,5,,
+881100,Noita,41,21,7,12,19.0,15.0
+218620,PAYDAY 2,41,29,4,8,16.0,15.0
+3513350,Wuthering Waves,40,30,4,15,17.0,13.0
+899770,Last Epoch,40,31,2,12,18.0,17.0
+2495100,Hello Kitty Island Adventure,40,23,15,13,13.0,9.0
+714010,Aimlabs,40,26,10,7,17.0,12.0
+3146520,WEBFISHING,40,24,11,11,10.0,8.0
+391540,Undertale,40,35,4,3,15.0,13.0
+1973530,Limbus Company,40,18,23,12,23.0,12.0
+620,Portal 2,40,35,3,3,13.0,13.0
+1326470,Sons Of The Forest,39,33,4,5,18.0,14.0
+240,Counter-Strike: Source,39,21,11,11,9.0,8.0
+221100,DayZ,38,23,7,13,12.0,10.0
+1283700,SUPERVIVE,38,29,6,11,32.0,26.0
+239140,Dying Light,38,29,5,7,17.0,14.0
+3601350,Sonic Racing: CrossWorlds Open Network Test,38,38,0,10,38.0,38.0
+1030300,Hollow Knight: Silksong,38,38,10,24,38.0,38.0
+620980,Beat Saber,37,18,10,9,13.0,9.0
+2993780,FANTASY LIFE i: The Girl Who Steals Time,37,23,11,19,10.0,8.0
+107410,Arma 3,37,24,12,8,23.0,17.0
+1260320,Party Animals,37,19,12,10,16.0,10.0
+1313140,Cult of the Lamb,37,32,2,10,12.0,10.0
+1659040,HITMAN World of Assassination,37,21,6,8,9.0,7.0
+1874880,Arma Reforger,37,14,12,18,5.0,5.0
+1562430,DREDGE,36,26,8,7,18.0,15.0
+2531310,The Last of Us™ Part II Remastered,36,17,7,13,9.0,6.0
+1217060,Gunfire Reborn,36,22,4,10,14.0,9.0
+1629520,A Little to the Left,35,23,6,6,16.0,13.0
+435150,Divinity: Original Sin 2,35,21,9,9,14.0,9.0
+570940,DARK SOULS™: REMASTERED,34,24,5,5,10.0,10.0
+1868140,DAVE THE DIVER,34,24,5,8,20.0,17.0
+1172620,Sea of Thieves,33,22,6,6,14.0,12.0
+731490,Crash Bandicoot™ N. Sane Trilogy,33,22,4,3,14.0,10.0
+774171,Muse Dash,33,16,4,6,12.0,9.0
+12210,Grand Theft Auto IV: The Complete Edition,33,27,3,5,9.0,8.0
+379720,DOOM,33,25,8,10,9.0,6.0
+1343370,Old School RuneScape,33,27,2,5,19.0,17.0
+582010,Monster Hunter: World,33,24,4,6,2.0,2.0
+3159330,Assassin's Creed Shadows,32,14,12,5,10.0,6.0
+602960,Barotrauma,32,21,4,5,11.0,9.0
+2878980,NBA 2K25,32,17,15,11,16.0,9.0
+287700,METAL GEAR SOLID V: THE PHANTOM PAIN,32,23,7,7,16.0,13.0
+2050650,Resident Evil 4,31,21,8,10,14.0,10.0
+3205720,Schedule I: Free Sample,31,31,0,1,1.0,1.0
+1097150,Fall Guys,31,18,8,3,13.0,9.0
+371970,Barony,30,18,4,9,9.0,8.0
+1551360,Forza Horizon 5,30,18,8,8,9.0,7.0
+221680,Rocksmith® 2014 Edition - Remastered,30,13,10,8,12.0,8.0
+1158160,Coral Island,30,20,8,12,26.0,19.0
+2651280,Marvel's Spider-Man 2,29,14,6,5,12.0,8.0
+3035120,Is This Seat Taken?,29,19,7,6,29.0,19.0
+3590,Plants vs. Zombies: Game of the Year,29,20,5,5,12.0,11.0
+359320,Elite Dangerous,29,21,5,11,15.0,13.0
+2217000,Rivals of Aether II,29,18,6,5,8.0,8.0
+962130,Grounded,29,18,6,11,16.0,12.0
+346110,ARK: Survival Evolved,29,22,5,7,10.0,7.0
+1796470,Haste,28,15,7,9,10.0,7.0
+2835570,Buckshot Roulette,28,21,2,0,11.0,11.0
+1286830,STAR WARS™: The Old Republic™,28,19,6,11,10.0,7.0
+493520,GTFO,28,18,2,3,9.0,7.0
+2784470,9 Kings,28,22,1,7,13.0,12.0
+728880,Overcooked! 2,28,16,6,3,10.0,7.0
+220200,Kerbal Space Program,28,18,7,9,8.0,7.0
+824270,KovaaK's,27,15,10,3,16.0,10.0
+212680,FTL: Faster Than Light,27,17,4,10,11.0,8.0
+2909400,FINAL FANTASY VII REBIRTH,27,15,7,10,15.0,11.0
+534380,Dying Light 2: Reloaded Edition,27,19,5,9,10.0,8.0
+1210320,Potion Craft: Alchemist Simulator,27,19,2,3,5.0,5.0
+632470,Disco Elysium,27,23,2,10,10.0,9.0
+2679460,Metaphor: ReFantazio,26,16,6,3,5.0,4.0
+1062520,Dinkum,26,14,6,9,11.0,7.0
+588650,Dead Cells,26,18,3,6,11.0,10.0
+3400930,Guilty as Sock!,26,22,3,1,6.0,6.0
+589290,Holdfast: Nations At War,26,18,7,4,16.0,11.0
+1203620,Enshrouded,26,23,2,4,14.0,13.0
+880940,Pummel Party,26,20,1,0,9.0,9.0
+1687950,Persona 5 Royal,26,17,8,9,16.0,12.0
+897330,Coloring Pixels,26,7,16,19,9.0,5.0
+1681430,RoboCop: Rogue City,26,17,2,6,7.0,6.0
+1211630,The Jackbox Party Pack 7,25,16,4,2,10.0,7.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,25,13,5,7,10.0,9.0
+571740,Golf It!,25,9,10,9,11.0,6.0
+1997040,MARVEL SNAP,25,17,6,8,8.0,7.0
+1761390,Hatsune Miku: Project DIVA Mega Mix+,25,17,3,3,7.0,5.0
+2878960,WWE 2K25,25,16,10,5,10.0,6.0
+1888930,The Last of Us™ Part I,25,16,5,9,6.0,4.0
+883710,Resident Evil 2,25,17,4,1,9.0,7.0
+1284190,The Planet Crafter,25,14,6,7,8.0,6.0
+1627720,Lies of P,24,18,1,6,10.0,8.0
+3059070,The Headliners,24,19,2,2,11.0,10.0
+208650,Batman™: Arkham Knight,24,12,7,7,11.0,8.0
+2133760,Tiny Bookshop,24,19,4,9,24.0,19.0
+1167630,Teardown,24,15,6,5,8.0,6.0
+3164330,Infinity Nikki,24,18,6,10,14.0,12.0
+214950,Total War: ROME II - Emperor Edition,24,17,5,8,11.0,9.0
+552500,Warhammer: Vermintide 2,24,17,3,7,7.0,7.0
+1282100,Remnant II,24,18,2,6,8.0,8.0
+581320,Insurgency: Sandstorm,23,14,5,7,10.0,7.0
+400,Portal,23,19,2,1,10.0,9.0
+203770,Crusader Kings II,23,10,4,8,8.0,4.0
+1621690,Core Keeper,23,19,3,4,10.0,8.0
+582660,Black Desert,23,16,3,4,9.0,6.0
+305620,The Long Dark,23,18,4,4,6.0,6.0
+21690,Resident Evil 5,22,14,4,3,10.0,6.0
+2768430,ATLYSS,22,18,2,4,10.0,9.0
+1343400,RuneScape,22,13,7,8,9.0,6.0
+782330,DOOM Eternal,22,14,4,3,8.0,7.0
+3372980,Tower Wizard,22,20,2,2,9.0,8.0
+2303350,Sticky Business,22,14,4,2,8.0,7.0
+2225070,Trackmania,22,9,9,7,12.0,7.0
+1604270,Broken Arrow,22,10,7,8,14.0,8.0
+3557620,Blue Archive,22,15,6,11,13.0,8.0
+3560320,King of Meat - Technical Test,21,12,0,1,9.0,9.0
+2161700,Persona 3 Reload,21,13,5,4,10.0,7.0
+2688950,Planet Coaster 2,21,10,2,4,8.0,6.0
+1432860,Sun Haven,21,12,5,4,10.0,6.0
+1430190,Killing Floor 3,21,15,5,9,21.0,15.0
+470220,UNO,21,16,3,4,8.0,8.0
+1690940,DELTARUNE (Chapter 1 & 2 DEMO),21,16,3,4,2.0,2.0
+1328670,Mass Effect™ Legendary Edition,21,19,3,4,5.0,4.0
+1054490,Wingspan,21,9,9,6,2.0,2.0
+2134320,ENA: Dream BBQ,21,17,1,0,3.0,3.0
+2967990,Train Sim World® 5,21,8,8,9,8.0,4.0
+2742830,Monster Train 2,21,13,4,8,8.0,5.0
+246900,Viscera Cleanup Detail,21,15,0,4,8.0,7.0
+34330,Total War: SHOGUN 2,21,12,3,7,8.0,6.0
+204360,Castle Crashers,21,19,1,3,15.0,14.0
+1238860,Battlefield 4™,21,19,3,4,15.0,13.0
+1238810,Battlefield™ V,21,15,5,4,10.0,10.0
+1774580,STAR WARS Jedi: Survivor™,21,11,7,6,5.0,3.0
+361420,ASTRONEER,20,15,3,4,10.0,7.0
+232090,Killing Floor 2,20,18,1,5,11.0,10.0
+2552430,KINGDOM HEARTS -HD 1.5+2.5 ReMIX-,20,12,5,3,13.0,8.0
+383980,Rivals of Aether,20,11,3,5,6.0,4.0
+1005300,The Jackbox Party Pack 6,20,10,4,4,8.0,5.0
+1118310,RetroArch,20,15,1,4,10.0,8.0
+2881650,Content Warning,20,13,1,1,6.0,5.0
+3556750,"Warhammer 40,000: Dawn of War - Definitive Edition",20,18,4,6,20.0,18.0
+1172380,STAR WARS Jedi: Fallen Order™,20,12,4,3,9.0,7.0
+669330,Mechabellum,20,8,8,10,9.0,5.0
+1466860,Age of Empires IV: Anniversary Edition,19,11,4,5,8.0,7.0
+2584990,Shadowverse: Worlds Beyond,19,12,5,12,13.0,8.0
+2780980,LOCKDOWN Protocol,19,15,1,1,5.0,5.0
+246620,Plague Inc: Evolved,19,12,2,5,8.0,6.0
+312060,FINAL FANTASY XIV Online Free Trial,19,12,4,7,12.0,8.0
+307690,Sleeping Dogs: Definitive Edition,19,13,3,3,5.0,4.0
+1790600,DRAGON BALL: Sparking! ZERO,19,10,5,2,3.0,3.0
+457140,Oxygen Not Included,19,11,4,2,10.0,7.0
+610180,The Jackbox Party Pack 4,19,12,2,3,10.0,7.0
+335300,DARK SOULS™ II: Scholar of the First Sin,19,16,2,5,5.0,5.0
+3195790,White Knuckle,19,11,3,8,6.0,5.0
+1127500,Mini Motorways,18,11,3,1,12.0,8.0
+1092790,Inscryption,18,13,2,4,11.0,9.0
+1139980,Travellers Rest,18,11,5,4,6.0,6.0
+209000,Batman™: Arkham Origins,18,16,2,4,8.0,7.0
+225540,Just Cause 3,18,11,2,3,3.0,2.0
+233860,Kenshi,18,12,3,6,7.0,6.0
+2157560,Granblue Fantasy Versus: Rising,18,9,5,5,11.0,6.0
+814380,Sekiro™: Shadows Die Twice,18,15,1,5,8.0,6.0
+2513280,SONIC X SHADOW GENERATIONS,18,8,5,5,2.0,2.0
+2567870,Chained Together,18,16,1,0,3.0,3.0
+975370,Dwarf Fortress,18,12,2,3,6.0,4.0
+996580,Spyro™ Reignited Trilogy,18,13,3,1,10.0,8.0
+2661300,Grounded 2,18,13,2,8,18.0,13.0
+1943950,Escape the Backrooms,18,13,3,3,5.0,5.0
+1817070,Marvel’s Spider-Man Remastered,18,12,3,5,9.0,7.0
+1824220,Chivalry 2,18,10,2,7,10.0,6.0
+266410,iRacing,18,5,5,8,4.0,3.0
+2904000,The Spell Brigade,18,10,1,6,3.0,3.0
+3921890,RACCOIN: Coin Pusher Roguelike Playtest,18,17,1,1,18.0,17.0
+535930,Two Point Hospital,18,14,3,5,13.0,10.0
+304390,For Honor,18,12,7,5,9.0,8.0
+2754380,The Roottrees are Dead,18,16,1,4,5.0,5.0
+2680010,The First Berserker: Khazan,18,11,4,3,2.0,2.0
+362890,Black Mesa,17,14,3,2,4.0,4.0
+2074920,The First Descendant,17,13,0,2,6.0,5.0
+1222140,Detroit: Become Human,17,15,1,3,6.0,4.0
+200260,Batman: Arkham City GOTY,17,11,4,4,6.0,5.0
+2399830,ARK: Survival Ascended,17,11,3,1,4.0,2.0
+1084600,My Time at Sandrock,17,11,0,4,9.0,7.0
+729040,Borderlands GOTY Enhanced,17,15,1,3,10.0,10.0
+268910,Cuphead,17,11,3,1,4.0,3.0
+48700,Mount & Blade: Warband,17,11,2,4,8.0,4.0
+22330,The Elder Scrolls IV: Oblivion Game of the Year Edition (2009),17,13,1,3,4.0,2.0
+720620,TaleSpire,17,4,9,8,5.0,2.0
+601150,Devil May Cry 5,17,15,1,1,4.0,4.0
+2669320,EA SPORTS FC 25,17,10,7,5,8.0,6.0
+1244460,Jurassic World Evolution 2,17,15,0,3,5.0,4.0
+242760,The Forest,17,13,2,2,3.0,2.0
+1286680,Tiny Tina's Wonderlands,17,7,5,6,3.0,3.0
+268500,XCOM 2,17,14,1,4,6.0,6.0
+1941540,Mafia: The Old Country,17,13,2,5,17.0,13.0
+220,Half-Life 2,17,13,1,3,5.0,4.0
+1928420,Farlight 84,16,12,5,6,16.0,12.0
+2841820,Jump Ship Demo,16,14,1,2,,
+774801,Crab Champions,16,11,5,5,9.0,5.0
+2325290,Sky: Children of the Light,16,11,5,3,2.0,2.0
+495420,State of Decay 2,16,11,4,2,4.0,3.0
+2276930,Chillquarium,16,9,4,4,2.0,1.0
+356190,Middle-earth™: Shadow of War™,16,10,7,4,6.0,3.0
+2140510,Town of Salem 2,16,6,6,7,7.0,5.0
+2071280,Ravenswatch,16,9,4,4,4.0,3.0
+2417610,METAL GEAR SOLID Δ: SNAKE EATER,16,14,5,7,16.0,14.0
+1229490,ULTRAKILL,16,6,4,3,8.0,4.0
+2427700,Backpack Battles,16,9,3,3,6.0,4.0
+3014080,The Hundred Line -Last Defense Academy-,16,8,6,6,5.0,3.0
+2916430,Fast Food Simulator,16,11,3,1,5.0,4.0
+599140,Graveyard Keeper,16,14,2,2,6.0,5.0
+638970,Yakuza 0,16,10,6,7,7.0,4.0
+1385380,Across the Obelisk,16,8,3,4,5.0,3.0
+977950,A Dance of Fire and Ice,16,8,4,3,6.0,4.0
+433340,Slime Rancher,16,12,3,2,6.0,5.0
+986130,Shadows of Doubt,15,11,1,4,4.0,4.0
+667970,VTOL VR,15,7,4,8,1.0,1.0
+860510,Little Nightmares II,15,9,5,3,7.0,4.0
+1285190,Borderlands® 4,15,15,3,3,15.0,15.0
+311690,Enter the Gungeon,15,12,2,3,2.0,2.0
+1645820,SurrounDead,15,13,1,1,6.0,5.0
+1669000,Age of Wonders 4,15,9,5,6,9.0,7.0
+70,Half-Life,15,12,3,1,7.0,6.0
+3017860,DOOM: The Dark Ages,15,8,3,8,8.0,5.0
+3478870,GeoGuessr Steam Edition,15,10,3,5,7.0,5.0
+282800,100% Orange Juice,15,9,1,0,5.0,5.0
+235800,Audiosurf 2,15,7,5,5,7.0,4.0
+2016590,Dark and Darker,15,11,2,3,1.0,1.0
+1206560,WorldBox - God Simulator,15,9,3,3,3.0,3.0
+1102190,Monster Train,15,6,5,3,2.0,2.0
+2589500,Whisper of the House,15,11,4,4,15.0,11.0
+2488620,F1® 24,15,6,2,7,3.0,2.0
+972660,Spiritfarer®: Farewell Edition,15,9,4,3,2.0,2.0
+418530,Spelunky 2,15,9,7,7,8.0,5.0
+2300320,Farming Simulator 25,15,9,2,2,6.0,5.0
+1147860,UFO 50,15,11,1,2,5.0,5.0
+2321470,Deep Rock Galactic: Survivor,15,12,3,3,7.0,5.0
+2221490,Tom Clancy's The Division 2,15,13,0,1,7.0,7.0
+247080,Crypt of the NecroDancer,14,10,2,1,5.0,4.0
+2420510,HoloCure - Save the Fans!,14,10,3,3,4.0,4.0
+2274620,Discounty,14,13,1,4,14.0,13.0
+1129580,Medieval Dynasty,14,11,2,3,8.0,7.0
+3244220,A Game About Digging A Hole,14,12,1,0,4.0,4.0
+3347820,CloverPit Demo,14,11,2,1,8.0,7.0
+1151640,Horizon Zero Dawn™ Complete Edition,14,8,2,5,6.0,4.0
+1030840,Mafia: Definitive Edition,14,9,3,3,9.0,8.0
+1446780,MONSTER HUNTER RISE,14,10,2,2,6.0,4.0
+493340,Planet Coaster,14,9,1,3,5.0,4.0
+460930,Tom Clancy's Ghost Recon® Wildlands,14,11,0,2,5.0,5.0
+552520,Far Cry 5,14,11,1,2,3.0,3.0
+3104410,Terminull Brigade™,14,12,1,3,14.0,12.0
+1637320,Dome Keeper,14,9,2,5,4.0,4.0
+3489700,Stellar Blade™,14,9,3,3,5.0,3.0
+674940,Stick Fight: The Game,14,11,3,0,7.0,7.0
+926990,WolfQuest: Anniversary Edition,14,7,4,3,7.0,5.0
+3763830,Dead as Disco Demo,14,9,2,3,7.0,5.0
+1404850,Luck be a Landlord,14,12,1,0,5.0,5.0
+629730,Blade & Sorcery,14,9,2,1,2.0,2.0
+1363080,Manor Lords,14,9,2,3,3.0,3.0
+1714040,Super Auto Pets,14,10,3,6,8.0,5.0
+1235140,Yakuza: Like a Dragon,14,9,4,6,4.0,3.0
+1716740,Starfield,14,12,1,6,7.0,6.0
+843380,Super Animal Royale,14,7,2,4,5.0,4.0
+1250410,Microsoft Flight Simulator (2020),14,8,2,8,8.0,5.0
+1934680,Age of Mythology: Retold,14,5,7,3,8.0,4.0
+980610,Quaver,14,8,3,1,6.0,6.0
+211820,Starbound,14,9,2,1,7.0,5.0
+219990,Grim Dawn,14,8,3,2,7.0,5.0
+221040,Resident Evil 6,14,11,1,5,4.0,4.0
+1293830,Forza Horizon 4,13,9,3,2,5.0,3.0
+262060,Darkest Dungeon®,13,11,2,1,5.0,5.0
+1501750,Lords of the Fallen,13,10,1,1,9.0,7.0
+1449690,The Walking Dead: The Telltale Definitive Series,13,10,3,2,4.0,4.0
+1536610,OpenTTD,13,10,1,3,6.0,4.0
+527230,For The King,13,9,3,4,3.0,3.0
+3059520,F1® 25,13,7,3,5,6.0,5.0
+22370,Fallout 3 - Game of the Year Edition,13,9,3,0,4.0,4.0
+1557740,ROUNDS,13,7,4,1,5.0,4.0
+1466060,Tainted Grail: The Fall of Avalon,13,7,1,3,4.0,4.0
+1455840,Dorfromantik,13,11,0,0,4.0,3.0
+1465360,SnowRunner,13,9,2,4,7.0,5.0
+2668510,Red Dead Redemption,13,11,2,2,3.0,3.0
+1066780,Transport Fever 2,13,7,4,6,4.0,3.0
+239030,"Papers, Please",13,12,0,0,6.0,6.0
+1239080,Door Kickers 2,13,7,1,2,4.0,3.0
+233450,Prison Architect,13,11,1,1,6.0,6.0
+212480,Sonic & All-Stars Racing Transformed Collection,13,6,5,3,6.0,3.0
+228380,Wreckfest,13,6,4,1,7.0,5.0
+213610,Sonic Adventure™ 2,13,8,3,2,2.0,2.0
+2216830,The Jackbox Party Pack 10,13,6,2,0,3.0,2.0
+1118200,People Playground,13,7,2,5,5.0,4.0
+1088850,Marvel's Guardians of the Galaxy,13,9,2,2,4.0,3.0
+1063730,New World: Aeternum,13,8,3,2,6.0,4.0
+1135690,Unpacking,13,12,0,2,4.0,4.0
+2400510,Dungeons & Degenerate Gamblers,13,10,2,1,6.0,5.0
+3400570,Cursed Companions Demo,13,10,1,2,8.0,6.0
+518790,theHunter: Call of the Wild™,13,9,1,3,5.0,4.0
+3058630,Assetto Corsa EVO,13,4,6,7,4.0,2.0
+2666510,Rusty's Retirement,13,7,2,5,3.0,2.0
+2625420,Drive Beyond Horizons,13,10,2,3,4.0,4.0
+2652000,The Jackbox Naughty Pack,13,2,5,6,6.0,2.0
+924970,Back 4 Blood,13,10,1,1,8.0,7.0
+35140,Batman: Arkham Asylum GOTY Edition,13,11,2,4,9.0,8.0
+1693980,Dead Space,13,10,2,3,5.0,5.0
+1296610,Peglin,13,9,1,2,3.0,3.0
+327030,Worms W.M.D,13,7,6,5,6.0,4.0
+1612420,Suit for Hire,13,8,2,2,6.0,6.0
+753640,Outer Wilds,13,11,1,2,4.0,4.0
+403640,Dishonored 2,13,9,3,2,4.0,4.0
+39140,FINAL FANTASY VII,13,7,3,2,6.0,3.0
+546560,Half-Life: Alyx,12,8,1,2,3.0,2.0
+359870,FINAL FANTASY X/X-2 HD Remaster,12,9,1,4,7.0,6.0
+1056640,Phantasy Star Online 2 New Genesis,12,6,3,4,5.0,4.0
+1196590,Resident Evil Village,12,10,0,1,7.0,7.0
+805550,Assetto Corsa Competizione,12,6,3,5,6.0,3.0
+2739990,Mahjong Soul,12,7,4,6,8.0,5.0
+32470,STAR WARS™ Empire at War: Gold Pack,12,8,1,2,3.0,2.0
+1336490,Against the Storm,12,9,2,1,5.0,5.0
+1337520,Risk of Rain Returns,12,8,1,1,5.0,4.0
+1657630,Slime Rancher 2,12,9,2,2,8.0,6.0
+812140,Assassin's Creed Odyssey,12,8,2,3,6.0,5.0
+471710,Rec Room,12,5,3,2,3.0,2.0
+2212330,Your Only Move Is HUSTLE,12,7,5,5,4.0,2.0
+1113000,Persona 4 Golden,12,9,3,2,7.0,7.0
+2066020,Soulstone Survivors,12,7,2,2,6.0,6.0
+2124490,SILENT HILL 2,12,7,4,2,4.0,4.0
+1164940,Trepang2,12,10,1,4,6.0,4.0
+920210,LEGO® Star Wars™: The Skywalker Saga,12,9,2,2,3.0,3.0
+779340,Total War: THREE KINGDOMS,12,6,4,1,5.0,4.0
+34030,Total War: NAPOLEON - Definitive Edition,12,9,3,1,4.0,3.0
+480490,Prey,12,10,1,0,2.0,2.0
+3061810,Like a Dragon: Pirate Yakuza in Hawaii,12,7,2,2,2.0,2.0
+490110,The Precinct,12,8,3,3,6.0,4.0
+3247750,Mycopunk,12,9,4,1,8.0,6.0
+3815860,Digimon Story Time Stranger Demo,11,11,1,0,11.0,11.0
+582160,Assassin's Creed Origins,11,7,1,0,3.0,2.0
+3404800,Chrono Odyssey Playtest,11,11,0,0,,
+2076010,UNDER NIGHT IN-BIRTH II Sys:Celes,11,7,1,3,6.0,5.0
+2073250,Rift of the NecroDancer,11,9,1,3,7.0,5.0
+1458140,Pacific Drive,11,7,2,1,2.0,2.0
+3228590,Deadzone Rogue,11,9,0,2,4.0,4.0
+590830,s&box,11,9,2,0,5.0,5.0
+3199170,BLOODSTRIKE,11,6,3,4,5.0,4.0
+2600,Vampire: The Masquerade - Bloodlines,11,8,1,2,7.0,6.0
+477160,Human Fall Flat,11,9,0,0,5.0,5.0
+10180,Call of Duty: Modern Warfare 2 (2009),11,7,3,2,5.0,4.0
+1237970,Titanfall® 2,11,8,1,1,5.0,3.0
+213670,South Park™: The Stick of Truth™,11,10,1,2,3.0,3.0
+200710,Torchlight II,11,4,2,4,3.0,2.0
+2424010,Parcel Simulator,11,8,0,1,6.0,5.0
+1128810,RISK: Global Domination,11,7,4,5,7.0,4.0
+239820,Game Dev Tycoon,11,11,0,1,2.0,2.0
+216150,MapleStory,11,8,2,6,6.0,6.0
+2864560,Rune Factory: Guardians of Azuma,11,8,2,6,6.0,3.0
+386940,Ultimate Chicken Horse,11,9,2,1,5.0,4.0
+244850,Space Engineers,11,11,0,2,5.0,5.0
+325610,Total War: ATTILA,11,7,2,2,2.0,2.0
+961200,Predecessor,11,10,2,2,5.0,5.0
+1677740,Stumble Guys,11,6,2,1,6.0,4.0
+2683150,Ale & Tale Tavern,11,10,1,1,3.0,2.0
+2677660,Indiana Jones and the Great Circle,11,6,4,1,6.0,4.0
+916440,Anno 1800,11,9,0,2,5.0,5.0
+418370,Resident Evil 7 Biohazard,11,8,3,4,8.0,7.0
+2824490,He is Coming,11,8,2,5,10.0,8.0
+1593500,God of War,11,7,3,3,3.0,3.0
+787480,Phoenix Wright: Ace Attorney Trilogy,11,10,0,0,4.0,4.0
+400750,Call to Arms - Gates of Hell: Ostfront,11,6,4,2,,
+261640,Borderlands: The Pre-Sequel,11,10,0,4,6.0,6.0
+1643320,S.T.A.L.K.E.R. 2: Heart of Chornobyl,11,9,2,0,3.0,3.0
+794260,Outward,11,8,1,2,1.0,1.0
+2992820,Shape of Dreams Demo,11,11,0,2,8.0,8.0
+16900,GROUND BRANCH,11,5,5,5,3.0,2.0
+450540,"Hot Dogs, Horseshoes & Hand Grenades",11,10,0,1,5.0,5.0
+3108510,FlyKnight,11,10,1,0,2.0,2.0
+304930,Unturned,11,7,1,3,4.0,3.0
+1552350,The Jackbox Party Pack 8,11,8,1,1,5.0,3.0
+3749680,Demon Bluff Playtest,11,9,2,4,11.0,9.0
+3525400,Quarantine Zone: The Last Check Demo,11,11,0,0,3.0,3.0
+47810,Dragon Age: Origins - Ultimate Edition,10,8,2,1,5.0,5.0
+380600,Fishing Planet,10,7,1,0,,
+376210,The Isle,10,8,0,0,2.0,2.0
+2488370,Cash Cleaner Simulator,10,9,0,1,6.0,6.0
+2909110,Nuclear Nightmare,10,8,0,1,6.0,6.0
+341800,Keep Talking and Nobody Explodes,10,8,2,1,5.0,4.0
+434170,The Jackbox Party Pack 3,10,10,0,0,6.0,6.0
+346010,Besiege,10,8,2,1,7.0,6.0
+265630,Fistful of Frags,10,4,5,1,5.0,3.0
+1809540,Nine Sols,10,5,3,4,3.0,2.0
+1845910,Dragon Age™: The Veilguard,10,7,0,1,4.0,4.0
+1222680,Need for Speed™ Heat,10,7,2,1,4.0,2.0
+1150440,Aliens: Dark Descent,10,6,4,3,3.0,3.0
+2749770,Galaxy Burger,10,6,2,1,5.0,4.0
+1049590,Eternal Return,10,4,4,1,4.0,2.0
+1063420,Void Crew,10,5,2,5,4.0,2.0
+2315690,WWE 2K24,10,6,1,0,2.0,2.0
+2322010,God of War Ragnarök,10,6,3,4,4.0,2.0
+1272320,Diplomacy is Not an Option,10,7,0,1,3.0,3.0
+1272080,PAYDAY 3,10,9,1,0,4.0,4.0
+2141730,Backrooms: Escape Together,10,8,1,0,2.0,2.0
+1184370,Pathfinder: Wrath of the Righteous - Enhanced Edition,10,8,1,2,1.0,1.0
+2698780,ContractVille,10,7,2,1,1.0,1.0
+834530,Yakuza Kiwami,10,6,4,4,4.0,2.0
+2208570,Dark Hours,10,9,1,0,5.0,5.0
+2072450,Like a Dragon: Infinite Wealth,10,7,0,2,5.0,5.0
+2869860,Monster Prom 4: Monster Con,10,6,0,2,3.0,2.0
+3480,Peggle Deluxe,10,7,1,0,1.0,1.0
+636480,Ravenfield,10,4,0,4,5.0,3.0
+17390,Spore,10,9,1,1,3.0,3.0
+3092660,Reverse: 1999,10,5,5,2,3.0,2.0
+3692660,The New Flesh,10,6,3,3,1.0,1.0
+3204250,Lost But Found,10,9,0,1,2.0,2.0
+282440,Quake Live,10,3,2,3,6.0,3.0
+502500,ACE COMBAT™7: SKIES UNKNOWN,10,6,3,2,3.0,3.0
+4700,Total War: MEDIEVAL II - Definitive Edition,10,8,0,2,3.0,2.0
+1154030,Titan Quest II,10,10,0,0,10.0,10.0
+648350,Jurassic World Evolution,10,7,1,0,2.0,2.0
+699130,World War Z,10,3,5,5,4.0,2.0
+1888160,ARMORED CORE™ VI FIRES OF RUBICON™,10,7,1,3,4.0,3.0
+1850960,The Jackbox Party Pack 9,10,5,0,1,3.0,2.0
+866570,System Shock 2: 25th Anniversary Remaster,9,6,2,0,3.0,3.0
+872670,SCP: 5K (Alpha Testing),9,7,1,0,3.0,2.0
+200210,Realm of the Mad God Exalt,9,7,2,1,2.0,2.0
+1399720,Antimatter Dimensions,9,6,2,3,1.0,1.0
+1332010,Stray,9,6,2,3,4.0,3.0
+1388770,Cruelty Squad,9,7,1,0,4.0,3.0
+2515020,FINAL FANTASY XVI,9,8,0,2,2.0,2.0
+859580,Imperator: Rome,9,4,1,1,,
+934700,Dead Island 2,9,5,3,2,4.0,3.0
+898580,Premium Bowling,9,1,8,7,2.0,1.0
+601510,Yu-Gi-Oh! Duel Links,9,3,3,3,6.0,3.0
+3651790,BALL x PIT Demo,9,9,0,1,5.0,5.0
+582500,We Were Here,9,9,0,0,1.0,1.0
+3217940,Fate Trigger Playtest,9,9,0,1,9.0,9.0
+508440,Totally Accurate Battle Simulator,9,8,0,2,5.0,5.0
+2581950,Tiny Aquarium,9,6,2,6,3.0,2.0
+598980,The Coin Game,9,7,0,1,1.0,1.0
+568220,Lobotomy Corporation,9,7,1,0,2.0,1.0
+1173820,FINAL FANTASY VI,9,6,2,0,6.0,4.0
+2478970,Tomb Raider I-III Remastered Starring Lara Croft,9,8,1,1,1.0,1.0
+1017180,The Long Drive,9,9,0,1,2.0,2.0
+761890,Albion Online,9,7,2,1,6.0,5.0
+774461,The Jackbox Party Pack 5,9,7,0,0,2.0,2.0
+2168680,Nuclear Option,9,6,0,4,3.0,2.0
+2667120,Ballionaire,9,4,2,0,2.0,2.0
+1989270,Slay the Princess — The Pristine Cut,9,8,1,1,5.0,4.0
+2132850,Rabbit and Steel,9,6,2,2,4.0,4.0
+2273430,BlazBlue Entropy Effect,9,5,3,2,7.0,4.0
+2344520,Diablo® IV,9,4,4,3,5.0,3.0
+365590,Tom Clancy's The Division,9,8,0,1,4.0,3.0
+2366980,Thank Goodness You're Here!,9,8,0,2,4.0,4.0
+2338770,NBA 2K24,9,5,1,3,,
+72850,The Elder Scrolls V: Skyrim,9,6,1,3,4.0,2.0
+2561580,Horizon Zero Dawn™ Remastered,9,3,5,4,4.0,2.0
+1611600,WARNO,9,5,2,4,4.0,2.0
+2378900,The Coffin of Andy and Leyley,9,9,0,0,2.0,2.0
+952060,Resident Evil 3,9,8,1,3,4.0,3.0
+960990,Beyond: Two Souls,9,7,0,0,5.0,5.0
+977400,Cell to Singularity - Evolution Never Ends,9,6,1,0,2.0,1.0
+2051620,Enlisted,9,6,1,4,2.0,2.0
+2054970,Dragon's Dogma 2,9,8,0,0,5.0,4.0
+1218210,Coromon,9,6,3,1,3.0,3.0
+2922410,Achilles: Survivor,9,4,1,4,6.0,4.0
+2231380,Ghost Recon Breakpoint,9,2,3,3,1.0,1.0
+1113560,NieR Replicant ver.1.22474487139...,9,4,3,1,2.0,1.0
+1895880,Ratchet & Clank: Rift Apart,9,7,1,0,4.0,3.0
+1904540,Football Manager 2023,9,2,3,5,2.0,1.0
+1818450,STALCRAFT: X,9,5,3,3,4.0,3.0
+2940200,Haste Demo,9,7,2,0,1.0,1.0
+678950,DRAGON BALL FighterZ,9,7,1,1,5.0,4.0
+1066890,Automobilista 2,9,5,2,5,5.0,4.0
+2551020,One-armed robber,9,8,0,1,3.0,3.0
+2358720,Black Myth: Wukong,9,8,0,2,5.0,5.0
+1171690,Wayfinder,9,2,4,2,1.0,1.0
+3564860,Stellar Blade™ Demo,9,9,0,0,3.0,3.0
+3424520,Monster Hunter Wilds Benchmark,9,7,1,0,2.0,1.0
+2781320,SMITE 2 - Public Test,9,1,5,4,1.0,1.0
+412020,Metro Exodus,9,5,3,0,4.0,2.0
+1259420,Days Gone,9,7,2,1,4.0,3.0
+312520,Rain World,9,4,5,2,,
+1676840,For The King II,9,6,2,4,7.0,5.0
+1675830,1000xRESIST,9,6,0,2,2.0,1.0
+861540,Dicey Dungeons,8,6,0,3,5.0,4.0
+1265820,Fights in Tight Spaces,8,7,0,2,1.0,1.0
+1353230,Bomb Rush Cyberfunk,8,5,1,3,5.0,3.0
+1371980,No Rest for the Wicked,8,6,0,4,3.0,3.0
+2477290,Half-Life 2 RTX,8,7,1,0,1.0,1.0
+933110,Age of Empires III: Definitive Edition,8,4,2,0,3.0,3.0
+2545710,Tony Hawk's™ Pro Skater™ 3 + 4,8,4,1,4,5.0,3.0
+2484110,FINAL FANTASY VII EVER CRISIS,8,5,2,1,3.0,2.0
+1494810,Mortal Sin,8,6,1,0,6.0,5.0
+409710,BioShock Remastered,8,7,1,0,5.0,5.0
+377840,FINAL FANTASY IX,8,6,0,0,1.0,1.0
+2427520,ARC Raiders Playtest,8,8,0,0,,
+617290,Remnant: From the Ashes,8,5,3,2,3.0,2.0
+1677280,Company of Heroes 3,8,5,2,1,4.0,3.0
+1732430,Neighbors: Suburban Warfare,8,2,4,3,,
+1730700,We Love Katamari REROLL+ Royal Reverie,8,7,0,0,5.0,5.0
+1599340,Lost Ark,8,8,0,1,4.0,4.0
+1242980,KeyWe,8,6,1,1,3.0,2.0
+1227530,Partisans 1941,8,3,4,1,5.0,2.0
+2933130,The Lord of the Rings: Return to Moria™,8,7,1,1,2.0,2.0
+2933080,Crime Boss: Rockay City,8,6,1,1,1.0,1.0
+2903690,Horny Villa,8,5,1,3,3.0,2.0
+1473350,(the) Gnorp Apologue,8,6,1,1,4.0,3.0
+1325200,Nioh 2 – The Complete Edition,8,7,1,3,,
+1321440,Cassette Beasts,8,7,1,1,2.0,2.0
+1382330,Persona 5 Strikers,8,5,3,3,2.0,2.0
+1378990,Crash Bandicoot™ 4: It’s About Time,8,4,1,0,1.0,1.0
+621060,PC Building Simulator,8,7,1,1,3.0,3.0
+1922560,Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition,8,2,3,5,5.0,2.0
+2291760,Papa's Freezeria Deluxe,8,5,0,1,3.0,3.0
+978300,Saints Row The Third Remastered,8,2,5,4,8.0,2.0
+1607250,MY HERO ULTRA RUMBLE,8,4,2,5,4.0,4.0
+312660,Sniper Elite 4,8,5,2,0,4.0,2.0
+1016920,Unrailed!,8,7,1,0,5.0,5.0
+2356780,Dungeon Clawler,8,6,2,0,3.0,2.0
+2951630,Total War: PHARAOH DYNASTIES,8,7,1,2,3.0,3.0
+666140,My Time at Portia,8,6,2,3,3.0,3.0
+673880,"Warhammer 40,000: Mechanicus",8,3,2,4,3.0,2.0
+231430,Company of Heroes 2,8,7,0,0,3.0,3.0
+1161580,Hardspace: Shipbreaker,8,7,1,1,5.0,5.0
+1875830,Shin Megami Tensei V: Vengeance,8,3,3,4,5.0,3.0
+32440,LEGO® Star Wars™: The Complete Saga,8,6,1,0,2.0,2.0
+24780,SimCity 4 Deluxe,8,6,2,1,2.0,2.0
+224260,No More Room in Hell,8,6,0,2,5.0,4.0
+671860,BattleBit Remastered,8,7,0,1,4.0,4.0
+1125510,Snacko,8,4,2,7,2.0,2.0
+234140,Mad Max,8,6,1,1,3.0,3.0
+362620,Software Inc.,8,5,3,0,3.0,3.0
+360430,Mafia III: Definitive Edition,8,7,1,1,4.0,4.0
+813230,ANIMAL WELL,8,5,2,4,4.0,2.0
+2104890,RoadCraft,8,8,0,2,2.0,2.0
+2138710,Sifu,8,7,0,2,5.0,4.0
+799960,Wizard101,8,5,2,3,2.0,2.0
+2135150,Elin,8,4,2,4,6.0,3.0
+2162800,shapez 2,8,6,1,0,4.0,4.0
+1948280,Stacklands,8,7,1,0,5.0,4.0
+241930,Middle-earth™: Shadow of Mordor™,8,8,0,0,3.0,3.0
+1190000,Car Mechanic Simulator 2021,8,8,0,2,2.0,2.0
+204100,Max Payne 3,8,7,0,2,5.0,5.0
+770810,"Good Pizza, Great Pizza",8,6,2,3,6.0,5.0
+2582560,EA SPORTS™ Madden NFL 25,8,5,4,2,2.0,2.0
+219740,Don't Starve,8,8,0,1,6.0,6.0
+588430,Fallout Shelter,8,7,1,0,3.0,3.0
+3077390,MotoGP™25,8,2,2,6,5.0,2.0
+3259470,Papa's Pizzeria Deluxe,8,5,3,3,5.0,3.0
+3386470,The Hundred Line -Last Defense Academy- Demo Ver.,8,7,0,0,2.0,2.0
+501300,What Remains of Edith Finch,8,7,0,0,4.0,4.0
+1449560,Metro Exodus Enhanced Edition,8,7,1,1,3.0,3.0
+3066570,Aotenjo: Infinite Hands,8,2,4,3,3.0,1.0
+3156770,Witchfire,8,5,1,2,4.0,4.0
+3167550,Tiny Pasture,8,6,0,1,2.0,1.0
+3170150,Cairn Demo,8,6,1,0,4.0,3.0
+3373660,Look Outside,8,7,0,2,7.0,6.0
+22320,The Elder Scrolls III: Morrowind,8,5,1,1,,
+3504780,Wildgate,8,6,1,1,6.0,4.0
+3496000,"Ship, Inc.",8,7,0,1,1.0,1.0
+6060,"Star Wars: Battlefront 2 (Classic, 2005)",8,6,0,1,4.0,3.0
+3902570,Trails in the Sky 1st Chapter Demo,7,6,1,0,7.0,6.0
+3540,Peggle Nights,7,6,0,0,2.0,1.0
+6910,Deus Ex: Game of the Year Edition,7,3,3,1,4.0,2.0
+3595150,UNBEATABLE Demo,7,4,0,1,2.0,2.0
+3596660,ENDLESS™ Legend 2 Demo,7,6,1,1,7.0,6.0
+3526590,Killing Floor 3 Playtest,7,7,0,0,,
+3527760,RoboCop: Rogue City - Unfinished Business,7,5,1,0,3.0,2.0
+3504830,Wildgate Community Preview,7,7,0,0,,
+3483740,Cast n Chill,7,7,0,1,1.0,1.0
+3151380,Small Spaces,7,3,3,3,1.0,1.0
+3104970,Backyard Baseball '01,7,4,1,1,6.0,4.0
+594570,Total War: WARHAMMER II,7,3,2,0,4.0,3.0
+447040,Watch_Dogs 2,7,5,1,3,2.0,2.0
+21090,F.E.A.R.,7,5,0,0,6.0,4.0
+17410,Mirror's Edge,7,6,1,0,4.0,3.0
+641990,The Escapists 2,7,6,0,0,4.0,4.0
+637650,FINAL FANTASY XV WINDOWS EDITION,7,5,1,2,4.0,3.0
+532210,Life is Strange 2,7,3,2,0,1.0,1.0
+528230,SYNTHETIK,7,3,3,1,,
+586140,BlazBlue Centralfiction,7,4,1,3,1.0,1.0
+3347400,GIRLS' FRONTLINE 2: EXILIUM,7,7,0,1,4.0,4.0
+3218540,White Knuckle Demo,7,5,1,0,2.0,2.0
+3226530,Tower Dominion,7,4,1,1,5.0,4.0
+8870,BioShock Infinite,7,6,0,3,2.0,2.0
+9450,"Warhammer 40,000: Dawn of War - Soulstorm",7,5,0,0,4.0,3.0
+1404210,Red Dead Online,7,6,1,0,2.0,2.0
+304240,Resident Evil,7,5,1,2,4.0,4.0
+1593030,Terra Nil,7,4,2,0,5.0,3.0
+1451940,NEEDY GIRL OVERDOSE,7,7,0,0,2.0,2.0
+505460,Foxhole,7,5,0,4,4.0,3.0
+489630,"Warhammer 40,000: Gladius - Relics of War",7,2,3,3,1.0,1.0
+2280,DOOM + DOOM II,7,6,0,1,3.0,3.0
+2198150,Tiny Glade,7,5,0,1,3.0,2.0
+218680,Scribblenauts Unlimited,7,3,3,2,4.0,1.0
+2859390,Drive Beyond Horizons Demo,7,7,0,0,3.0,3.0
+2853590,Void War,7,2,2,4,5.0,2.0
+752590,A Plague Tale: Innocence,7,5,0,2,4.0,2.0
+745920,Temtem,7,4,3,3,4.0,3.0
+815370,Green Hell,7,6,1,1,2.0,2.0
+801800,Atomfall,7,5,0,1,,
+794800,Clue/Cluedo: Classic Edition,7,2,1,3,1.0,1.0
+1007040,EARTH DEFENSE FORCE 5,7,3,2,2,2.0,1.0
+1201240,BLEACH Brave Souls - 3D Action,7,4,1,2,5.0,3.0
+1203220,NARAKA: BLADEPOINT,7,3,1,2,4.0,2.0
+1999360,Placid Plastic Duck Simulator,7,6,0,0,1.0,1.0
+335240,Transformice,7,5,1,0,1.0,1.0
+240720,Getting Over It with Bennett Foddy,7,5,0,1,2.0,2.0
+242680,Nuclear Throne,7,5,2,1,2.0,2.0
+238010,Deus Ex: Human Revolution - Director's Cut,7,3,4,0,6.0,3.0
+2014780,X-Plane 12,7,1,3,5,2.0,1.0
+1150690,OMORI,7,6,0,0,3.0,3.0
+1127400,Mindustry,7,4,1,3,3.0,2.0
+212500,The Lord of the Rings Online™,7,6,1,2,4.0,4.0
+212910,Call of Duty: Black Ops II - Zombies,7,7,0,0,3.0,3.0
+2215260,Scott Pilgrim vs The World,7,4,2,0,3.0,2.0
+1815780,Asphalt Legends,7,4,2,0,1.0,1.0
+666150,Prehistoric Kingdom,7,4,2,2,2.0,2.0
+644930,They Are Billions,7,5,1,1,2.0,2.0
+440900,Conan Exiles,7,6,1,1,,
+32370,STAR WARS™ Knights of the Old Republic™,7,6,1,1,1.0,1.0
+2752180,No Sleep For Kaname Date - From AI: THE SOMNIUM FILES,7,5,2,2,7.0,5.0
+736220,Squad 44,7,3,1,3,2.0,2.0
+203160,Tomb Raider,7,4,1,3,3.0,3.0
+1062090,Timberborn,7,5,1,0,1.0,1.0
+221260,Little Inferno,7,5,2,0,3.0,2.0
+368260,Marvel's Midnight Suns,7,7,1,1,5.0,5.0
+1084160,Jagged Alliance 3,7,6,0,2,1.0,1.0
+2328750,My Little Universe,7,5,1,1,4.0,3.0
+2291060,EARTH DEFENSE FORCE 6,7,4,0,3,3.0,3.0
+110800,L.A. Noire,7,6,0,0,1.0,1.0
+976620,Enderal: Forgotten Stories (Special Edition),7,6,0,1,4.0,3.0
+960170,DJMAX RESPECT V,7,3,3,1,3.0,2.0
+960910,Heavy Rain,7,7,0,1,3.0,3.0
+312530,Duck Game,7,4,1,1,1.0,1.0
+249130,LEGO® MARVEL Super Heroes,7,3,2,4,2.0,2.0
+1703340,The Stanley Parable: Ultra Deluxe,7,6,1,1,2.0,1.0
+1691280,Maximum Football,7,4,0,1,2.0,2.0
+1607680,Bread & Fred,7,6,1,0,1.0,1.0
+252610,Death Road to Canada,7,6,0,0,1.0,1.0
+253230,A Hat in Time,7,4,1,1,1.0,1.0
+1222690,Dragon Age™ Inquisition,7,5,1,0,4.0,4.0
+1222700,A Way Out,7,6,0,0,1.0,1.0
+322190,SteamWorld Heist,7,2,3,3,1.0,1.0
+1243850,This Bed We Made,7,5,0,0,2.0,2.0
+1237320,Sonic Frontiers,7,5,0,3,2.0,2.0
+629820,Maneater,7,6,1,1,4.0,4.0
+1649080,Two Point Campus,7,5,1,1,2.0,1.0
+1492070,Sker Ritual,7,5,0,1,4.0,3.0
+1568590,Goose Goose Duck,7,6,1,1,2.0,2.0
+1548850,Six Days in Fallujah,7,4,1,0,3.0,2.0
+1549970,Aliens: Fireteam Elite,7,6,1,0,2.0,2.0
+1536090,Echoes of the Plum Grove,7,5,2,1,4.0,3.0
+1509960,PICO PARK,7,7,0,0,,
+1265860,NASCAR Heat 5,7,4,2,1,5.0,4.0
+1262350,SIGNALIS,7,6,0,1,5.0,5.0
+383870,Firewatch,7,6,1,1,4.0,3.0
+200510,XCOM: Enemy Unknown,7,7,0,1,3.0,3.0
+2429640,THRONE AND LIBERTY,7,4,2,4,5.0,2.0
+2408820,Luma Island,7,5,2,0,3.0,3.0
+851850,DRAGON BALL Z: KAKAROT,7,4,1,1,4.0,3.0
+848350,Katamari Damacy REROLL,7,4,3,3,6.0,3.0
+55150,"Warhammer 40,000: Space Marine - Anniversary Edition",7,4,0,3,2.0,2.0
+885970,Total War: ROME REMASTERED,7,5,1,0,,
+2477090,Mosa Lina,7,1,4,5,2.0,1.0
+2543510,GUNTOUCHABLES,7,6,1,1,7.0,6.0
+2524890,Pixel Gun 3D: PC Edition,7,7,0,0,1.0,1.0
+2499520,Be My Horde,7,3,1,3,2.0,2.0
+544730,Catan Universe,7,3,4,2,4.0,2.0
+12200,Bully: Scholarship Edition,7,5,1,1,3.0,2.0
+10500,Total War: EMPIRE - Definitive Edition,7,5,0,1,1.0,1.0
+520440,GUILTY GEAR Xrd REV 2,7,4,0,1,2.0,2.0
+513710,SCUM,7,6,1,0,2.0,2.0
+3454650,BitCraft Online,6,6,1,4,3.0,3.0
+524220,NieR:Automata™,6,6,0,0,1.0,1.0
+460790,Bayonetta,6,6,0,0,3.0,3.0
+518150,Intruder,6,3,1,1,3.0,2.0
+488790,South Park The Fractured But Whole,6,4,2,2,2.0,1.0
+491540,The Bus,6,2,2,0,3.0,2.0
+1462040,FINAL FANTASY VII REMAKE INTERGRADE,6,5,1,4,4.0,4.0
+290470,Onigiri,6,1,0,3,1.0,1.0
+292000,No More Room in Hell 2,6,6,0,0,,
+287980,Mini Metro,6,6,0,0,3.0,3.0
+286690,Metro 2033 Redux,6,6,1,1,3.0,3.0
+285310,RollerCoaster Tycoon: Deluxe,6,3,2,0,2.0,1.0
+1442170,KILLRUN,6,1,3,2,3.0,1.0
+298110,Far Cry 4,6,5,0,1,,
+1588010,PGA TOUR 2K23,6,4,0,2,,
+3028310,Nordhold,6,5,1,2,2.0,2.0
+8500,EVE Online,6,5,2,1,3.0,3.0
+3364880,Moral Dilemma: The Interview,6,5,0,0,2.0,2.0
+3339780,Desktop Survivors 98,6,5,0,2,2.0,2.0
+3213850,gogh: Focus with Your Avatar,6,3,2,1,3.0,1.0
+590380,Into the Breach,6,5,0,0,2.0,2.0
+573090,Stormworks: Build and Rescue,6,4,0,3,1.0,1.0
+562810,Monopoly Plus,6,2,3,2,4.0,1.0
+552990,World of Warships,6,4,2,2,4.0,2.0
+553420,TUNIC,6,4,0,1,1.0,1.0
+537800,Bomber Crew,6,5,1,1,,
+3461780,Is This Seat Taken? Demo,6,6,0,0,4.0,4.0
+2527500,MiSide,6,5,0,0,3.0,3.0
+2527390,Dead Rising Deluxe Remaster,6,4,1,2,5.0,4.0
+2492040,FATAL FURY: City of the Wolves,6,3,1,0,2.0,1.0
+2479810,Gray Zone Warfare,6,5,1,1,3.0,3.0
+2475490,Mouthwashing,6,6,0,0,1.0,1.0
+389730,TEKKEN 7,6,5,0,0,2.0,1.0
+386360,SMITE,6,5,0,1,2.0,2.0
+927380,Yakuza Kiwami 2,6,4,1,1,2.0,2.0
+881020,Granblue Fantasy: Relink,6,5,1,0,2.0,2.0
+410320,EARTH DEFENSE FORCE 4.1  The Shadow of New Despair,6,4,1,1,4.0,3.0
+2420110,Horizon Forbidden West™ Complete Edition,6,4,2,1,3.0,2.0
+2422870,Bronzebeard's Tavern,6,5,1,0,2.0,2.0
+2406770,Bodycam,6,2,1,1,,
+2368930,ISLANDERS: New Shores,6,4,1,2,3.0,2.0
+214490,Alien: Isolation,6,4,2,1,1.0,1.0
+983870,FOUNDRY,6,6,0,2,,
+70600,Worms Ultimate Mayhem,6,3,1,0,1.0,1.0
+78000,Bejeweled 3,6,6,0,0,2.0,2.0
+2552440,KINGDOM HEARTS HD 2.8 Final Chapter Prologue,6,4,2,0,3.0,2.0
+2544100,hoptix,6,1,4,1,3.0,1.0
+2338140,Dokapon Kingdom: Connect,6,3,4,0,2.0,2.0
+2290180,Riders Republic,6,5,1,1,1.0,1.0
+364360,Total War: WARHAMMER,6,5,0,1,1.0,1.0
+1065310,Evil West,6,6,0,1,,
+1059990,Trombone Champ,6,4,1,0,1.0,1.0
+1062160,Poly Bridge 2,6,3,3,1,,
+1002300,Fear & Hunger,6,4,2,0,3.0,2.0
+1003590,Tetris® Effect: Connected,6,2,3,1,5.0,2.0
+206420,Saints Row IV,6,5,1,0,2.0,2.0
+2680550,Hollywood Animal,6,3,0,2,2.0,2.0
+2644470,PICO PARK 2,6,3,0,1,1.0,1.0
+2615540,VOID/BREAKER,6,5,1,2,6.0,5.0
+2619650,Cauldron,6,5,2,1,1.0,1.0
+397460,The Jackbox Party Pack 2,6,5,0,0,3.0,3.0
+774361,Blasphemous,6,6,0,0,2.0,2.0
+744900,Dead Frontier 2,6,3,2,1,4.0,2.0
+40970,Stronghold Crusader HD,6,3,1,0,5.0,3.0
+2887520,The Midnight Walkers Playtest,6,6,0,0,,
+2836100,Gemporium,6,4,0,2,6.0,4.0
+2753900,The King is Watching,6,6,0,2,6.0,6.0
+2756920,Keep Driving,6,6,0,0,,
+218230,PlanetSide 2,6,2,3,3,1.0,1.0
+219150,Hotline Miami,6,5,1,0,2.0,2.0
+2240080,Spilled!,6,5,0,0,1.0,1.0
+2239150,Thronefall,6,4,0,1,4.0,3.0
+2226280,BAPBAP,6,5,1,1,4.0,3.0
+2218750,Halls of Torment,6,5,0,0,2.0,2.0
+2195250,EA SPORTS FC™ 24,6,3,2,3,2.0,1.0
+357190,Ultimate Marvel vs. Capcom 3,6,5,1,2,3.0,2.0
+349040,NARUTO SHIPPUDEN: Ultimate Ninja STORM 4,6,3,1,1,1.0,1.0
+1149620,Gas Station Simulator,6,4,0,0,2.0,2.0
+2016460,Tales of the Shire: A The Lord of The Rings™ Game,6,5,1,2,6.0,5.0
+2021910,FPS Chess,6,6,0,0,3.0,3.0
+2012510,Stormgate,6,5,1,1,6.0,5.0
+2004080,Furnish Master,6,4,0,0,4.0,4.0
+1971650,OCTOPATH TRAVELER II,6,5,2,1,4.0,4.0
+333640,Caves of Qud,6,4,0,2,5.0,4.0
+334230,Town of Salem,6,5,0,1,1.0,1.0
+1207650,Suzerain,6,6,1,1,4.0,4.0
+1202130,Starship Troopers: Terran Command,6,5,0,0,3.0,3.0
+1173770,FINAL FANTASY,6,5,1,0,2.0,2.0
+2763670,Arctic Eggs,6,3,3,1,3.0,2.0
+2741670,MINDWAVE Demo,6,3,2,0,1.0,1.0
+65800,Dungeon Defenders,6,4,0,3,3.0,3.0
+731040,The Invincible,6,3,3,1,1.0,1.0
+722060,Dominions 5,6,2,3,0,4.0,2.0
+718670,Cultist Simulator,6,4,1,1,3.0,2.0
+719890,Beasts of Bermuda,6,3,1,2,,
+700330,SCP: Secret Laboratory,6,6,0,0,1.0,1.0
+683320,GRIS,6,5,0,0,3.0,2.0
+658850,Do Not Feed the Monkeys,6,4,2,0,3.0,2.0
+32430,STAR WARS™: The Force Unleashed™ Ultimate Sith Edition,6,5,1,1,1.0,1.0
+29720,Guild Wars,6,4,1,0,1.0,1.0
+3018410,VTOL VR Mod Loader,6,3,1,4,2.0,2.0
+2999030,Exploding Kittens® 2,6,2,2,1,3.0,2.0
+2941710,Project Silverfish,6,5,0,4,5.0,4.0
+1929870,Nomad Survival,6,3,1,3,2.0,2.0
+1911610,Windblown,6,3,1,1,,
+1857090,Norland,6,5,1,0,4.0,3.0
+1837480,Vietnam War,6,4,1,2,1.0,1.0
+1817190,Marvel's Spider-Man: Miles Morales,6,6,0,2,3.0,3.0
+1811990,Wildfrost,6,3,3,2,,
+321800,Icewind Dale: Enhanced Edition,6,2,1,2,3.0,2.0
+322500,SUPERHOT,6,3,2,2,2.0,2.0
+339800,HuniePop,6,5,0,2,2.0,2.0
+282140,SOMA,6,3,2,1,2.0,2.0
+254700,Resident Evil 4 (2005),6,6,0,0,2.0,2.0
+251150,The Legend of Heroes: Trails in the Sky,6,3,0,2,1.0,1.0
+1737870,REKA,6,4,2,0,2.0,2.0
+1282730,Loop Hero,6,5,1,0,,
+1265920,Life is Strange Remastered,6,4,2,2,,
+1266700,Destroy All Humans! 2 - Reprobed,6,4,2,0,1.0,1.0
+323190,Frostpunk,6,6,0,0,1.0,1.0
+1939970,Nobody Wants to Die,6,3,0,1,2.0,2.0
+1556790,Isonzo,6,2,1,4,2.0,1.0
+1533420,Neon White,6,4,0,3,4.0,3.0
+1496790,Gotham Knights,6,5,0,1,3.0,3.0
+1484720,Dead Estate,6,3,3,0,4.0,2.0
+1466640,Road 96,6,4,2,2,1.0,1.0
+1455630,THE GAME OF LIFE 2,6,3,2,2,6.0,3.0
+1369340,Cats Organized Neatly,6,3,0,1,3.0,2.0
+1351080,Pharaoh: A New Era,6,2,2,3,1.0,1.0
+1342330,Mad Games Tycoon 2,6,4,1,0,5.0,4.0
+1328350,Turbo Overkill,6,3,3,2,3.0,2.0
+1328660,Need for Speed™ Hot Pursuit Remastered,6,3,1,3,4.0,3.0
+1304680,Voidigo,6,4,1,0,,
+1653970,Jigsaw Puzzle Dreams,6,4,0,1,1.0,1.0
+40800,Super Meat Boy,6,5,0,1,1.0,1.0
+640820,Pathfinder: Kingmaker,6,3,1,2,2.0,1.0
+603960,Star of Providence,6,4,1,1,1.0,1.0
+445980,Wizard of Legend,6,6,0,2,2.0,2.0
+3183280,Game of Thrones: Kingsroad,6,6,0,1,,
+3122250,9 Kings Demo,6,5,0,0,2.0,2.0
+3634900,Backseat Drivers Demo,6,5,0,0,2.0,2.0
+80,Counter-Strike: Condition Zero,6,3,3,0,,
+3672720,Prison Escape Simulator: Dig Out,6,5,0,0,6.0,5.0
+10,Counter-Strike,6,3,2,0,1.0,1.0
+2344320,Legacy: Steel & Sorcery,5,1,1,3,2.0,1.0
+2340520,Tales of Seikyu,5,3,0,3,2.0,1.0
+2348100,"YEAH! YOU WANT ""THOSE GAMES,"" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM!",5,3,1,2,,
+611670,The Elder Scrolls V: Skyrim VR,5,5,0,1,3.0,3.0
+2346660,DFHack - Dwarf Fortress Modding Engine,5,4,0,1,2.0,2.0
+606160,ROUTINE,5,4,0,1,1.0,1.0
+257510,The Talos Principle,5,3,1,2,4.0,2.0
+607080,Psychonauts 2,5,4,0,2,4.0,3.0
+3293260,Waterpark Simulator,5,4,0,1,5.0,4.0
+1670830,Gaucho and the Grassland,5,1,4,2,5.0,1.0
+3286930,Heretic + Hexen,5,4,0,1,5.0,4.0
+638230,Journey,5,4,1,0,1.0,1.0
+627270,Injustice™ 2,5,4,1,0,1.0,1.0
+623990,Tom Clancy's Rainbow Six Siege - Test Server,5,4,0,1,4.0,4.0
+2376580,TRIBE NINE,5,3,0,0,,
+13230,Unreal Tournament 2004,5,3,0,1,3.0,3.0
+2396980,Fate/stay night REMASTERED,5,4,0,1,2.0,1.0
+3201860,Terminull Brigade Playtest,5,5,0,0,,
+1481210,Psychoscopy,5,1,5,1,4.0,1.0
+1684350,The Thaumaturge,5,4,1,1,,
+1042550,Digimon Story Cyber Sleuth: Complete Edition,5,4,1,1,4.0,3.0
+646910,The Crew 2,5,4,1,2,1.0,1.0
+441380,PAC-MAN™ CHAMPIONSHIP EDITION 2,5,1,1,1,2.0,1.0
+1049410,Superliminal,5,5,0,0,3.0,3.0
+1256670,Library Of Ruina,5,3,0,3,2.0,2.0
+1709880,Loco Motive,5,2,0,2,2.0,1.0
+1708010,The Expanse: A Telltale Series,5,2,2,0,3.0,2.0
+677160,We Were Here Too,5,5,0,0,1.0,1.0
+1739010,Out of the Park Baseball 23,5,1,3,1,1.0,1.0
+2419090,STAR WARS™: Bounty Hunter™,5,2,3,0,,
+2427410,S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition,5,3,0,0,2.0,1.0
+2390230,The Chef's Shift,5,3,0,0,2.0,2.0
+1611910,"Warhammer 40,000: Chaos Gate - Daemonhunters",5,5,0,1,1.0,1.0
+217200,Worms Armageddon,5,2,1,2,1.0,1.0
+1622910,Still Wakes the Deep,5,5,0,0,2.0,2.0
+12140,Max Payne,5,4,1,2,3.0,2.0
+1620340,Wrestling Empire,5,2,3,4,3.0,1.0
+1546970,Grand Theft Auto III - The Definitive Edition,5,4,0,0,2.0,2.0
+223470,POSTAL 2,5,4,0,0,3.0,2.0
+553540,Phantom Brigade,5,2,1,0,3.0,2.0
+1547000,Grand Theft Auto: San Andreas - The Definitive Edition,5,4,1,0,,
+1105500,Yakuza 4 Remastered,5,3,1,0,2.0,2.0
+1562420,FOREWARNED,5,3,0,1,3.0,2.0
+3431040,That's not my Neighbor,5,4,1,1,2.0,2.0
+1115690,"Yes, Your Grace",5,4,1,0,4.0,3.0
+587620,Okami HD,5,4,1,1,,
+578650,The Outer Worlds,5,5,0,2,2.0,2.0
+2005010,"Warhammer 40,000: Boltgun",5,5,0,1,2.0,2.0
+1644940,Loddlenaut,5,3,1,1,1.0,1.0
+1656780,Hero's Hour,5,2,1,1,4.0,2.0
+3361470,Digseum,5,4,1,0,2.0,1.0
+367500,Dragon's Dogma: Dark Arisen,5,4,0,0,3.0,2.0
+365360,Battle Brothers,5,1,0,1,1.0,1.0
+597760,Yuppie Psycho,5,1,1,2,1.0,1.0
+1659420,UNCHARTED™: Legacy of Thieves Collection,5,3,1,1,2.0,2.0
+324160,CLANNAD,5,2,0,1,1.0,1.0
+1493640,Banishers: Ghosts of New Eden,5,5,0,1,4.0,4.0
+329110,Gems of War,5,2,2,1,3.0,1.0
+3327170,Minutescape,5,3,1,0,,
+1245560,Roots of Pacha,5,3,2,2,3.0,1.0
+319510,Five Nights at Freddy's,5,5,0,0,3.0,3.0
+319630,Life is Strange™,5,4,0,0,1.0,1.0
+3314070,The Sims™ 2 Legacy Collection,5,3,0,0,4.0,2.0
+1625450,Muck,5,5,0,1,1.0,1.0
+1940340,Darkest Dungeon® II,5,5,0,0,2.0,2.0
+108710,Alan Wake,5,5,0,0,2.0,2.0
+2963880,Murky Divers,5,3,0,1,3.0,2.0
+1928980,Nightingale,5,5,1,1,4.0,4.0
+1929610,Demonologist,5,2,1,1,2.0,1.0
+2928600,Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2,5,3,3,5,5.0,3.0
+1919590,NBA 2K23,5,2,0,0,1.0,1.0
+777130,Blush Blush,5,3,1,0,3.0,2.0
+780310,The Riftbreaker,5,5,0,1,5.0,5.0
+2920570,Dale & Dawson Stationery Supplies,5,4,0,1,3.0,3.0
+42680,Call of Duty®: Modern Warfare® 3 (2011),5,4,1,0,2.0,2.0
+42700,Call of Duty: Black Ops,5,5,0,1,3.0,3.0
+1836730,Echo Point Nova,5,4,1,3,4.0,3.0
+34190,Sonic and SEGA All Stars Racing,5,2,0,1,2.0,1.0
+2870420,Mech Builder,5,1,3,5,1.0,1.0
+653530,Return of the Obra Dinn,5,5,0,0,2.0,2.0
+2843190,Camper Van: Make it Home,5,3,0,0,3.0,3.0
+1341290,We Were Here Forever,5,4,1,0,1.0,1.0
+1369630,ENDER LILIES: Quietus of the Knights,5,2,1,0,2.0,1.0
+1335830,Len's Island,5,4,1,0,1.0,1.0
+2828860,The Forever Winter,5,2,0,3,2.0,2.0
+1390190,APICO,5,3,1,2,3.0,1.0
+837470,Untitled Goose Game,5,5,0,0,3.0,3.0
+1917850,Haunted House Renovator,5,1,2,3,1.0,1.0
+936790,Life is Strange: True Colors,5,4,1,3,,
+871540,BMX Streets,5,3,2,0,4.0,3.0
+885150,Capcom Beat 'Em Up Bundle,5,3,1,0,3.0,3.0
+1874000,Life is Strange: Double Exposure,5,5,0,0,2.0,2.0
+2702170,Strange Jigsaws,5,5,0,1,5.0,5.0
+2716400,The Rise of the Golden Idol,5,5,0,0,1.0,1.0
+45770,Dead Rising 2: Off the Record,5,5,0,2,3.0,3.0
+1373970,Anvil Empires - Massive Battle Stress Test,5,5,0,0,,
+654880,Dream Daddy: A Dad Dating Simulator,5,3,1,2,2.0,1.0
+2435090,Talented,5,2,1,0,3.0,2.0
+285160,LEGO® The Hobbit™,5,4,1,0,5.0,4.0
+2444170,Backpack Battles Demo,5,4,2,0,4.0,3.0
+3114410,Skill Legends Royale,5,3,1,0,2.0,1.0
+704450,Neverwinter Nights: Enhanced Edition,5,5,0,0,3.0,3.0
+1286580,Ship of Fools,5,5,0,1,2.0,2.0
+698780,Doki Doki Literature Club,5,5,0,0,2.0,2.0
+1425000,Endless Alice,5,3,0,2,3.0,2.0
+701160,Kingdom Two Crowns,5,5,0,0,2.0,2.0
+690790,DiRT Rally 2.0,5,3,1,0,3.0,2.0
+383150,Dead Island Definitive Edition,5,5,0,1,2.0,2.0
+383120,Empyrion - Galactic Survival,5,5,0,0,3.0,3.0
+1009560,The Tenants,5,4,1,1,2.0,2.0
+202970,Call of Duty: Black Ops II,5,5,0,1,1.0,1.0
+113200,The Binding of Isaac,5,3,2,1,3.0,2.0
+1937780,Total War: PHARAOH,5,4,1,1,1.0,1.0
+99910,Puzzle Pirates,5,4,2,3,3.0,3.0
+965580,Root,5,5,0,0,3.0,3.0
+958260,DEAD OR ALIVE Xtreme Venus Vacation,5,2,2,2,1.0,1.0
+2981670,The King is Watching Demo,5,5,0,0,2.0,2.0
+743450,Monster Prom,5,5,0,0,2.0,2.0
+3024040,Stronghold Crusader: Definitive Edition,5,3,2,2,4.0,2.0
+207140,SpeedRunners,5,3,1,0,3.0,2.0
+1794960,Sonic Origins,5,4,0,0,1.0,1.0
+1782210,Crab Game,5,5,0,0,1.0,1.0
+2521380,Legacy of Kain™ Soul Reaver 1&2 Remastered,5,3,2,2,,
+246420,Kingdom Rush,5,4,0,2,1.0,1.0
+245170,Skullgirls 2nd Encore,5,4,2,0,1.0,1.0
+2481020,Vampire Therapist,5,4,0,0,2.0,2.0
+1954160,To Pixelia,5,5,0,0,,
+205100,Dishonored,5,5,0,1,1.0,1.0
+24720,Spore: Galactic Adventures,5,3,2,0,1.0,1.0
+1578650,Citizen Sleeper,5,4,1,0,1.0,1.0
+8190,Just Cause 2,5,5,0,1,1.0,1.0
+1135230,Ember Knights,5,3,0,0,3.0,2.0
+466560,Northgard,5,3,1,0,2.0,2.0
+2201940,Ship Graveyard Simulator 2,5,2,1,2,,
+1184770,The Political Process,5,5,0,1,3.0,3.0
+3595230,Call of Duty®: Modern Warfare® II,5,3,2,1,5.0,3.0
+2013730,Gourdlets,5,3,1,1,3.0,1.0
+2106670,Gatekeeper,5,5,0,2,5.0,5.0
+459820,Crush Crush,5,3,0,1,1.0,1.0
+235460,METAL GEAR RISING: REVENGEANCE,5,3,0,0,2.0,1.0
+1601580,Frostpunk 2,5,4,0,1,1.0,1.0
+2211170,Unrailed 2: Back on Track,5,4,0,0,3.0,3.0
+1577120,The Quarry,5,4,0,0,2.0,2.0
+2217580,New Star GP,5,4,0,2,3.0,2.0
+1574580,Strange Horticulture,5,4,1,0,3.0,2.0
+3580580,Jacksmith: Weapons and Warriors,5,3,2,2,2.0,2.0
+1203190,Wreckfest 2,5,3,1,1,2.0,1.0
+3662090,Word Play Demo,5,4,1,1,,
+3624190,Dune: Awakening Beta Weekend,5,5,0,0,,
+3634590,Coloring Voxels,5,4,1,1,5.0,4.0
+2124120,SULFUR,5,2,1,1,1.0,1.0
+3830,Psychonauts,5,5,0,0,1.0,1.0
+2094810,Crypt of the NecroDancer: Synchrony,5,2,1,1,1.0,1.0
+2088570,Tiny Rogues,5,4,1,0,,
+3805420,A Few Quick Matches,5,3,2,2,5.0,3.0
+3640000,"No, I'm not a Human Demo",5,5,0,0,1.0,1.0
+3478820,Wordatro! Demo,5,5,0,0,,
+2179510,Lost and Found Co. Demo,5,4,0,0,1.0,1.0
+1141020,Adventure Escape Mysteries,5,2,1,0,3.0,2.0
+361280,Turmoil,5,3,0,2,1.0,1.0
+1250,Killing Floor,5,5,0,0,2.0,2.0
+1169040,Necesse,5,4,0,0,3.0,2.0
+1358700,STRANGER OF PARADISE FINAL FANTASY ORIGIN,5,3,0,2,2.0,2.0
+2064870,Deceit 2,5,3,2,0,2.0,1.0
+337000,Deus Ex: Mankind Divided™,5,4,1,2,1.0,1.0
+3565440,Crosswind Playtest,5,4,0,0,1.0,1.0
+3463050,Dreams of Aether,5,4,0,1,1.0,1.0
+3547690,Marathon Closed Alpha Test,5,4,1,1,,
+1618380,Spellmasons,5,2,1,1,5.0,2.0
+2231450,Pizza Tower,5,3,1,2,,
+1586800,Lil Gator Game,5,4,0,0,5.0,4.0
+544810,KARDS - The WWII Card Game,5,2,2,3,1.0,1.0
+3586660,Word Play,5,5,0,0,3.0,3.0
+2179850,Cobalt Core,5,3,2,3,,
+2552450,KINGDOM HEARTS III + Re Mind (DLC),4,2,1,0,,
+243470,Watch_Dogs,4,3,0,2,1.0,1.0
+245620,Tropico 5,4,3,1,1,2.0,1.0
+227600,Castle of Illusion,4,2,1,0,3.0,1.0
+3013060,Camper Van: Make it Home Demo,4,4,0,0,,
+252410,SteamWorld Dig,4,3,0,0,1.0,1.0
+2491040,Higurashi When They Cry Hou+,4,1,3,0,2.0,1.0
+719040,Wasteland 3,4,2,1,1,3.0,2.0
+334920,Zero-K,4,3,0,1,2.0,2.0
+423230,Furi,4,4,0,0,1.0,1.0
+424030,War of Rights,4,2,1,2,,
+1796790,Chef RPG,4,3,0,0,2.0,1.0
+997010,Police Simulator: Patrol Officers,4,3,0,1,3.0,2.0
+312840,Fahrenheit: Indigo Prophecy Remastered,4,4,0,1,1.0,1.0
+1785150,Friends vs Friends,4,2,1,1,3.0,1.0
+2542120,NINJA GAIDEN: Ragebound,4,3,0,1,4.0,3.0
+1173800,FINAL FANTASY IV,4,4,0,0,1.0,1.0
+3029150,Rift of the NecroDancer Demo,4,2,0,0,,
+24880,The Saboteur,4,2,1,0,2.0,1.0
+998740,Ring of Pain,4,3,0,1,,
+244450,Men of War: Assault Squad 2,4,3,1,0,,
+24200,DC Universe Online,4,4,0,1,3.0,3.0
+25890,Hearts of Iron III,4,3,1,1,1.0,1.0
+310360,Higurashi When They Cry Hou - Ch.1 Onikakushi,4,2,2,2,2.0,1.0
+413410,Danganronpa: Trigger Happy Havoc,4,3,0,2,1.0,1.0
+310950,Street Fighter V,4,2,0,0,1.0,1.0
+418460,Rising Storm 2: Vietnam,4,4,0,1,2.0,2.0
+2186320,Ages of Conflict: World War Simulator,4,2,0,1,2.0,2.0
+2181940,CivIdle,4,2,0,1,2.0,1.0
+3112260,Virtua Fighter 5 R.E.V.O.,4,2,2,1,1.0,1.0
+1963370,No One Survived,4,1,1,1,,
+3127280,Marvel Contest of Champions,4,1,2,0,2.0,1.0
+288160,The Room,4,4,0,0,1.0,1.0
+3570430,Snakecremental,4,2,1,2,1.0,1.0
+1958340,Cube Chaos,4,1,1,2,1.0,1.0
+200170,Worms Revolution,4,3,0,0,2.0,2.0
+3180070,"No, I'm not a Human",4,4,0,0,4.0,4.0
+1025960,BURIED STARS,4,1,1,0,3.0,1.0
+1971870,Mortal Kombat 1,4,3,0,2,1.0,1.0
+1970580,Backpack Hero,4,3,1,0,2.0,1.0
+3547010,Occlude,4,2,0,0,3.0,2.0
+668580,Atomic Heart,4,3,1,0,1.0,1.0
+2407830,Trash Goblin,4,3,0,2,3.0,3.0
+1617400,The Bazaar,4,4,1,1,4.0,4.0
+3168600,Among Us 3D,4,4,0,0,,
+1954200,Kena: Bridge of Spirits,4,2,2,0,2.0,2.0
+4500,S.T.A.L.K.E.R.: Shadow of Chernobyl,4,4,0,1,1.0,1.0
+3052450,Morimens,4,1,1,0,1.0,1.0
+1442430,Storage Hunter,4,4,0,1,1.0,1.0
+200900,Cave Story+,4,1,1,1,,
+1421250,Tiny Bunny,4,1,2,1,1.0,1.0
+1424330,Wobbledogs,4,3,0,0,,
+2082470,VEIN Demo,4,4,0,0,3.0,3.0
+2457220,Avowed,4,3,0,1,1.0,1.0
+2630,Call of Duty 2,4,1,0,1,2.0,1.0
+694280,Zombie Army 4: Dead War,4,3,1,0,2.0,2.0
+1410710,Democracy 4,4,1,3,2,1.0,1.0
+2187220,Apollo Justice: Ace Attorney Trilogy,4,4,0,1,,
+1001270,Kebab Chefs! - Restaurant Simulator,4,3,1,0,4.0,3.0
+1282270,Strinova,4,3,1,1,1.0,1.0
+3092450,inZOI: Creative Studio,4,4,0,0,,
+1295320,Can of Wormholes,4,1,2,0,3.0,1.0
+290340,Armello,4,2,1,1,1.0,1.0
+688420,Bad North,4,3,0,0,2.0,2.0
+1182310,The Excavation of Hob's Barrow,4,3,1,0,,
+1859470,PAC-MAN WORLD Re-PAC,4,4,0,2,2.0,2.0
+1891700,Tap Ninja,4,2,2,2,4.0,2.0
+2767520,LurkBait Twitch Fishing,4,2,2,2,2.0,1.0
+1889620,AI Roguelite,4,1,1,1,,
+1902960,Lost Records: Bloom & Rage,4,4,0,0,2.0,2.0
+2791440,Brighter Shores,4,3,0,3,1.0,1.0
+3831280,Restaurats Demo,4,4,0,0,1.0,1.0
+921570,OCTOPATH TRAVELER,4,3,0,0,1.0,1.0
+756800,Contraband Police,4,3,1,2,4.0,3.0
+839770,Phoenix Point,4,2,2,0,,
+835960,The Talos Principle 2,4,3,0,0,,
+1849250,EA SPORTS™ WRC,4,3,3,1,4.0,3.0
+2810730,A Building Full of Cats 2,4,3,1,0,1.0,1.0
+2101830,Militsioner Playtest,4,3,0,0,4.0,3.0
+2825530,Beholder: Conductor,4,3,1,0,2.0,1.0
+2821890,PegIdle,4,1,2,2,,
+2830150,Super Mining Mechs,4,3,0,1,3.0,2.0
+2840770,Avatar: Frontiers of Pandora,4,3,1,0,1.0,1.0
+2678990,Minami Lane,4,3,0,0,2.0,2.0
+1843760,Rogue Tower,4,3,0,0,1.0,1.0
+845070,The Awesome Adventures of Captain Spirit,4,3,1,0,3.0,2.0
+858710,Gravity Circuit,4,4,0,1,1.0,1.0
+858210,Nova Drift,4,3,0,0,,
+847370,Sunset Overdrive,4,2,2,1,,
+865360,We Were Here Together,4,3,1,0,3.0,2.0
+861650,Session: Skate Sim,4,4,0,0,3.0,3.0
+1366540,Dyson Sphere Program,4,4,0,1,2.0,2.0
+868360,Project Hospital,4,3,1,0,1.0,1.0
+2714620,Duck Detective: The Ghost of Glamping,4,4,0,0,,
+1355090,RAILGRADE,4,2,1,1,2.0,2.0
+2732960,Command & Conquer™ Generals Zero Hour,4,3,1,1,,
+2701660,DRAGON QUEST III HD-2D Remake,4,3,1,0,2.0,2.0
+50300,Spec Ops: The Line,4,4,0,0,2.0,2.0
+1357210,Galactic Civilizations IV,4,2,1,1,1.0,1.0
+492720,Tropico 6,4,4,0,1,,
+47890,The Sims™ 3,4,4,0,0,2.0,2.0
+2703850,Rooftops & Alleys: The Parkour Game,4,2,1,0,,
+1885110,Cryptmaster,4,2,2,2,,
+2707900,NIGHT-RUNNERS PROLOGUE,4,3,1,0,1.0,1.0
+1349230,5D Chess With Multiverse Time Travel,4,3,0,0,2.0,2.0
+2737070,Crime Simulator,4,3,0,2,3.0,3.0
+491950,Orwell,4,3,1,1,,
+793460,112 Operator,4,4,0,0,1.0,1.0
+1213210,Command & Conquer™ Remastered Collection,4,2,0,1,,
+387990,Scrap Mechanic,4,2,1,0,,
+1583230,High On Life,4,4,0,1,3.0,3.0
+2950340,LEGO® Harry Potter™ Collection,4,3,1,1,2.0,2.0
+2948640,The Jackbox Survey Scramble,4,4,0,0,,
+1926520,Ambulance Life: A Paramedic Simulator,4,3,1,0,2.0,1.0
+1407200,World of Tanks,4,4,0,1,3.0,3.0
+304050,Trove,4,3,1,2,2.0,1.0
+1389550,Mind Scanners,4,2,2,0,,
+1213700,Spirit of the North,4,4,0,0,,
+2415010,A Date with Death,4,4,0,0,2.0,2.0
+301280,Skin Deep,4,2,0,2,,
+760640,Tennis Elbow 4,4,1,3,1,3.0,1.0
+485510,Nioh: Complete Edition,4,3,1,1,1.0,1.0
+71340,Sonic Generations,4,1,1,1,3.0,1.0
+297000,Heroes of Might & Magic III - HD Edition,4,4,0,0,2.0,2.0
+242920,Banished,4,4,0,0,1.0,1.0
+1801110,BOKURA,4,4,0,0,1.0,1.0
+1942660,WWE 2K23,4,3,1,0,2.0,1.0
+746940,Nippon Marathon,4,1,0,2,2.0,1.0
+1382070,Viewfinder,4,4,0,1,1.0,1.0
+2108330,F1® 23,4,2,0,0,2.0,2.0
+1332720,Thief Simulator 2,4,3,1,0,,
+1331550,Big Ambitions,4,3,0,2,1.0,1.0
+1369670,Motor Town: Behind The Wheel,4,4,0,0,2.0,2.0
+1372110,JoJo's Bizarre Adventure: All-Star Battle R,4,3,0,0,,
+1330000,Stolen Realm,4,2,2,2,1.0,1.0
+2595130,Whisper of the House Demo,4,4,0,0,1.0,1.0
+2891310,Genome Guardian,4,2,0,2,1.0,1.0
+2890830,Streamer Life Simulator 2,4,4,0,0,1.0,1.0
+2143030,Cave Crawlers,4,2,2,1,2.0,1.0
+2905170,Magic Archery,4,4,0,0,,
+768200,Smalland: Survive the Wilds,4,3,0,2,1.0,1.0
+2990,FlatOut 2,4,3,1,0,1.0,1.0
+780290,Gloomhaven,4,2,1,1,3.0,2.0
+778390,Corpse Party: Book of Shadows,4,1,2,3,3.0,1.0
+1817230,Hi-Fi RUSH,4,4,0,0,1.0,1.0
+1818750,MultiVersus,4,3,0,0,1.0,1.0
+391220,Rise of the Tomb Raider,4,3,0,0,2.0,2.0
+392160,X4: Foundations,4,4,0,1,2.0,2.0
+784080,MechWarrior 5: Mercenaries,4,3,0,0,1.0,1.0
+1836120,QUICKERFLAK,4,1,3,0,,
+1107320,OUTBRK,4,2,1,0,,
+1272840,Dordogne,4,3,0,1,1.0,1.0
+1241100,POLYGON,4,2,0,1,,
+1233570,Mirror's Edge™ Catalyst,4,3,1,0,,
+631510,Devil May Cry HD Collection,4,4,0,0,,
+2328760,Pinball FX,4,2,1,2,3.0,2.0
+3508650,VOID/BREAKER Playtest,4,4,0,0,,
+1000030,"Cook, Serve, Delicious! 3?!",4,2,0,1,2.0,1.0
+3437340,Abyssus Demo,4,4,0,0,,
+1506830,FIFA 22,4,1,3,3,2.0,1.0
+3436100,Passant: A Chess Roguelike Demo,4,3,1,0,2.0,1.0
+3487890,Fellowship Demo,4,4,0,0,,
+2379910,Dystopika,4,3,1,0,3.0,3.0
+8800,Sid Meier's Civilization IV: Beyond the Sword,4,4,0,0,,
+2369900,Castlevania Dominus Collection,4,4,0,0,1.0,1.0
+1651560,Fabledom,4,4,0,0,2.0,2.0
+2012840,Portal with RTX,4,3,0,0,,
+1649240,Returnal™,4,4,0,0,1.0,1.0
+2368470,An Arcade Full of Cats,4,4,0,0,1.0,1.0
+619820,Heroes of Hammerwatch II,4,2,0,1,1.0,1.0
+3343160,Fill Up The Hole,4,3,0,1,1.0,1.0
+1230530,Atlas Fallen,4,2,2,0,,
+3339880,OFF,4,4,0,1,4.0,4.0
+1451190,Undisputed,4,3,3,2,4.0,3.0
+3238670,Conquest Dark,4,2,0,2,,
+323470,DRAGON BALL XENOVERSE,4,4,0,0,,
+1252780,Bloons Monkey City,4,1,1,1,2.0,1.0
+586200,Street Fighter 30th Anniversary Collection,4,2,0,0,1.0,1.0
+1248130,Farming Simulator 22,4,3,1,3,2.0,2.0
+3520070,Megabonk Demo,4,4,1,0,2.0,2.0
+238090,Sniper Elite 3,4,3,0,1,1.0,1.0
+3533730,"Warhammer 40,000: Boltgun - Words of Vengeance",4,4,0,0,3.0,3.0
+209160,Call of Duty: Ghosts,4,3,0,0,3.0,3.0
+208580,STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™,4,3,0,0,1.0,1.0
+3497720,Dice A Million Demo,4,4,0,0,3.0,3.0
+2026820,Die in the Dungeon,4,3,0,1,1.0,1.0
+1124300,HUMANKIND™,4,2,2,0,,
+242550,Rayman Legends,4,2,1,1,2.0,2.0
+2277560,WUCHANG: Fallen Feathers,4,4,0,1,4.0,4.0
+589590,Kindergarten,4,4,0,0,,
+445220,Avorion,4,4,0,0,1.0,1.0
+212200,Mabinogi,4,4,0,1,2.0,2.0
+3263320,Carry The Glass,4,3,1,1,2.0,2.0
+1111460,Bunny eShop,4,1,0,2,,
+236430,DARK SOULS™ II,4,3,1,1,1.0,1.0
+3503440,Astro Prospector,4,4,0,1,2.0,2.0
+3401450,Arkheron Playtest,4,3,1,0,2.0,2.0
+1985810,Call of Duty®: Black Ops Cold War,4,2,0,2,1.0,1.0
+1114150,CarX Street,4,3,0,2,4.0,3.0
+612470,Bio Inc. Redemption,4,2,2,2,2.0,1.0
+611760,Don't Escape: 4 Days to Survive,4,3,1,0,1.0,1.0
+1272160,The Life and Suffering of Sir Brante,4,3,0,1,1.0,1.0
+1566200,Tape to Tape,4,2,1,0,2.0,1.0
+2328650,Locomoto,4,2,1,1,1.0,1.0
+262410,World of Guns: Gun Disassembly,4,3,1,0,1.0,1.0
+221640,Super Hexagon,4,2,1,0,2.0,2.0
+1488200,Symphony of War: The Nephilim Saga,4,2,1,0,1.0,1.0
+1692250,F1® 22,4,2,0,0,2.0,2.0
+1689620,BLEACH Rebirth of Souls,4,3,1,0,,
+9900,Star Trek Online,4,4,0,1,3.0,3.0
+9480,Saints Row 2,4,4,0,0,,
+9420,Supreme Commander: Forged Alliance,4,4,0,0,,
+453480,Shadowverse,4,2,0,0,2.0,1.0
+1491000,War Robots: Frontiers,4,2,0,2,2.0,1.0
+1058830,Spin Rhythm XD,4,2,2,3,2.0,1.0
+1238000,Mass Effect™: Andromeda,4,2,0,2,,
+1140270,Monster Prom 2: Monster Camp,4,4,0,0,1.0,1.0
+1677110,Lightyear Frontier,4,3,0,0,2.0,2.0
+19680,Alice: Madness Returns,4,3,1,0,2.0,1.0
+1258080,Shop Titans,4,3,2,0,1.0,1.0
+1974050,Torchlight: Infinite,4,4,0,1,3.0,3.0
+12120,Grand Theft Auto: San Andreas,4,3,0,1,1.0,1.0
+1660080,Aloft,4,4,0,2,1.0,1.0
+598810,Carcassonne: The Official Board Game,4,4,0,0,,
+1658150,Moonstone Island,4,4,0,1,3.0,3.0
+1976440,CounterSide,4,1,2,0,2.0,1.0
+1721110,Abyssus,4,3,1,1,4.0,3.0
+3454830,SurfsUp,4,1,3,1,4.0,1.0
+1149460,Icarus,4,4,0,0,1.0,1.0
+2401410,Cabernet,4,3,0,2,,
+606150,Moonlighter,4,4,0,0,1.0,1.0
+475550,Beholder,4,4,0,0,3.0,3.0
+458830,Snooker Nation Championship,4,1,2,1,,
+2212670,MakeRoom,4,3,0,2,4.0,3.0
+1501610,Nova Lands,4,3,1,2,,
+2386310,Ultros,4,3,0,1,1.0,1.0
+595520,FINAL FANTASY XII THE ZODIAC AGE,4,3,0,1,,
+553310,Lethal League Blaze,4,4,0,0,3.0,3.0
+2275020,Backrooms Rec.,4,3,1,1,1.0,1.0
+2385530,PGA TOUR 2K25,4,1,0,2,,
+2384620,Out of the Park Baseball 25,4,2,2,1,1.0,1.0
+2275940,Rogue Hex,4,2,1,3,2.0,2.0
+1486920,Tempest Rising,4,3,1,1,1.0,1.0
+1097840,Gears 5,4,4,0,0,2.0,2.0
+2305840,Cat Quest III,4,4,0,1,3.0,3.0
+1482520,Space Station 14 Playtest,4,4,0,0,3.0,3.0
+2394010,Palworld Dedicated Server,4,3,1,1,1.0,1.0
+1677310,In Stars And Time,4,2,1,1,4.0,2.0
+1458100,Cozy Grove,4,1,1,1,1.0,1.0
+572890,Pikuniku,4,2,2,1,,
+1545560,Shadow Gambit: The Cursed Crew,4,3,1,2,1.0,1.0
+223750,DCS World Steam Edition,4,4,0,0,,
+1238820,Battlefield 3™,4,3,1,0,3.0,2.0
+642650,Pepper's Puzzles,4,1,2,1,3.0,1.0
+597180,Old World,4,3,1,2,1.0,1.0
+2281730,Combat Master,3,2,1,0,2.0,1.0
+2017080,Nickelodeon All-Star Brawl 2,3,2,1,2,3.0,2.0
+2610090,A Park Full of Cats,3,2,1,0,3.0,2.0
+2307350,Into the Radius 2,3,1,1,1,,
+1338580,McPixel 3,3,2,1,1,,
+1920490,The Outer Worlds: Spacer's Choice Edition,3,3,0,0,2.0,2.0
+2637990,Duck Detective: The Secret Salami,3,3,0,0,,
+2608270,Intravenous 2,3,3,0,0,,
+1205450,Turnip Boy Commits Tax Evasion,3,2,1,0,3.0,2.0
+2292800,Blacksmith Master,3,2,1,0,,
+2626940,Life Makeover,3,2,1,0,1.0,1.0
+1239320,Animal Shelter,3,3,0,0,1.0,1.0
+942970,Unheard,3,2,0,0,2.0,1.0
+2121980,Void Stranger,3,3,0,0,2.0,2.0
+939850,The Dark Pictures Anthology: Man of Medan,3,3,0,0,,
+2244130,Ratopia,3,2,0,0,2.0,1.0
+2263920,Multiplayer Platform Golf,3,2,0,0,1.0,1.0
+2272400,Station to Station,3,2,0,0,2.0,2.0
+1243220,Picklock,3,1,2,1,,
+1142080,Pawnbarian,3,1,2,1,,
+893180,Catherine Classic,3,3,1,0,2.0,2.0
+891040,Pool 2D - Poolians,3,1,0,0,1.0,1.0
+2111170,STORY OF SEASONS: A Wonderful Life,3,3,1,3,2.0,2.0
+887800,Snooker 19,3,1,1,1,1.0,1.0
+895620,Spellcaster University,3,1,1,1,2.0,1.0
+894020,Death's Door,3,2,0,0,2.0,2.0
+223100,Homefront: The Revolution,3,2,0,0,1.0,1.0
+2236070,Peaks of Yore,3,2,0,0,2.0,2.0
+221910,The Stanley Parable,3,3,0,0,3.0,3.0
+1238060,Dead Space™ 3,3,1,1,0,,
+2717880,The Rogue Prince of Persia,3,2,1,2,3.0,2.0
+1243830,Overcooked! All You Can Eat,3,2,0,1,,
+2712550,The Shell Part II: Purgatorio,3,1,1,3,3.0,1.0
+2726450,Windowkill,3,2,1,0,2.0,1.0
+2725260,ENDER MAGNOLIA: Bloom in the Mist,3,2,1,1,2.0,1.0
+848450,Subnautica: Below Zero,3,2,1,0,,
+1139900,Ghostrunner,3,3,0,1,1.0,1.0
+1245430,Golden Light,3,2,0,1,,
+1147560,Skul: The Hero Slayer,3,3,0,0,2.0,2.0
+2706170,Get To Work,3,3,0,0,1.0,1.0
+2282020,City idle,3,1,0,1,2.0,1.0
+1211020,Wobbly Life,3,3,0,0,1.0,1.0
+1119730,Ranch Simulator,3,3,0,0,1.0,1.0
+1318690,shapez,3,2,1,0,1.0,1.0
+2658520,Animal Shelter 2 Demo,3,3,0,0,1.0,1.0
+2653940,Star Trek: Resurgence,3,3,0,1,2.0,2.0
+1319460,Fashion Police Squad,3,2,1,0,2.0,1.0
+1324130,Stranded: Alien Dawn,3,3,0,1,1.0,1.0
+2674810,Dragon's Dogma 2 Character Creator & Storage,3,3,0,0,2.0,2.0
+2695570,Kindergarten 3,3,3,0,0,2.0,2.0
+1907720,Autonauts vs Piratebots,3,1,2,0,,
+2116120,Incursion Red River,3,3,0,1,1.0,1.0
+2689830,Lost Isle Demo,3,1,2,2,3.0,1.0
+1128920,EVERSPACE™ 2,3,2,1,0,3.0,2.0
+909080,Cube Escape: Paradox,3,3,0,0,1.0,1.0
+898750,Super Robot Wars 30,3,2,1,0,1.0,1.0
+2097570,StarVaders,3,2,1,0,,
+1233410,MicroWorks,3,1,2,1,3.0,1.0
+1190460,DEATH STRANDING,3,3,0,1,1.0,1.0
+911400,Assassin's Creed III Remastered,3,3,0,0,,
+935400,Alchemy Garden,3,1,2,0,,
+1231880,"Haiku, the Robot",3,2,0,1,3.0,2.0
+874390,The Battle of Polytopia,3,2,1,0,3.0,2.0
+874260,The Forgotten City,3,3,0,0,2.0,2.0
+1129310,Receiver 2,3,2,1,2,2.0,1.0
+378860,Project CARS 2,3,3,0,0,1.0,1.0
+2398450,Classic Marathon,3,3,0,0,,
+235600,Tom Clancy's Splinter Cell Blacklist,3,3,0,0,1.0,1.0
+2171440,Fear & Hunger 2: Termina,3,3,0,0,3.0,3.0
+2173760,Super Video Golf,3,1,1,3,1.0,1.0
+2060590,Wilmot Works It Out,3,3,0,1,,
+2380050,Star Trucker,3,3,0,0,,
+1268750,Starship Troopers: Extermination,3,3,0,0,2.0,2.0
+230290,Universe Sandbox,3,3,0,0,,
+201810,Wolfenstein: The New Order,3,3,0,1,,
+2072560,DRAGON BALL GEKISHIN SQUADRA,3,3,1,1,3.0,3.0
+206480,Dungeons & Dragons Online®,3,3,0,0,,
+1158850,The Great Ace Attorney Chronicles,3,1,0,0,1.0,1.0
+1953520,WRC Generations - The FIA WRC Official Game,3,2,0,0,1.0,1.0
+2479320,Pesticide Not Required,3,2,1,0,,
+2369390,Far Cry 6,3,2,2,0,2.0,1.0
+2492120,SAEKO: Giantess Dating Sim,3,1,0,0,2.0,1.0
+1083880,Princess & Conquest,3,1,0,1,2.0,1.0
+247660,Deadly Premonition: The Director's Cut,3,2,1,0,2.0,2.0
+1277400,Monster Hunter Stories 2: Wings of Ruin,3,3,0,1,,
+2505570,Burger Shop 3,3,1,1,1,3.0,1.0
+225840,Sven Co-op,3,2,0,0,2.0,2.0
+1088150,Scribble It!,3,3,0,0,2.0,2.0
+2508780,STORY OF SEASONS: Grand Bazaar,3,3,0,3,3.0,3.0
+1274570,DEVOUR,3,3,0,0,3.0,3.0
+2506160,Fears to Fathom - Ironbark Lookout,3,2,0,0,3.0,2.0
+2365810,Pseudoregalia,3,3,0,0,1.0,1.0
+2399420,Le Mans Ultimate,3,2,0,1,3.0,2.0
+1978590,Anger Foot,3,1,2,1,3.0,1.0
+1977170,Jusant,3,2,1,0,1.0,1.0
+1975580,Wild Woods,3,3,0,0,3.0,3.0
+2429860,Living With Sister: Monochrome Fantasy,3,1,1,1,2.0,1.0
+1969870,生死狙击2,3,1,0,1,1.0,1.0
+1062830,Embr,3,3,0,0,,
+1028310,Book of Hours,3,2,0,0,2.0,2.0
+1255980,Portal Reloaded,3,3,0,0,2.0,2.0
+1030830,Mafia II: Definitive Edition,3,3,0,0,1.0,1.0
+1043810,Tactical Breach Wizards,3,3,0,1,,
+1964040,Do Not Feed the Monkeys 2099,3,2,0,1,2.0,2.0
+1968340,Project Gunship,3,1,0,0,,
+2395210,Tony Hawk's™ Pro Skater™ 1 + 2,3,2,1,0,,
+2181610,Heretic's Fork,3,3,0,1,1.0,1.0
+1046820,I'm on Observation Duty,3,1,1,0,2.0,1.0
+1272010,Destroyer: The U-Boat Hunter,3,1,2,0,,
+1042490,Call of the Sea,3,1,1,0,3.0,1.0
+1295920,The Mortuary Assistant,3,3,0,0,2.0,2.0
+2187290,Wall World,3,2,0,1,3.0,2.0
+2202770,Pizza Hero,3,2,0,0,,
+1302050,Milky Way Prince – The Vampire Star,3,1,2,0,,
+1042780,Pine,3,2,0,0,1.0,1.0
+1302240,Labyrinthine,3,2,0,0,,
+375950,Viridi,3,2,1,0,1.0,1.0
+2202120,63 Days,3,1,2,0,,
+1000360,Hellish Quart,3,2,0,0,1.0,1.0
+1037020,ScourgeBringer,3,2,1,0,,
+1944430,Amnesia: The Bunker,3,3,0,0,1.0,1.0
+952040,MUSYNX,3,1,1,1,2.0,1.0
+2353250,Astrometica,3,1,1,1,,
+1166860,Rival Stars Horse Racing,3,2,1,1,1.0,1.0
+969990,SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated,3,2,0,0,1.0,1.0
+236690,Blood Bowl 2,3,3,0,1,2.0,2.0
+91310,Dead Island,3,2,1,1,,
+1166290,Death and Taxes,3,3,0,0,1.0,1.0
+2331130,Just Another Night Shift,3,1,1,1,,
+2239710,Into the Dead: Our Darkest Days,3,3,0,0,,
+323610,911: First Responders,3,2,0,1,1.0,1.0
+1928540,Horticular,3,1,1,1,3.0,1.0
+1173810,FINAL FANTASY V,3,3,0,0,1.0,1.0
+1097200,Twelve Minutes,3,3,0,0,1.0,1.0
+1931730,Fort Solis,3,3,0,1,1.0,1.0
+388410,Darksiders II Deathinitive Edition,3,1,0,1,2.0,1.0
+1099410,A Total War Saga: TROY,3,2,1,3,3.0,2.0
+387290,Ori and the Blind Forest: Definitive Edition,3,3,0,0,2.0,2.0
+394510,HELLDIVERS™,3,3,0,0,2.0,2.0
+1932640,Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars,3,2,0,0,1.0,1.0
+326460,ShellShock Live,3,2,0,0,1.0,1.0
+2238470,Grimshire,3,3,0,1,3.0,3.0
+2238040,Tiny Terry's Turbo Trip,3,3,0,0,3.0,3.0
+368500,Assassin's Creed Syndicate,3,1,0,1,,
+1920480,River City Girls 2,3,1,0,2,1.0,1.0
+2128270,Path of Achra,3,1,0,0,,
+2585830,Promise Mascot Agency,3,3,0,1,1.0,1.0
+1179080,FAITH,3,2,1,0,1.0,1.0
+2511500,Dominions 6,3,1,1,0,2.0,1.0
+973760,Thronebreaker: The Witcher Tales,3,2,1,1,,
+982290,Airborne Kingdom,3,1,2,0,,
+981600,Eternium,3,1,1,0,2.0,1.0
+1170970,Marbles on Stream,3,3,0,0,1.0,1.0
+2067920,Rogue: Genesia,3,2,1,1,2.0,1.0
+979690,The Ascent,3,2,1,0,1.0,1.0
+979110,Space Haven,3,2,0,1,2.0,1.0
+1173780,FINAL FANTASY II,3,3,0,0,1.0,1.0
+1983260,Dungeons of Hinterberg,3,3,0,0,2.0,2.0
+212160,Vindictus,3,2,1,0,,
+315210,Suicide Squad: Kill the Justice League,3,3,0,0,2.0,2.0
+955740,Mini Healer,3,1,1,1,2.0,1.0
+1307580,TOEM,3,3,0,0,,
+1307890,Kingdoms Reborn,3,1,1,1,,
+210970,The Witness,3,2,1,0,1.0,1.0
+352400,LEGO® Jurassic World,3,2,0,0,2.0,2.0
+2000950,Call of Duty®: Modern Warfare®,3,3,1,0,3.0,3.0
+1996010,Crow Country,3,3,0,0,,
+2544110,Broken Sword - Shadow of the Templars: Reforged,3,3,0,0,3.0,3.0
+311730,Dead or Alive 5 Last Round,3,1,1,0,,
+2346630,Tainted Grail: The Fall of Avalon Demo,3,3,0,0,,
+2572370,DRAGON BALL GEKISHIN SQUADRA EM,3,3,0,0,,
+1158370,Aragami 2,3,1,2,0,,
+948740,AI: The Somnium Files,3,1,2,1,3.0,1.0
+2008410,Garfield Lasagna Party,3,1,1,0,1.0,1.0
+214510,LEGO® The Lord of the Rings™,3,3,0,1,2.0,2.0
+601840,Griftlands,3,3,0,1,1.0,1.0
+3296150,Monster Train 2 Demo,3,3,0,0,,
+3288620,Elin Demo,3,3,1,0,2.0,2.0
+637090,BATTLETECH,3,3,0,1,2.0,2.0
+641320,Cooking Simulator,3,3,0,0,2.0,2.0
+265550,Dead Rising 3,3,3,0,0,3.0,3.0
+635260,CarX Drift Racing Online,3,2,0,0,2.0,2.0
+624270,The Painscreek Killings,3,3,0,0,2.0,2.0
+1771980,The Operator,3,3,0,0,1.0,1.0
+1471410,SYNTHETIK 2,3,2,1,0,1.0,1.0
+1462810,WRC 10 FIA World Rally Championship,3,2,1,0,,
+1478220,Puzzle Together,3,2,2,1,2.0,1.0
+3232970,Deadzone Rogue Demo,3,3,0,0,,
+3238580,A World of Keflings,3,3,0,0,3.0,3.0
+3223330,Find or be Found,3,3,0,0,3.0,3.0
+3198850,Play Together,3,1,2,1,,
+644830,The Surge 2,3,2,1,1,1.0,1.0
+1677770,The Case of the Golden Idol,3,3,0,1,1.0,1.0
+629760,MORDHAU,3,3,0,0,1.0,1.0
+3366710,Color A Cube,3,1,2,0,1.0,1.0
+1647550,NEO: The World Ends with You,3,1,1,0,2.0,1.0
+1665460,eFootball™,3,3,0,0,2.0,2.0
+1665190,Monster Prom 3: Monster Roadtrip,3,3,0,0,1.0,1.0
+1665130,PAC-MAN MUSEUM+,3,2,1,1,,
+452280,Factorio Demo,3,3,0,0,,
+448510,Overcooked,3,3,0,0,2.0,2.0
+3358440,Persona 3 Reload Demo,3,2,1,0,,
+601360,Portal: Revolution,3,3,0,0,,
+1521070,The Pegasus Expedition,3,2,1,0,,
+3333700,The Royal Writ,3,2,2,2,3.0,2.0
+3316540,Nubby's Number Factory Demo,3,3,0,0,,
+3321660,Mistfall Hunter Playtest,3,3,0,1,,
+612880,Wolfenstein II: The New Colossus,3,3,0,0,1.0,1.0
+1527950,Wartales,3,3,0,0,1.0,1.0
+611500,Quake Champions,3,1,0,0,1.0,1.0
+604240,Shotgun Farmers,3,3,0,0,,
+606880,GreedFall,3,3,0,1,2.0,2.0
+3358560,Hardware Store Simulator,3,1,1,0,,
+3106770,A Gentlemen's Dispute Demo,3,2,0,0,2.0,1.0
+3111080,Secret Agent Wizard Boy and the International Crime Syndicate,3,3,0,0,1.0,1.0
+702670,Donut County,3,3,0,0,,
+1411910,Fallen Aces,3,2,0,3,2.0,2.0
+690830,Foundation,3,2,1,0,1.0,1.0
+692890,Roboquest,3,3,0,0,1.0,1.0
+679900,Swords & Souls: Neverseen,3,2,0,1,1.0,1.0
+1419170,My Singing Monsters,3,2,0,0,1.0,1.0
+1702010,Sengoku Dynasty,3,3,1,1,1.0,1.0
+1429880,Little Sim World,3,3,0,0,1.0,1.0
+3078300,Project Silverfish Demo,3,3,0,0,1.0,1.0
+1441550,Regular Human Workshop,3,1,1,1,,
+1434310,PAW Patrol The Movie: Adventure City Calls,3,1,2,0,2.0,1.0
+1433860,The Amazing American Circus,3,1,2,0,,
+3043440,Date Everything! Demo,3,3,0,0,,
+736260,Baba Is You,3,3,0,0,1.0,1.0
+736820,Knights of Honor II: Sovereign,3,3,0,2,1.0,1.0
+1760410,Impostors Playtest,3,1,0,2,1.0,1.0
+3071670,Pixel Cross Stitch Color by Number,3,1,1,1,3.0,1.0
+427290,Vampyr,3,2,0,0,,
+1701520,Afterimage,3,1,2,0,,
+2834600,My Little Life,3,2,0,0,,
+429570,The Walking Dead: Michonne,3,1,0,2,,
+1699480,KLETKA,3,1,1,2,1.0,1.0
+20900,The Witcher: Enhanced Edition,3,3,0,1,1.0,1.0
+17520,Synergy,3,2,0,1,1.0,1.0
+15620,"Warhammer 40,000: Dawn of War II - Anniversary Edition",3,2,0,0,1.0,1.0
+677620,Splitgate,3,3,0,0,,
+3117820,Sultan's Game,3,2,0,0,2.0,2.0
+657690,The Caribbean Sail,3,1,1,1,3.0,1.0
+658920,Half-Life 2: VR Mod,3,3,0,0,2.0,2.0
+655500,MX Bikes,3,1,2,2,2.0,1.0
+656350,UnderMine,3,1,2,0,3.0,1.0
+1735700,Back to the Dawn,3,3,0,1,3.0,3.0
+285900,Gang Beasts,3,2,0,1,2.0,2.0
+3151320,Dune: Awakening Free Trial,3,3,0,0,2.0,2.0
+285330,RollerCoaster Tycoon 2: Triple Thrill Pack,3,2,0,0,,
+3147430,Journey to Incrementalia,3,3,0,1,,
+667720,Red Faction Guerrilla Re-Mars-tered,3,2,0,0,1.0,1.0
+4720,Condemned: Criminal Origins,3,2,1,2,3.0,2.0
+4760,Rome: Total War,3,2,1,2,,
+6000,STAR WARS™ Republic Commando,3,2,0,0,2.0,2.0
+6020,STAR WARS™ Jedi Knight: Jedi Academy™,3,2,0,0,1.0,1.0
+3809440,Cheese Rolling,3,3,0,0,3.0,3.0
+1592190,BONELAB,3,2,1,0,,
+50,Half-Life: Opposing Force,3,3,0,1,3.0,3.0
+3770440,Kana no Mado,3,1,1,0,3.0,1.0
+3393620,Double Shoulders,3,3,0,0,,
+500,Left 4 Dead,3,3,0,0,1.0,1.0
+1600530,3D Aim Trainer,3,3,0,0,3.0,3.0
+3754930,Raiders of Blackveil Demo,3,3,0,0,2.0,2.0
+3581750,Mycopunk Demo,3,3,0,0,,
+3570070,Paddle Paddle Paddle,3,2,1,0,3.0,2.0
+1606340,Conquest of Elysium 5,3,3,0,1,1.0,1.0
+470310,TROUBLESHOOTER: Abandoned Children,3,2,1,0,2.0,1.0
+3602770,Shroom and Gloom Demo,3,3,0,0,3.0,3.0
+466630,The Pedestrian,3,2,1,2,3.0,2.0
+3756760,Nexus: FPV Drone FPS Demo,3,1,1,2,1.0,1.0
+282070,This War of Mine,3,2,1,0,2.0,1.0
+3847130,MISERY Playtest,3,3,0,1,,
+3830120,Drakantos Playtest,3,3,0,0,3.0,3.0
+278510,JUDGEMENT SILVERSWORD - Resurrection -,3,1,1,1,1.0,1.0
+3730180,Waterpark Simulator Demo,3,3,0,0,2.0,2.0
+1594320,Captain of Industry,3,3,0,1,,
+1574820,Until Then,3,2,0,1,1.0,1.0
+1601570,The Alters,3,3,0,0,,
+4570,"Warhammer 40,000: Dawn of War - Anniversary Edition",3,3,0,0,2.0,2.0
+272510,NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution,3,2,1,0,2.0,1.0
+3674060,Dispatch Demo,3,3,0,0,1.0,1.0
+1574240,Dread Delusion,3,2,0,1,1.0,1.0
+3320,Insaniquarium! Deluxe,3,2,0,1,2.0,1.0
+1584090,东方夜雀食堂 - Touhou Mystia's Izakaya,3,2,1,2,3.0,2.0
+269210,Hero Siege,3,3,0,0,,
+3743220,A Solitaire Mystery,3,2,0,2,2.0,1.0
+6900,Hitman: Codename 47,3,2,1,0,,
+1584940,Lakeburg Legacies,3,2,1,0,,
+3747250,Gamblers Table Demo,3,3,0,0,2.0,2.0
+1620730,Hell is Us,3,3,0,2,3.0,3.0
+10090,Call of Duty: World at War,3,3,0,0,1.0,1.0
+1619520,Cross Blitz,3,1,0,0,1.0,1.0
+564530,Pharaoh + Cleopatra,3,1,2,0,2.0,1.0
+568320,Pictopix,3,2,0,1,2.0,2.0
+563560,Alien Swarm: Reactive Drop,3,3,0,0,1.0,1.0
+552590,The Sexy Brutale,3,1,1,0,1.0,1.0
+1546990,Grand Theft Auto: Vice City - The Definitive Edition,3,2,0,0,,
+460950,Katana ZERO,3,3,0,0,2.0,2.0
+3454610,Poco,3,3,1,0,2.0,2.0
+3442130,Underboard Demo,3,1,0,0,3.0,1.0
+1567020,The Dark Pictures Anthology: The Devil in Me,3,3,0,1,,
+1632490,Shashingo: Learn Japanese with Photography,3,1,1,0,,
+589870,Learn to Fly 3,3,2,0,0,1.0,1.0
+584400,Sonic Mania,3,3,0,0,2.0,2.0
+1629830,Research Story,3,2,1,1,2.0,1.0
+578330,LEGO® City Undercover,3,3,0,0,1.0,1.0
+3407070,Sex With Friends,3,2,1,0,,
+3454590,Cornerpond,3,3,0,1,,
+3623800,Hell is Us Demo,3,3,0,0,,
+3540170,Ratatan Playtest,3,2,0,0,,
+3533100,Wrap House Simulator🌯,3,3,0,0,2.0,2.0
+494840,UBOAT,3,3,0,1,1.0,1.0
+504210,SHENZHEN I/O,3,2,0,0,1.0,1.0
+3520430,Daemon X Machina: Titanic Scion Demo,3,3,0,0,3.0,3.0
+550320,art of rally,3,1,1,0,,
+544750,SOULCALIBUR VI,3,3,0,0,1.0,1.0
+546430,Pathway,3,1,2,0,,
+10680,Aliens vs. Predator,3,3,0,0,2.0,2.0
+523650,Lust for Darkness,3,2,1,0,,
+527430,"Warhammer 40,000: Inquisitor - Martyr",3,3,0,0,2.0,2.0
+3499320,Escape Simulator 2 Demo,3,3,0,0,1.0,1.0
+3653800,Town To City Demo,3,3,0,0,2.0,2.0
+3486260,Cozy Organizer Demo,3,3,0,0,1.0,1.0
+3489510,SHINOBI: Art of Vengeance Demo,3,3,0,0,3.0,3.0
+3690010,Who's at the door?,3,3,0,0,2.0,2.0
+3457300,Guilty as Sock! Demo,3,3,0,0,,
+1615100,The Last Stand Legacy Collection,3,3,0,0,1.0,1.0
+512900,Streets of Rogue,3,2,0,0,1.0,1.0
+842180,Prison Simulator,3,3,0,0,2.0,2.0
+301320,NoLimits 2 Roller Coaster Simulation,3,1,2,0,,
+2965660,PILGRIM,3,3,0,0,,
+300380,Road Redemption,3,2,2,1,3.0,2.0
+1850510,TRIANGLE STRATEGY,3,2,0,0,3.0,2.0
+255220,GRID Autosport,3,2,0,0,,
+1799370,Flash Party,3,1,1,1,2.0,1.0
+2794290,Grimshire Demo,3,2,0,0,1.0,1.0
+2996040,Teenage Mutant Ninja Turtles: Splintered Fate,3,2,1,0,1.0,1.0
+2779430,Goblin Cleanup Demo,3,3,0,0,3.0,3.0
+1865780,Downfall - A Slay the Spire Fan Expansion,3,2,0,1,3.0,2.0
+55100,Homefront,3,3,0,0,3.0,3.0
+251990,Long Live The Queen,3,3,0,0,3.0,3.0
+2790330,Blood Typers,3,2,0,0,,
+2764370,星之翼（Starward）,3,1,2,0,1.0,1.0
+415200,Motorsport Manager,3,2,1,2,2.0,1.0
+253430,CastleMiner Z,3,3,0,0,,
+2773280,ANEURISM IV,3,3,0,0,,
+2750080,The Settlers: New Allies,3,1,1,1,1.0,1.0
+413420,Danganronpa 2: Goodbye Despair,3,2,1,1,2.0,1.0
+1859430,Shadow Labyrinth,3,2,0,0,1.0,1.0
+1874490,Potionomics,3,3,0,0,,
+2738490,Sol Cesto,3,2,1,0,3.0,2.0
+1802710,Momentum Mod Playtest,3,1,1,0,2.0,1.0
+2870350,Pipistrello and the Cursed Yoyo,3,2,0,0,,
+2878420,Old Market Simulator,3,3,0,0,,
+1824580,Dungeon Drafters,3,2,0,0,1.0,1.0
+2849080,Kingdom Rush 5: Alliance TD,3,3,0,2,1.0,1.0
+1827180,Toram Online,3,2,0,1,1.0,1.0
+1815570,Aces and Adventures,3,1,2,0,,
+774181,Rhythm Doctor,3,3,0,0,1.0,1.0
+768520,Red Solstice 2: Survivors,3,2,1,0,,
+787810,Rogue Heroes: Ruins of Tasos,3,2,1,0,,
+427730,Who's Your Daddy?!,3,3,0,0,2.0,2.0
+818320,LEGO® The Incredibles,3,2,1,1,3.0,2.0
+763890,Wildermyth,3,3,0,0,1.0,1.0
+826940,Maid of Sker,3,1,2,0,,
+794600,LET IT DIE,3,2,1,1,3.0,2.0
+1812820,Bitburner,3,2,0,0,,
+816340,Kingdom Rush Origins,3,2,1,2,,
+2935040,Galaxy Burger Demo,3,3,0,0,1.0,1.0
+2933910,CatboyZOOM,3,1,2,0,2.0,1.0
+2961880,Grocery Store Simulator,3,2,0,0,2.0,1.0
+2961660,Dragon Age™: The Veilguard Character Creator,3,3,0,0,1.0,1.0
+1406850,The Legend of Tianding,3,2,0,1,1.0,1.0
+2842150,Pair A Dice,3,3,0,0,3.0,3.0
+2823080,Sketchy's Contract,3,2,1,0,1.0,1.0
+753650,Due Process,3,3,0,0,,
+1382320,Antonball Deluxe,3,1,0,0,,
+32510,LEGO® Star Wars™ III: The Clone Wars™,3,3,0,1,1.0,1.0
+44350,GRID 2,3,2,1,1,3.0,2.0
+48190,Assassin's Creed Brotherhood,3,1,2,0,,
+1789490,"Love, Ghostie",3,2,1,0,1.0,1.0
+858940,Flowers -Le volume sur ete-,3,1,2,2,2.0,1.0
+1785650,TopSpin 2K25,3,2,2,0,1.0,1.0
+1792010,The Timeless Child,3,3,0,0,,
+47780,Dead Space 2,3,3,0,0,,
+712100,A Total War Saga: Thrones of Britannia,3,2,1,0,,
+24010,Train Simulator Classic 2024,3,3,1,0,,
+1351240,Taxi Life: A City Driving Simulator,3,2,0,0,1.0,1.0
+65300,Dustforce,3,2,1,0,3.0,2.0
+738060,Freddy Fazbear's Pizzeria Simulator,3,3,0,0,2.0,2.0
+1766060,HumanitZ,3,3,0,1,1.0,1.0
+56400,"Warhammer 40,000: Dawn of War II - Retribution",3,2,0,0,1.0,1.0
+858810,Dawn of Man,3,2,0,1,,
+45740,Dead Rising 2,3,2,0,0,,
+863550,HITMAN™ 2,3,3,0,0,1.0,1.0
+31280,Poker Night at the Inventory,3,2,0,0,1.0,1.0
+855740,Bum Simulator,3,3,0,0,2.0,2.0
+3002280,Tiny Bookshop Demo,3,3,0,0,2.0,2.0
+1354830,Cat Cafe Manager,3,2,0,0,1.0,1.0
+1241040,Deep Despair,2,1,0,0,1.0,1.0
+1361320,The Room 4: Old Sins,2,1,1,0,1.0,1.0
+292730,Call of Duty: Infinite Warfare,2,2,0,0,1.0,1.0
+3723470,Far Fishing,2,1,1,0,2.0,1.0
+1307960,Quartet,2,2,0,1,2.0,2.0
+2109270,Preserve,2,2,0,0,,
+292120,FINAL FANTASY XIII,2,2,0,1,1.0,1.0
+1325040,Keylocker | Turn Based Cyberpunk Action,2,1,1,0,,
+3727950,Wildgate - Open Beta,2,2,0,0,,
+1316910,Super Monkey Ball Banana Mania,2,2,0,0,,
+1364100,Lacuna,2,2,0,0,,
+3704050,Magecraft: Spellbuilding Demo,2,1,0,0,1.0,1.0
+2093940,vivid/stasis,2,1,1,0,1.0,1.0
+1388580,Blooming Business: Casino,2,1,1,0,,
+1386730,Wordle 2,2,2,0,0,2.0,2.0
+2620,Call of Duty (2003),2,1,0,0,2.0,1.0
+3692070,One Man´s Trash,2,2,0,0,2.0,2.0
+3669060,Blade & Soul NEO,2,1,1,0,2.0,1.0
+3671710,東方錦上京 〜 Fossilized Wonders.,2,1,0,0,2.0,1.0
+1317020,77p egg: Eggwife,2,2,0,0,1.0,1.0
+1237980,STAR WARS™ Battlefront™,2,2,0,0,2.0,2.0
+1372810,Teamfight Manager,2,2,0,1,,
+281350,US and THEM,2,2,0,0,1.0,1.0
+1634080,Nocturnal,2,2,0,0,1.0,1.0
+1639080,Sandwalkers,2,1,1,0,,
+1358140,Cooking Simulator VR,2,1,1,0,,
+2114740,Blasphemous 2,2,2,0,1,1.0,1.0
+2115390,Project Unknown,2,2,0,0,2.0,2.0
+1222730,STAR WARS™: Squadrons,2,2,0,0,1.0,1.0
+1567440,inbento,2,2,0,0,,
+277390,VIDEOBALL,2,1,0,0,1.0,1.0
+1556200,Predator: Hunting Grounds,2,2,0,0,1.0,1.0
+1329500,SpiderHeck,2,2,0,0,2.0,2.0
+1372280,MELTY BLOOD: TYPE LUMINA,2,2,0,0,2.0,2.0
+1574260,My Friendly Neighborhood,2,2,0,0,1.0,1.0
+1369320,Virtual Cottage,2,2,0,0,1.0,1.0
+1548520,DARKEST DAYS,2,1,1,0,,
+1335790,Operation Tango,2,1,1,1,,
+1594940,Little Witch in the Woods,2,1,1,0,1.0,1.0
+2106840,PARANORMASIGHT: The Seven Mysteries of Honjo,2,1,1,0,,
+1378290,The Citadel,2,1,1,0,,
+1549690,SPRAWL,2,1,0,0,,
+1538550,LEGO® Voyagers,2,2,0,0,2.0,2.0
+1229240,Chained Echoes,2,2,0,0,,
+1388880,Doki Doki Literature Club Plus!,2,2,0,0,1.0,1.0
+1546320,Your Chronicle,2,2,0,0,1.0,1.0
+1887400,Antonblast,2,2,0,0,,
+1388870,Arcade Paradise,2,1,1,1,2.0,1.0
+1388590,Yakuza 6: The Song of Life,2,2,0,1,,
+2099080,Hidden Cats in London,2,2,0,0,2.0,2.0
+1575670,SNK VS. CAPCOM: THE MATCH OF THE MILLENNIUM,2,1,1,0,2.0,1.0
+1216710,Cyber Manhunt,2,2,0,0,1.0,1.0
+3606170,Watchword Demo,2,1,1,2,,
+3587740,Woodo Demo,2,2,0,0,2.0,2.0
+3579550,FEROCIOUS Demo,2,2,0,0,,
+1906830,While the Iron's Hot,2,2,0,0,,
+1887840,Another Crab's Treasure,2,2,0,0,,
+1607240,Mail Time,2,2,0,0,,
+343780,Cat Goes Fishing,2,2,0,0,,
+1608070,CRISIS CORE –FINAL FANTASY VII– REUNION,2,2,0,0,,
+336140,Unavowed,2,2,0,0,,
+1587130,Blood West,2,2,0,0,2.0,2.0
+1608640,OTXO,2,2,0,0,1.0,1.0
+337320,Paint the Town Red,2,2,0,0,,
+2013360,The Oregon Trail,2,2,0,0,1.0,1.0
+1585220,Melatonin,2,2,0,0,,
+1893810,Solium Infernum,2,1,2,2,2.0,1.0
+2080690,Sunkenland,2,2,0,0,1.0,1.0
+341510,Crayon Chronicles,2,1,0,0,1.0,1.0
+1604000,Milk outside a bag of milk outside a bag of milk,2,2,0,0,1.0,1.0
+2084000,Shogun Showdown,2,2,0,0,2.0,2.0
+1894430,Plan B: Terraform,2,2,0,0,1.0,1.0
+1876930,Saloon Simulator,2,1,0,1,1.0,1.0
+1347970,Patch Quest,2,1,0,0,,
+332800,Five Nights at Freddy's 2,2,2,0,0,2.0,2.0
+1880610,Deliver At All Costs,2,2,0,0,1.0,1.0
+331670,The Jackbox Party Pack,2,2,0,0,1.0,1.0
+1358090,Open Hexagon,2,1,1,1,,
+1882500,Cattails: Wildwood Story,2,2,0,0,,
+2064650,Tower of Fantasy,2,2,0,0,2.0,2.0
+516110,ToeJam & Earl: Back in the Groove,2,1,1,1,,
+505230,Pathologic 2,2,2,0,0,,
+2097230,Turnip Boy Robs a Bank,2,2,0,0,,
+1909950,SUPER ROBOT WARS Y,2,2,1,1,2.0,2.0
+1356670,Sakuna: Of Rice and Ruin,2,2,0,0,,
+508980,Crashday Redline Edition,2,1,1,0,,
+1839950,Terminator: Dark Fate - Defiance,2,2,0,0,1.0,1.0
+503560,911 Operator,2,2,0,0,,
+1856600,Rewrite Harvest festa!,2,1,0,0,1.0,1.0
+1918040,Army of Ruin,2,1,0,1,2.0,1.0
+239160,Thief,2,2,1,0,1.0,1.0
+238460,BattleBlock Theater,2,2,0,0,,
+1570330,West Hunt,2,2,0,0,2.0,2.0
+494730,Galacticare,2,2,0,0,,
+3609300,Steel Century Groove Demo,2,2,0,0,2.0,2.0
+1851490,Vaultbreakers Playtest,2,2,0,0,,
+238370,Magicka 2,2,2,0,0,,
+495910,Dungeon Fighter Online,2,1,0,1,,
+1898300,ASKA,2,2,0,0,,
+2089350,Hatsune Miku Logic Paint S,2,2,0,0,1.0,1.0
+242640,Styx: Master of Shadows,2,1,0,1,2.0,1.0
+2089450,Hot Springs Story 2,2,1,0,2,2.0,1.0
+1902490,Aperture Desk Job,2,2,0,0,,
+242050,Assassin's Creed IV Black Flag,2,2,0,2,1.0,1.0
+241600,Rogue Legacy,2,2,0,0,1.0,1.0
+2059170,Quasimorph,2,2,0,0,,
+1225560,Unravel,2,1,0,0,1.0,1.0
+2058180,Judgment,2,2,0,0,1.0,1.0
+3627660,KILLER INN - BETA,2,2,0,0,2.0,2.0
+238430,Contagion,2,2,0,0,,
+314660,Oddworld: New 'n' Tasty,2,2,0,0,,
+314160,Microsoft Flight Simulator X: Steam Edition,2,1,0,0,1.0,1.0
+1755580,The Jackbox Party Starter,2,2,0,0,,
+1973790,Phoenix Point Demo,2,1,1,0,,
+1963570,Cuisineer,2,1,0,0,2.0,1.0
+1746030,山河旅探 Murders on the Yangtze River,2,2,1,1,1.0,1.0
+1444480,Turing Complete,2,1,1,0,2.0,1.0
+1966900,20 Minutes Till Dawn,2,2,0,0,1.0,1.0
+1489630,Carrier Command 2,2,2,0,0,1.0,1.0
+313690,LEGO® Batman™ 3: Beyond Gotham,2,2,0,0,2.0,2.0
+1954420,麻雀一番街,2,1,0,0,2.0,1.0
+251730,Legend of Grimrock 2,2,1,1,2,2.0,1.0
+1797880,Lost Light,2,1,1,0,2.0,1.0
+287450,Rise of Nations: Extended Edition,2,2,0,0,,
+1295500,"Warhammer 40,000: Battlesector",2,2,0,0,1.0,1.0
+287020,Harvester,2,1,1,0,,
+286000,Tooth and Tail,2,1,1,1,,
+251130,Chroma Squad,2,2,0,0,1.0,1.0
+1801520,Zombieville USA 3D,2,2,0,0,,
+307670,Hard West,2,1,0,1,,
+1707900,Delta Particles,2,2,0,0,,
+1260520,Patrick's Parabox,2,2,0,0,,
+1725640,Sudocats,2,1,1,0,2.0,1.0
+1975180,The Night of the Scissors,2,1,1,0,,
+306550,Runers,2,1,0,1,,
+1722860,Munchkin Digital,2,2,0,0,1.0,1.0
+250760,Shovel Knight: Treasure Trove,2,2,0,0,1.0,1.0
+1729140,Hired 2 Die,2,1,0,0,,
+1740720,Have a Nice Death,2,2,0,1,,
+1977530,One-armed cook,2,2,0,0,2.0,2.0
+1737040,Motor Town: Behind The Wheel Beta Demo,2,2,0,0,1.0,1.0
+1969080,A Building Full of Cats,2,2,0,0,,
+311310,Naval Action,2,1,1,1,,
+1736290,Crime O'Clock,2,1,0,0,2.0,1.0
+1970460,Garden Galaxy,2,2,0,0,,
+1730680,Klonoa Phantasy Reverie Series,2,2,0,0,,
+1282150,SpongeBob SquarePants: The Cosmic Shake,2,2,0,0,,
+1430760,Aquarist,2,2,0,0,,
+1951780,Jumping Jazz Cats,2,1,1,2,,
+1779180,Knight's Try,2,2,0,0,,
+1782120,ZERO Sievert,2,2,0,1,2.0,2.0
+244160,Homeworld Remastered Collection,2,1,0,0,,
+243780,PixelJunk™ Monsters Ultimate,2,1,1,0,,
+1763250,SWORN,2,2,0,0,1.0,1.0
+285920,TerraTech,2,1,1,1,,
+1761900,EXOME,2,1,2,0,2.0,1.0
+246580,The Typing of The Dead: Overkill,2,2,0,0,1.0,1.0
+1761620,Headbangers: Rhythm Royale,2,2,0,0,,
+1768280,Ozymandias,2,1,1,1,,
+248390,Craft The World,2,1,0,0,1.0,1.0
+1772830,Rusted Moss,2,1,1,0,,
+1769420,Noble Fates,2,1,0,0,1.0,1.0
+1769980,Mask of the Rose,2,1,0,0,,
+1782460,Hell Clock,2,2,0,0,2.0,2.0
+1304430,Viking Frontiers,2,1,0,1,,
+1291010,Warpips,2,2,0,0,2.0,2.0
+289650,Assassin's Creed Unity,2,2,0,1,,
+289130,ENDLESS™ Legend,2,2,0,0,1.0,1.0
+1417930,Lorn's Lure,2,1,0,0,,
+1413480,Shin Megami Tensei III Nocturne HD Remaster,2,1,1,0,1.0,1.0
+1285670,Post Void,2,1,1,0,,
+1286350,BPM: BULLETS PER MINUTE,2,2,0,0,1.0,1.0
+1281790,Sheepo,2,1,0,1,,
+1286880,Ship Graveyard Simulator,2,2,0,0,,
+314980,Supreme Ruler Ultimate,2,2,0,0,,
+1286990,CONSCRIPT,2,2,0,1,,
+1280770,Redmatch 2,2,2,0,0,1.0,1.0
+1793170,Racine,2,1,0,0,1.0,1.0
+1280930,Astral Ascent,2,2,1,0,2.0,2.0
+1432050,Nobody Saves the World,2,1,1,1,,
+1281590,The Dark Pictures Anthology: House of Ashes,2,2,0,0,1.0,1.0
+1428520,Mech Engineer,2,2,0,0,,
+1498570,THE KING OF FIGHTERS XV,2,2,0,0,,
+1497440,COCOON,2,1,1,0,,
+1803400,Beneath Oresa,2,1,1,0,,
+320040,Moon Hunters,2,1,1,1,,
+1519490,The Doors of Trithius,2,2,0,0,2.0,2.0
+1804010,Labyrinth Of The Demon King,2,2,0,0,,
+1931770,Chants of Sennaar,2,2,0,1,1.0,1.0
+1805480,Like a Dragon: Ishin!,2,1,1,1,,
+310080,Hatoful Boyfriend,2,2,0,0,,
+1526900,Sapphire Safari,2,2,1,0,2.0,2.0
+2005160,Naheulbeuk's Dungeon Master,2,1,1,0,2.0,1.0
+257850,Hyper Light Drifter,2,2,0,0,1.0,1.0
+1807080,Ghost Exile,2,1,0,0,1.0,1.0
+255870,PixelJunk™ Shooter,2,1,1,0,,
+2009350,Out of Ore,2,2,0,0,,
+1999520,CATO: Buttered Cat,2,1,0,1,1.0,1.0
+304650,Sunless Sea,2,2,0,0,,
+1534840,Hyper Light Breaker,2,1,1,2,,
+1225570,Unravel Two,2,2,0,1,1.0,1.0
+330020,Children of Morta,2,1,1,1,2.0,1.0
+1338770,Sniper Ghost Warrior Contracts 2,2,2,0,0,1.0,1.0
+1249040,American Arcadia,2,1,0,0,,
+1920780,Stray Gods: The Roleplaying Musical,2,2,0,0,1.0,1.0
+1643310,Dungeons 4,2,2,0,0,,
+1251930,My Lovely Wife,2,2,0,0,,
+1828690,Security Booth: Director's Cut,2,2,0,0,,
+1500740,Snail Simulator,2,2,0,0,1.0,1.0
+1823930,Wavetale,2,2,0,0,2.0,2.0
+324800,Shadow Warrior 2,2,2,0,0,,
+1812370,Little Goody Two Shoes,2,2,0,0,1.0,1.0
+321040,DiRT 3 Complete Edition,2,2,0,0,1.0,1.0
+321270,UNLOVED,2,2,0,0,,
+323220,Vagante,2,2,0,1,1.0,1.0
+1487210,Super Mega Baseball 4,2,2,0,0,1.0,1.0
+1812450,Bellwright,2,2,0,0,1.0,1.0
+1658040,I Am Future: Cozy Apocalypse Survival,2,2,0,0,,
+1456760,ROBOBEAT,2,1,1,0,2.0,1.0
+1453790,The Serpent Rogue,2,1,1,0,,
+294860,Valkyria Chronicles™,2,2,0,1,1.0,1.0
+1480560,Lawn Mowing Simulator,2,2,0,0,,
+1935660,Chop Goblins,2,2,0,0,1.0,1.0
+1934570,South of Midnight,2,2,0,0,,
+1475810,Ghostwire: Tokyo,2,2,0,2,,
+1474700,MONOPOLY Poker,2,2,0,0,1.0,1.0
+2001070,Heart of the Machine,2,1,0,1,1.0,1.0
+242820,140,2,1,0,0,1.0,1.0
+1684410,Seal World,2,2,0,0,1.0,1.0
+1946970,Isle of Arrows,2,1,0,1,1.0,1.0
+1697880,Junkyard Truck,2,1,1,0,1.0,1.0
+1705180,"Gunner, HEAT, PC!",2,2,0,0,1.0,1.0
+1262460,Zompiercer,2,2,0,0,,
+1262600,Need for Speed™ Rivals,2,2,0,0,,
+1265930,Life is Strange: Before the Storm Remastered,2,2,0,1,2.0,2.0
+300820,Toy Story 3,2,1,1,0,,
+306020,Bloons TD5,2,2,0,0,1.0,1.0
+1669980,Volcano Princess,2,1,1,0,2.0,1.0
+1988540,The Zachtronics Solitaire Collection,2,1,2,0,2.0,1.0
+1988550,To The Core,2,2,0,0,,
+262210,Last Knight: Rogue Rider Edition,2,1,1,0,,
+266840,Age of Mythology: Extended Edition,2,1,1,0,,
+1990110,SpellRogue,2,1,0,0,2.0,1.0
+265930,Goat Simulator,2,2,0,0,1.0,1.0
+303430,Roundabout,2,1,1,0,2.0,1.0
+1401730,Crashlands 2,2,1,0,2,2.0,1.0
+265890,Hexcells,2,2,0,0,1.0,1.0
+1275350,Ninja Kiwi Archive,2,2,0,0,2.0,2.0
+1676130,Deadlink,2,2,0,0,2.0,2.0
+268650,From The Depths,2,2,0,0,2.0,2.0
+268050,The Evil Within,2,2,1,1,1.0,1.0
+1277530,BLACK STIGMA,2,2,0,1,1.0,1.0
+1936360,Escape From Mandrillia,2,1,0,0,2.0,1.0
+1985740,Bugaboo Pocket,2,2,0,0,,
+3171500,Distressed,2,1,0,1,1.0,1.0
+3145170,Splitgate 2 - Alpha,2,2,0,0,,
+3149370,ROGUE LIGHT DECK BUILDER,2,1,0,0,,
+3150440,Laundry Store Simulator,2,2,0,0,,
+3135530,Finn Dorset's Institute For Livestock Replication,2,2,0,0,1.0,1.0
+3138780,Do No Harm,2,2,0,0,1.0,1.0
+3113960,Swapmeat Playtest,2,2,0,0,,
+3116890,Out of the Park Baseball 26,2,1,1,2,2.0,1.0
+3104960,FEROCIOUS Playtest,2,2,0,0,,
+3109580,I Am Legion: Stand Survivors,2,1,0,0,1.0,1.0
+3094010,HENPRI,2,1,0,0,,
+3103840,TCG Card Shop Simulator: Prologue,2,2,0,0,1.0,1.0
+702890,BlazBlue Cross Tag Battle,2,1,1,1,2.0,1.0
+704270,Generation Zero®,2,2,0,0,1.0,1.0
+704850,Thief Simulator,2,2,0,0,,
+1040420,Dreamscaper,2,1,0,1,,
+729000,Wytchwood,2,2,0,0,1.0,1.0
+728740,Sniper Elite V2 Remastered,2,2,0,0,1.0,1.0
+411000,Sorcery! Parts 1 & 2,2,1,1,0,,
+736590,Operation: Harsh Doorstop,2,1,0,0,,
+3035570,Assassin's Creed Mirage,2,2,0,0,1.0,1.0
+3030720,FATE: Reawakened,2,2,0,1,1.0,1.0
+3029750,TurretGirls,2,1,1,0,2.0,1.0
+698670,Scorn,2,2,0,1,1.0,1.0
+3081320,Fuga: Melodies of Steel 3,2,1,0,2,,
+3077020,DOKAPON! Sword of Fury,2,1,1,0,2.0,1.0
+3068670,Anode Heart: Layer Null,2,1,1,0,2.0,1.0
+687540,Tasty Planet,2,2,0,0,1.0,1.0
+680420,OUTRIDERS,2,2,0,0,1.0,1.0
+678960,CODE VEIN,2,2,0,0,,
+692850,Bloodstained: Ritual of the Night,2,2,0,1,1.0,1.0
+700600,Evil Genius 2,2,2,0,1,,
+3060170,Chained in the Backrooms,2,2,0,0,1.0,1.0
+427100,Fernbus Simulator,2,1,1,0,,
+425580,The Room Two,2,2,0,0,,
+435120,Rusty Lake Hotel,2,2,0,0,,
+431520,Age of Fear: Total,2,1,0,0,1.0,1.0
+444090,Paladins,2,2,0,0,2.0,2.0
+441010,Mount Your Friends 3D: A Hard Man is Good to Climb,2,1,0,0,,
+439490,BLUE REVOLVER,2,2,0,1,1.0,1.0
+3170540,Backyard Baseball '97,2,2,0,0,,
+3209480,Last Report,2,2,0,0,,
+3204020,Juufuutei Raden™'s Guide for Pixel Museum,2,1,1,0,1.0,1.0
+3202020,The Riftbreaker: Multiplayer Playtest,2,2,0,0,,
+3200060,東風谷早苗の神風とともに,2,1,0,0,1.0,1.0
+3219650,Squeakross: Home Squeak Home Demo,2,2,0,0,1.0,1.0
+3218530,Best Served Cold,2,2,0,1,1.0,1.0
+3212530,Anthology Of The Killer,2,2,0,0,1.0,1.0
+3231090,Amarillo's Butt Slapper,2,2,0,0,,
+645630,Car Mechanic Simulator 2018,2,2,0,0,1.0,1.0
+3177920,PUMPKIN PANIC,2,2,0,0,,
+3176060,Emissary Zero,2,2,0,0,,
+3175540,ButtKnight Demo,2,1,1,0,,
+659540,Warsim: The Realm of Aslona,2,2,0,1,,
+672680,Call of War,2,1,1,0,,
+668980,Forsaken Remastered,2,2,0,0,,
+677120,Heroes of Hammerwatch,2,2,0,0,,
+427470,Democracy 3 Africa,2,1,0,0,1.0,1.0
+15100,Assassin's Creed,2,2,0,0,,
+18070,The Baconing,2,1,0,0,,
+17570,Pirates Vikings & Knights II,2,1,1,0,2.0,1.0
+21000,LEGO® Batman™: The Videogame,2,2,0,0,2.0,2.0
+20510,S.T.A.L.K.E.R.: Clear Sky,2,2,0,1,1.0,1.0
+3191050,BRAZILIAN DRUG DEALER 3: I OPENED A PORTAL TO HELL IN THE FAVELA TRYING TO REVIVE MIT AIA I NEED TO CLOSE IT,2,2,0,0,,
+3185590,Shin Megami Tensei V: Vengeance Demo,2,1,0,1,,
+3184110,Widget Inc.,2,2,0,0,1.0,1.0
+674140,Bugsnax,2,2,0,0,2.0,2.0
+787790,Epic Roller Coasters,2,1,0,0,,
+785740,This Is the Police 2,2,2,0,0,1.0,1.0
+785260,Team Sonic Racing™,2,2,0,0,1.0,1.0
+784150,Workers & Resources: Soviet Republic,2,2,0,0,2.0,2.0
+792710,Levelhead,2,1,1,0,,
+2930160,Nightmare Kart,2,2,0,0,,
+2928520,Recycling Center Simulator,2,2,0,2,1.0,1.0
+731650,Summer Islands,2,1,1,0,,
+2935360,Blood Typers Demo,2,2,0,0,,
+2943280,Dustland Delivery,2,2,0,0,2.0,2.0
+2961530,Fears to Fathom - Woodbury Getaway,2,2,0,0,2.0,2.0
+2960770,The Anomaly Project,2,2,0,0,,
+2960230,Tiny Aquarium Demo,2,2,0,0,,
+757320,Atomicrops,2,2,0,0,1.0,1.0
+757310,Sable,2,2,0,0,1.0,1.0
+753660,AtmaSphere,2,2,0,0,1.0,1.0
+2923240,Echoes of Elysium Playtest,2,2,0,0,,
+814370,Monster Sanctuary,2,2,0,1,1.0,1.0
+813630,Supraland,2,2,0,1,1.0,1.0
+809020,ZeroRanger,2,2,0,0,1.0,1.0
+828740,Tales of the Neon Sea,2,1,1,0,,
+823500,BONEWORKS,2,2,0,0,,
+823130,Totally Accurate Battlegrounds,2,1,0,0,1.0,1.0
+835570,Conqueror's Blade,2,1,0,0,,
+2903050,Snacko Demo,2,2,0,0,1.0,1.0
+2853730,Skull and Bones,2,2,0,0,,
+2844850,FANTASIAN Neo Dimension,2,2,0,0,1.0,1.0
+2871440,Squeakross: Home Squeak Home,2,2,0,1,2.0,2.0
+2892640,Dead Rising Deluxe Remaster Demo,2,1,0,0,,
+34270,SEGA Mega Drive & Genesis Classics,2,2,0,0,,
+33650,Puzzler World,2,1,1,0,2.0,1.0
+42750,Call of Duty: Modern Warfare 3 - Dedicated Server,2,2,0,0,,
+42710,Call of Duty: Black Ops - Multiplayer,2,1,0,0,1.0,1.0
+830370,Monster Crown,2,1,1,1,,
+416770,SquareCells,2,2,0,0,2.0,2.0
+740130,Tales of Arise,2,2,0,0,1.0,1.0
+23310,The Last Remnant,2,1,1,1,,
+24810,Command & Conquer 3: Kane's Wrath™,2,1,1,0,,
+24790,Command & Conquer 3: Tiberium Wars™,2,2,0,0,2.0,2.0
+24740,Burnout Paradise: The Ultimate Box,2,1,1,0,,
+31800,Nancy Drew: Danger By Design,2,1,1,0,,
+761600,Onimusha: Warlords,2,2,0,0,1.0,1.0
+32500,STAR WARS™: The Force Unleashed™ II,2,2,0,1,,
+712730,SIMULACRA,2,1,0,0,,
+707030,POSTAL 4: No Regerts,2,2,0,0,,
+728240,Adventure Time: Pirates of the Enchiridion,2,2,0,0,2.0,2.0
+720350,Mundaun,2,1,0,0,,
+720250,Welcome to the Game II,2,1,0,0,2.0,1.0
+733790,Not Tonight,2,2,0,0,2.0,2.0
+732930,Wunderling DX,2,1,0,0,,
+25010,Lugaru HD,2,1,1,0,,
+762830,Telling Lies,2,1,1,1,,
+2969380,BAKERU,2,2,0,1,2.0,2.0
+2969180,Steel Century Groove: Midnight,2,1,1,0,2.0,1.0
+2987800,Madoka Magica Magia Exedra,2,2,1,1,1.0,1.0
+2985930,僕、アルバイトォォ！！,2,2,0,0,2.0,2.0
+2977620,Squirreled Away,2,2,1,1,1.0,1.0
+2976900,Unpossess,2,1,1,0,,
+417880,Everybody's Gone to the Rapture,2,2,0,0,1.0,1.0
+3000120,FISH FEAR ME,2,1,0,0,2.0,1.0
+2994020,Puck,2,2,0,0,,
+3011030,NO-SKIN,2,2,0,0,,
+3009850,Hard Time III,2,1,1,1,1.0,1.0
+3002370,The Spell Brigade Demo,2,2,0,0,1.0,1.0
+414700,Outlast 2,2,2,0,0,,
+412830,STEINS;GATE,2,1,1,0,1.0,1.0
+418240,Shadow Tactics: Blades of the Shogun,2,1,1,0,2.0,1.0
+3001970,Coloring Game 5,2,1,1,0,2.0,1.0
+532110,Rusty Lake: Roots,2,2,0,0,,
+531510,Just Shapes & Beats,2,1,0,0,1.0,1.0
+544330,Snake Pass,2,2,0,1,1.0,1.0
+3508140,Worldwide Rush Demo,2,2,0,0,,
+3519530,Merge Maestro,2,2,0,1,2.0,2.0
+3515950,Star Wars Outlaws Demo,2,2,0,0,1.0,1.0
+3515380,YKMET: Strade,2,1,1,0,1.0,1.0
+3230400,EA SPORTS™ Madden NFL 26,2,2,1,1,2.0,2.0
+462770,Pyre,2,2,0,0,2.0,2.0
+460920,Steep,2,2,0,0,,
+460870,GOD EATER RESURRECTION,2,2,0,1,,
+518620,Ballistick,2,1,1,0,,
+468700,NVIDIA® VR Funhouse,2,1,0,0,,
+466170,Idling to Rule the Gods,2,2,0,0,1.0,1.0
+464920,Surviving Mars,2,2,0,0,,
+475150,Titan Quest Anniversary Edition,2,2,0,1,1.0,1.0
+3533960,FEAR FA 98 Demo,2,1,0,0,,
+12150,Max Payne 2: The Fall of Max Payne,2,2,0,0,1.0,1.0
+12110,Grand Theft Auto: Vice City,2,1,0,0,1.0,1.0
+13540,Tom Clancy's Rainbow Six: Vegas,2,1,0,0,,
+13240,Unreal Tournament: Game of the Year Edition,2,1,1,0,2.0,1.0
+12900,Audiosurf,2,2,0,0,,
+3457380,Waifu Shop,2,1,1,0,2.0,1.0
+3457180,Monster Care Simulator Demo,2,2,0,0,,
+538030,Xenonauts 2,2,2,0,1,2.0,2.0
+3464460,Escape From Duckov Demo,2,2,0,0,,
+3462550,Locomoto Demo,2,2,0,0,,
+3475100,Void War Demo,2,2,0,0,,
+3486270,Witchy Business Demo,2,2,0,0,,
+3484300,DREADZONE,2,2,0,1,1.0,1.0
+3497130,Sintopia Demo,2,2,0,0,2.0,2.0
+3491570,FIND ALL 7: Japan,2,2,0,0,1.0,1.0
+524910,Hidden Through Time,2,2,0,0,1.0,1.0
+3456580,RoadCraft Demo,2,2,0,0,,
+271900,Hexcells Plus,2,2,0,0,1.0,1.0
+275080,Post Master,2,1,1,0,,
+274520,Darkwood,2,2,0,0,1.0,1.0
+274170,Hotline Miami 2: Wrong Number,2,2,0,0,,
+2320,Quake II,2,2,0,0,2.0,2.0
+2310,Quake,2,1,0,1,2.0,1.0
+3780060,Countryballs: Power Protocol,2,1,0,0,2.0,1.0
+474960,Quantum Break,2,2,0,0,1.0,1.0
+3350,Bejeweled Deluxe,2,2,0,0,,
+3330,Zuma Deluxe,2,2,0,0,1.0,1.0
+3732560,KuloNiku Demo,2,2,0,0,1.0,1.0
+3731830,Discounty Demo,2,2,0,0,1.0,1.0
+3952100,Star Garden: The Trial,2,2,0,0,2.0,2.0
+3837830,StarRupture Playtest,2,2,0,0,2.0,2.0
+493490,City Car Driving,2,2,0,0,1.0,1.0
+491330,12 Labours of Hercules V: Kids of Hellas,2,1,0,0,2.0,1.0
+3755860,BLACK SOULS,2,2,0,1,2.0,2.0
+473770,BallisticNG,2,2,0,0,,
+522210,Serial Cleaner,2,1,0,0,2.0,1.0
+3550740,Low-Budget Repairs Playtest,2,2,0,0,2.0,2.0
+3548820,Hotel Galactic Demo,2,2,0,0,,
+3559330,Bossfight Tactics Demo,2,2,0,0,1.0,1.0
+3575300,Climb The Backrooms,2,2,0,0,2.0,2.0
+3584830,Game of Grass Demo,2,2,0,0,2.0,2.0
+3746580,Into the Unwell Playtest,2,2,0,0,2.0,2.0
+3765130,MIGHTREYA Playtest,2,2,0,0,2.0,2.0
+3758470,The Gold River Project Demo,2,2,0,0,2.0,2.0
+3769130,Keep on Mining!,2,2,0,1,2.0,2.0
+3911640,Roadside Research Demo,2,2,0,0,2.0,2.0
+3817090,Vigil,2,2,0,0,2.0,2.0
+3737470,Vending Machine Co. Demo,2,2,0,0,2.0,2.0
+8000,Tomb Raider: Anniversary,2,2,0,0,1.0,1.0
+7940,Call of Duty 4: Modern Warfare (2007),2,2,0,0,1.0,1.0
+300,Day of Defeat: Source,2,1,0,0,2.0,1.0
+599390,Battle for Wesnoth,2,1,0,0,,
+607050,Wargroove,2,2,0,1,1.0,1.0
+611660,Fallout 4 VR,2,2,0,0,1.0,1.0
+609320,FAR: Lone Sails,2,2,0,0,1.0,1.0
+617670,Zup! S,2,2,0,0,,
+613830,CHRONO TRIGGER,2,2,0,0,,
+3314060,The Sims™ Legacy Collection,2,2,1,0,2.0,2.0
+12710,Overlord: Raising Hell,2,2,0,0,1.0,1.0
+3332940,Small Spaces Demo,2,2,0,0,,
+3328900,MySims™,2,1,0,0,,
+3351700,The First Berserker: Khazan Demo,2,2,0,0,,
+3337330,FBC: Firebreak Playtest,2,2,0,0,,
+3359200,All Aboard! The Train Defense Express,2,1,0,1,2.0,1.0
+3352690,Dead Take,2,2,0,0,2.0,2.0
+448280,Job Simulator,2,2,0,0,1.0,1.0
+455910,STAR WARS™: Rogue Squadron 3D,2,1,0,0,,
+3334280,SpyFall,2,2,0,0,,
+3228190,War Robots: Frontiers | Playtest,2,1,0,0,,
+3243190,Psychopomp GOLD,2,2,0,0,1.0,1.0
+3238950,The Rocky Horror Video Game,2,1,1,0,2.0,1.0
+622890,NecroWorm,2,1,1,1,,
+622650,Bendy and the Ink Machine,2,2,0,0,1.0,1.0
+619540,Darkwater,2,2,0,1,2.0,2.0
+633080,Relic Hunters Legend,2,1,1,0,2.0,1.0
+3298940,Static Dread: The Lighthouse,2,2,0,0,2.0,2.0
+632000,CrossCells,2,2,1,0,2.0,2.0
+631770,Pixplode,2,1,1,0,,
+638510,dotAGE,2,1,0,0,1.0,1.0
+636970,Tales Of Glory,2,1,1,1,,
+3265250,MindsEye,2,1,0,0,,
+3279780,Horizon Walker,2,2,1,1,2.0,2.0
+3274300,Awaria,2,2,0,1,2.0,2.0
+3289470,Tiny Terraces Demo,2,2,0,0,,
+632300,Hobo: Tough Life,2,2,0,0,1.0,1.0
+588690,"Peace, Death!",2,1,1,2,,
+587260,Tokyo Xanadu eX+,2,1,0,1,,
+447530,VA-11 Hall-A: Cyberpunk Bartender Action,2,2,0,0,,
+444640,Bloons TD Battles,2,1,1,0,,
+3428620,Max Manos,2,2,0,1,,
+3438190,Consume Me Demo,2,2,0,0,1.0,1.0
+3445340,Sandwich Simulator,2,2,0,0,1.0,1.0
+453090,Parkitect,2,2,0,0,,
+3449820,Ratatan Demo,2,2,0,0,,
+555160,Pavlov VR,2,2,0,0,,
+567640,Danganronpa V3: Killing Harmony,2,1,1,0,2.0,1.0
+566050,Zeus + Poseidon,2,1,0,0,1.0,1.0
+574090,MOTHERGUNSHIP,2,2,0,0,,
+571310,SteamWorld Dig 2,2,2,0,0,,
+569480,Kingdoms and Castles,2,2,0,1,1.0,1.0
+10190,Call of Duty: Modern Warfare 2 (2009) - Multiplayer,2,2,0,1,,
+3453980,Nordhold Demo,2,2,0,0,1.0,1.0
+452440,Flowers -Le volume sur printemps-,2,1,1,0,,
+593280,Cat Quest,2,2,0,1,1.0,1.0
+459220,Halo Wars: Definitive Edition,2,2,0,0,1.0,1.0
+458710,Kingdom Rush Frontiers,2,1,0,1,,
+597820,BIOMUTANT,2,1,1,0,,
+597220,West of Loathing,2,2,0,0,,
+597170,Clone Drone in the Danger Zone,2,1,0,0,2.0,1.0
+588730,Majotori,2,1,0,0,1.0,1.0
+3362040,Cell Command,2,1,0,0,2.0,1.0
+3384190,TrickShot Simulator,2,2,0,0,,
+3376990,Kabuto Park,2,2,0,0,,
+3371240,Beyond Citadel,2,2,0,0,,
+3389440,XENOBREAKERS: Classic Tower Defense,2,1,0,0,,
+3412180,Kero Quest 64 Demo,2,2,0,0,,
+579720,Neverout,2,1,1,1,,
+585710,Blazing Beaks,2,2,0,0,2.0,2.0
+596970,Sunless Skies,2,2,0,0,,
+2318480,Last Train Outta' Wormtown,2,2,0,0,2.0,2.0
+2316900,Metavaxx,2,1,0,0,2.0,1.0
+2333480,RAID: Shadow Legends,2,1,1,0,2.0,1.0
+2331860,Battle For The Hill,2,1,0,0,,
+2345020,Bee Island,2,1,0,0,,
+2350270,Primal Planet,2,1,0,0,2.0,1.0
+2347080,Frosthaven,2,1,1,0,2.0,1.0
+797400,Railroad Corporation,2,1,1,0,,
+2357910,Home Safety Hotline,2,2,0,1,,
+2356560,Monster Hunter Stories,2,1,1,2,,
+211600,Thief Gold,2,1,0,0,1.0,1.0
+211500,RaceRoom Racing Experience,2,2,0,0,,
+214340,Deponia,2,2,0,0,2.0,2.0
+213330,LEGO® Batman™ 2: DC Super Heroes,2,2,0,0,2.0,2.0
+2362300,Train Sim World® 4,2,2,0,0,,
+2361770,SHINOBI: Art of Vengeance,2,2,1,0,2.0,2.0
+2358260,Cricket 24,2,1,1,0,2.0,1.0
+1108000,Children of Silentown,2,1,1,0,,
+1123450,Chicory: A Colorful Tale,2,2,0,0,1.0,1.0
+1122340,Chef Life: A Restaurant Simulator,2,2,0,1,1.0,1.0
+1120480,The Anacrusis,2,2,0,0,,
+2285630,Survivors of the Dawn,2,2,0,0,1.0,1.0
+2285150,The Front,2,2,0,0,,
+2304620,Backrooms Society,2,1,0,0,1.0,1.0
+2322180,A Tiny Sticker Tale,2,2,0,0,2.0,2.0
+368370,Her Story,2,2,0,0,,
+368230,Kingdom: Classic,2,2,0,0,1.0,1.0
+373970,Letter Quest: Grimm's Journey Remastered,2,1,1,0,1.0,1.0
+373770,LiEat,2,1,1,1,2.0,1.0
+373420,Divinity: Original Sin Enhanced Edition,2,2,0,0,,
+371660,Far Cry Primal,2,2,0,0,1.0,1.0
+1099640,Jack Move,2,2,0,1,,
+2322340,Monster High™ Skulltimate Secrets™,2,1,1,0,,
+2312520,Everholm,2,2,0,0,,
+1062810,Inkbound,2,2,0,0,1.0,1.0
+1062140,Garden Story,2,2,0,1,1.0,1.0
+2404880,Car Dealer Simulator,2,2,0,0,1.0,1.0
+2401970,Ace Attorney Investigations Collection,2,1,1,1,2.0,1.0
+2413620,Pogo3D,2,2,0,0,1.0,1.0
+2409360,Pixel Cafe,2,2,0,0,1.0,1.0
+2418520,Farm Together 2,2,2,0,1,2.0,2.0
+2361480,The RPG: My First Dungeon Smells,2,2,0,0,,
+1012880,60 Seconds! Reatomized,2,2,0,0,1.0,1.0
+1012790,Into the Radius VR,2,2,0,0,,
+1029690,Sniper Elite 5,2,2,0,1,2.0,2.0
+1035510,Ultimate Zombie Defense,2,2,0,0,,
+1031900,You Can Kana,2,1,0,0,,
+1029780,Going Medieval,2,2,1,0,2.0,2.0
+486860,MMORPG Tycoon 2,2,1,0,0,,
+1040070,Merchant of the Skies,2,1,1,1,,
+2428810,LEGO® Horizon Adventures™,2,1,0,0,1.0,1.0
+2360020,Kao the Kangaroo (2000 re-release),2,1,0,0,2.0,1.0
+1071870,Biped,2,2,0,1,1.0,1.0
+1070550,Don't Escape Trilogy,2,2,0,0,,
+1069660,Ultimate Admiral: Dreadnoughts,2,2,0,0,,
+1082430,Before Your Eyes,2,2,0,0,1.0,1.0
+1085510,Garfield Kart - Furious Racing,2,2,0,0,1.0,1.0
+2375550,Like a Dragon Gaiden: The Man Who Erased His Name,2,2,0,1,,
+1063660,Bendy and the Dark Revival,2,1,1,0,1.0,1.0
+1041720,Kingdoms of Amalur: Re-Reckoning,2,1,1,0,,
+1051410,Wanderlust: Travel Stories,2,1,1,0,,
+1047220,Frog Detective 2: The Case of the Invisible Wizard,2,1,1,0,,
+1046030,ISLANDERS,2,2,0,0,,
+1058020,"STAR WARS™ Battlefront (Classic, 2004)",2,1,1,1,2.0,1.0
+1057090,Ori and the Will of the Wisps,2,2,0,0,,
+1054510,Survivalist: Invisible Strain,2,2,0,0,1.0,1.0
+1065410,That's Pretty Clever,2,1,0,2,,
+2383200,PATAPON 1+2 REPLAY,2,1,0,0,1.0,1.0
+2166060,Amanda the Adventurer,2,2,0,0,,
+1164850,Sinking Simulator,2,2,0,0,,
+1159830,Scene Investigators,2,1,1,0,,
+1170760,XIII - Classic,2,2,0,0,1.0,1.0
+1167450,DAEMON X MACHINA,2,2,0,0,2.0,2.0
+1167140,Siege Survival: Gloria Victis,2,1,1,0,,
+1173790,FINAL FANTASY III,2,2,0,0,1.0,1.0
+1109680,Regiments,2,1,0,1,1.0,1.0
+228200,Company of Heroes,2,2,0,0,1.0,1.0
+2169200,Sniper Elite: Resistance,2,2,0,0,,
+232770,POSTAL,2,2,0,0,1.0,1.0
+230820,The Night of the Rabbit,2,2,0,1,2.0,2.0
+230270,N++,2,1,1,0,,
+233800,Arma 3 Tools,2,1,0,0,1.0,1.0
+233270,Far Cry® 3 Blood Dragon,2,2,1,0,1.0,1.0
+2179170,A Tower Full of Cats,2,2,0,0,1.0,1.0
+1177980,"Little Kitty, Big City",2,1,0,0,,
+1182900,A Plague Tale: Requiem,2,2,0,1,2.0,2.0
+1192900,Iron Rebellion,2,1,1,1,2.0,1.0
+1191420,Fake Lay,2,1,0,0,,
+1191120,Growing Up,2,2,0,0,1.0,1.0
+1188930,Chrono Ark,2,2,0,0,1.0,1.0
+1186640,Pumpkin Jack,2,1,1,0,,
+1199030,Tainted Grail,2,2,0,0,2.0,2.0
+2137760,Crafty Survivors,2,1,1,1,2.0,1.0
+1196630,Nexomon: Extinction,2,2,0,0,1.0,1.0
+330830,Tales from the Borderlands,2,2,0,1,2.0,2.0
+2128090,Esoteric Ebb Demo,2,1,0,0,,
+2134030,Picma - Picture Enigmas,2,2,0,0,2.0,2.0
+2131650,METAL GEAR SOLID 3: Snake Eater - Master Collection Version,2,2,0,0,2.0,2.0
+2130460,FATAL FRAME / PROJECT ZERO: Mask of the Lunar Eclipse,2,1,1,0,,
+2140570,Time Is Honey,2,1,0,1,2.0,1.0
+2140020,Stronghold: Definitive Edition,2,1,0,0,,
+1197260,The Perfect Tower II,2,2,0,0,1.0,1.0
+2239140,Grapples Galore,2,1,1,0,,
+2248760,Car For Sale Simulator 2023,2,1,0,0,1.0,1.0
+2248430,Touhou Artificial Dream in Arcadia,2,1,0,1,,
+1131190,NERTS! Online,2,2,0,0,,
+1136370,Bear and Breakfast,2,2,0,0,1.0,1.0
+1143810,Black Skylands,2,1,1,0,,
+1140290,Murder by Numbers,2,1,1,1,,
+2199420,Brickadia,2,2,0,1,1.0,1.0
+1145960,The White Door,2,2,0,0,,
+2262610,Endless Monday: Dreams and Deadlines,2,2,0,0,2.0,2.0
+2252590,Football Manager 2024 Editor,2,1,0,0,1.0,1.0
+221380,Age of Empires II (2013),2,2,0,0,1.0,1.0
+220240,Far Cry® 3,2,2,0,1,2.0,2.0
+2273980,Orcs Must Die! Deathtrap,2,2,0,0,,
+1105670,The Last Spell,2,2,0,0,2.0,2.0
+1101190,Dungeon Defenders: Awakened,2,1,1,0,,
+1139280,The Big Con,2,1,0,1,1.0,1.0
+2208920,Assassin's Creed Valhalla,2,2,0,0,2.0,2.0
+2206270,Vampire Hunters,2,2,1,1,2.0,2.0
+2204350,Midnight Heist,2,2,0,0,2.0,2.0
+348550,GUILTY GEAR XX ACCENT CORE PLUS R,2,2,0,0,,
+347830,Fairy Fencer F,2,1,1,2,,
+1150640,Yu-Gi-Oh! Legacy of the Duelist : Link Evolution,2,2,0,0,1.0,1.0
+1150530,Wizard with a Gun,2,2,0,0,,
+2230110,Fae Farm,2,1,0,0,,
+359510,Tangle Tower,2,2,0,0,1.0,1.0
+356570,Party Hard,2,2,0,0,1.0,1.0
+362090,Siralim,2,1,0,1,1.0,1.0
+2223840,The Casting of Frank Stone,2,1,0,0,1.0,1.0
+2222400,Neighbors: Suburban Warfare - Playtest,2,2,0,0,,
+2215390,Five Nights at Freddy's: Secret of the Mimic,2,2,0,0,,
+2235200,Neon Abyss 2,2,1,1,0,1.0,1.0
+2233120,A Quiet Place: The Road Ahead,2,2,0,0,,
+349730,Popup Dungeon,2,1,1,0,,
+2676840,No Case Should Remain Unsolved,2,2,0,0,1.0,1.0
+2693730,Dawnsbury Days,2,1,0,0,1.0,1.0
+917720,Gamedec - Definitive Edition,2,2,0,0,1.0,1.0
+914710,Cat Quest II,2,1,1,0,,
+917950,Vellum,2,2,0,0,1.0,1.0
+936500,Transport INC,2,1,0,0,2.0,1.0
+930910,STEINS;GATE: Linear Bounded Phenogram,2,1,0,1,,
+2441700,UNDERDOGS,2,2,0,1,,
+872790,Football Manager 2019,2,1,0,1,,
+871720,Ultimate Custom Night,2,2,0,0,1.0,1.0
+870780,Control Ultimate Edition,2,2,0,0,2.0,2.0
+887570,NEBULOUS: Fleet Command,2,1,0,0,1.0,1.0
+890720,In Other Waters,2,2,0,0,,
+896660,Valheim Dedicated Server,2,2,0,0,2.0,2.0
+895870,Project Wingman,2,2,0,1,1.0,1.0
+895400,Deadside,2,2,0,0,,
+930210,HuniePop 2: Double Date,2,2,0,0,,
+937580,東方紺珠伝 ～ Legacy of Lunatic Kingdom.,2,1,0,0,1.0,1.0
+2591280,F1® Manager 2024,2,2,0,0,2.0,2.0
+2628420,Croakoloco,2,2,0,2,1.0,1.0
+2627570,Goofy Gorillas,2,1,0,1,2.0,1.0
+2638370,Five Nights at Freddy's: Into the Pit,2,1,1,1,2.0,1.0
+2634950,Tokyo Xtreme Racer,2,1,0,0,1.0,1.0
+2633700,PowerWash Simulator Demo,2,2,0,0,1.0,1.0
+2689470,CRUEL,2,1,1,0,,
+2646680,This Grand Life 2 Demo,2,2,0,0,2.0,2.0
+2646460,Soulmask,2,2,0,0,1.0,1.0
+2660460,Aviassembly,2,2,0,0,,
+2660090,PuffPals: Island Skies Alpha Playtest,2,1,1,0,,
+2668080,SNOWBREAK,2,2,0,2,,
+2667960,Granblue Fantasy Versus: Rising Free Edition,2,2,0,0,1.0,1.0
+2663530,POOLS,2,1,0,0,,
+2661040,Descent of the Hunted,2,1,1,0,,
+2647680,ICBM: Escalation,2,2,0,0,1.0,1.0
+2751230,Hole io,2,1,0,1,1.0,1.0
+2751050,clickyland,2,1,0,0,1.0,1.0
+2776630,Skillwood,2,1,1,0,,
+2789460,Ale Abbey,2,2,0,0,,
+397900,Business Tour - Online Multiplayer Board Game,2,2,0,0,1.0,1.0
+404540,Nex Machina,2,1,1,1,,
+410710,System Shock: Enhanced Edition,2,2,0,0,,
+893850,:THE LONGING:,2,1,0,0,1.0,1.0
+843200,Alien Hominid Invasion,2,1,0,1,2.0,1.0
+2821610,Echoes of the End,2,2,0,0,2.0,2.0
+2810070,Surviving Ceres,2,1,1,0,,
+2827230,Wild Assault,2,1,0,1,2.0,1.0
+2827560,100 Romantic Cats,2,2,0,0,,
+2842040,Star Wars Outlaws,2,2,0,0,1.0,1.0
+799600,Cosmoteer: Starship Architect & Commander,2,2,0,1,1.0,1.0
+798420,Professional Fishing,2,1,0,0,,
+409720,BioShock 2 Remastered,2,2,0,0,2.0,2.0
+2707070,SubwaySim 2,2,1,0,0,1.0,1.0
+2730810,EVERYBODY'S GOLF HOT SHOTS,2,2,0,1,2.0,2.0
+2729480,NightClub Simulator,2,1,0,0,,
+2727650,WHAT THE CAR?,2,2,0,0,2.0,2.0
+846870,Yooka-Laylee and the Impossible Lair,2,1,1,0,1.0,1.0
+844590,Hypnospace Outlaw,2,1,0,1,1.0,1.0
+869480,Jabroni Brawl: Episode 3,2,2,0,0,2.0,2.0
+70210,Governor of Poker 2: Premium Edition,2,1,0,1,1.0,1.0
+865820,Psychedelica of the Black Butterfly,2,1,1,0,1.0,1.0
+46490,Still Life 2,2,1,1,0,2.0,1.0
+45760,Ultra Street Fighter IV,2,1,0,0,2.0,1.0
+45750,Lost Planet 2,2,1,1,0,2.0,1.0
+50130,Mafia II (Classic),2,1,0,0,,
+55230,Saints Row: The Third,2,2,0,0,,
+2745870,Warfare Legacy Collection,2,2,0,0,1.0,1.0
+2738000,FINAL FANTASY XVI DEMO,2,2,0,0,1.0,1.0
+867380,Up Left Out,2,1,0,0,2.0,1.0
+203140,Hitman: Absolution,2,2,0,0,,
+202990,Call of Duty: Black Ops II - Multiplayer,2,2,0,0,,
+202530,SONIC THE HEDGEHOG 4 Episode I,2,2,0,0,,
+204300,Awesomenauts,2,2,0,0,,
+2477010,Ticket to Ride®,2,1,0,0,2.0,1.0
+207610,The Walking Dead,2,2,0,0,,
+2488510,FatalZone,2,1,1,0,,
+943370,Bravery and Greed,2,1,1,0,,
+2501600,DICEOMANCER,2,2,0,0,,
+2498570,Canvas of Kings,2,1,0,0,1.0,1.0
+2506480,Clue/Cluedo,2,2,0,0,1.0,1.0
+2523120,King of the Bridge,2,2,0,0,1.0,1.0
+2514640,All in Abyss: Judge the Fake,2,2,0,0,,
+976590,Bus Simulator 21 Next Stop,2,2,0,1,1.0,1.0
+973810,Journey To The Savage Planet,2,1,0,0,1.0,1.0
+978460,Emily is Away <3,2,2,0,0,1.0,1.0
+2503770,House of Legacy,2,2,0,0,2.0,2.0
+2449810,Out and About Demo,2,2,0,0,2.0,2.0
+2449160,While Waiting,2,1,0,0,1.0,1.0
+2446600,Dark Deity 2,2,1,0,1,1.0,1.0
+2445690,Lost Castle 2,2,1,1,0,2.0,1.0
+2460140,Baby Steps Demo,2,2,0,0,,
+2459490,This Grand Life 2,2,2,0,0,2.0,2.0
+2458830,Towerborne,2,1,0,0,1.0,1.0
+204120,LEGO® Harry Potter: Years 5-7,2,1,0,0,,
+375820,Human Resource Machine,2,2,0,0,1.0,1.0
+379210,Wayward,2,1,0,0,,
+378120,Football Manager 2016,2,1,0,0,1.0,1.0
+383270,Hue,2,2,0,0,1.0,1.0
+383180,Dead Island Riptide Definitive Edition,2,1,1,0,,
+382560,Hot Lava,2,2,0,1,,
+1010750,Blood: Fresh Supply,2,2,0,0,1.0,1.0
+384180,Prominence Poker,2,1,1,0,2.0,1.0
+377080,Hatoful Boyfriend: Holiday Star,2,1,0,0,,
+953490,CARRION,2,2,0,0,,
+964800,Prodeus,2,2,0,0,,
+963930,Contractors VR,2,1,0,0,,
+962730,Skater XL,2,1,0,0,,
+970960,Rebel Cops,2,1,1,0,,
+98800,Dungeons of Dredmor,2,2,0,0,1.0,1.0
+113400,APB Reloaded,2,1,1,1,1.0,1.0
+987840,Expeditions: Rome,2,2,0,1,1.0,1.0
+108200,Ticket to Ride,2,2,0,0,,
+107100,Bastion,2,2,0,0,1.0,1.0
+387060,Earth Overclocked,2,1,0,0,,
+386620,"Cook, Serve, Delicious! 2!!",2,2,0,0,,
+386070,Planetary Annihilation: TITANS,2,2,0,0,,
+388340,Super Hipster Lumberjack,2,1,0,0,1.0,1.0
+394160,ARCADE GAME SERIES: PAC-MAN,2,1,0,0,,
+393080,Call of Duty: Modern Warfare Remastered (2017),2,2,0,0,,
+109600,Neverwinter,2,2,0,0,1.0,1.0
+997070,Marvel's Avengers - The Definitive Edition,2,1,0,0,,
+994910,Poker Master,2,2,0,0,1.0,1.0
+2530470,Garden of Witches,2,1,0,0,,
+2529120,Old School,2,1,1,2,1.0,1.0
+2526380,Sword of Convallaria,2,2,0,0,1.0,1.0
+2525310,Drop Duchy,2,1,0,1,,
+2537590,Microsoft Flight Simulator 2024,2,1,2,2,1.0,1.0
+954740,Terminator: Resistance,2,2,0,0,,
+2535830,Squirrel Stapler,2,2,0,0,1.0,1.0
+2549240,Toree Saturn,2,2,0,0,2.0,2.0
+2546690,Tram Simulator Urban Transit,2,2,0,0,1.0,1.0
+2543180,POPUCOM,2,1,1,2,2.0,1.0
+2570630,20 Small Mazes,2,2,0,0,2.0,2.0
+949480,BROK the InvestiGator,2,1,1,0,,
+946010,Tasty Planet Forever,2,1,1,0,1.0,1.0
+957960,Inkulinati,2,2,0,1,,
+2536490,Cartel Simulator,2,1,0,0,2.0,1.0
+3752180,Serene Estates: Last Guy Demo,1,1,0,0,,
+2270,Wolfenstein 3D,1,1,0,1,,
+3955140,13Z Demo,1,1,0,0,1.0,1.0
+280,Half-Life: Source,1,1,0,0,,
+3752200,Trainatic Demo,1,1,0,0,1.0,1.0
+3755150,FISHTOPIA 深海物语  Demo,1,1,0,0,1.0,1.0
+3757320,Tiny Monster Haven Demo,1,1,0,0,1.0,1.0
+3759360,BitCraft Online Demo,1,1,0,0,,
+3762440,Cult of the Child Eater Demo,1,1,0,0,,
+3762600,Liminophobia Demo,1,1,0,0,,
+3823460,That One Otter Game,1,1,0,0,1.0,1.0
+3833670,Wizard Cats Demo,1,1,0,0,1.0,1.0
+3836320,Extinction Day Demo,1,1,0,0,1.0,1.0
+3842920,Gambonanza Playtest,1,1,0,0,1.0,1.0
+3846640,Blackjack Wars Demo,1,1,0,0,,
+3848570,Supermarket Billionaire,1,1,0,0,1.0,1.0
+3852850,Mr. Magpie’s Harmless Card Game Playtest,1,1,0,1,1.0,1.0
+478010,ABC Coloring Town,1,1,0,0,1.0,1.0
+3735760,The Broken Clock Demo,1,1,0,0,,
+3939860,Garfield Kart 2 - All You Can Drift - Network Expansion and Racing Mayhem Analysis Log,1,1,0,0,1.0,1.0
+3950280,Feed the Greed,1,1,0,0,1.0,1.0
+420,Half-Life 2: Episode Two,1,1,0,0,,
+3819570,Squarepinski Demo,1,1,1,0,1.0,1.0
+3820960,The Population Must Grow,1,1,0,0,,
+3821770,Scale the Depths Demo,1,1,0,0,,
+3823450,Terminus,1,1,0,0,,
+3723780,My Card Is Better Than Your Card! Demo,1,1,0,0,,
+3726350,Fishing Friends,1,1,0,0,,
+3726750,Burnin' Rubber 6 Demo,1,1,0,0,,
+3727120,Super Loco World Demo,1,1,0,0,,
+3728800,Super One More Jump Demo,1,1,0,0,,
+3729960,TerraTech Legion Demo,1,1,0,0,,
+3730150,Yooka-Replaylee Demo,1,1,0,0,,
+3733650,Horror Night with Tung Tung Tung Sahur,1,1,0,0,,
+3710780,UFL™ Demo,1,1,0,0,,
+3710820,The Royal Writ Demo,1,1,0,0,1.0,1.0
+3713610,Absolum Demo,1,1,0,0,,
+3715030,Light Dude Playtest,1,1,0,0,1.0,1.0
+3720140,Leaf Blower Co. Demo,1,1,0,0,,
+3720230,Super Scratch Cards Demo,1,1,0,0,,
+3721190,Wish Creatures Demo,1,1,0,0,1.0,1.0
+3723070,Squiggle Football Demo,1,1,0,0,1.0,1.0
+1588530,Dungeon Alchemist,1,1,0,0,,
+1590910,Forgive Me Father,1,1,0,0,,
+1591530,SAMURAI WARRIORS 5,1,1,0,0,,
+1591770,Agent 64: Spies Never Die Demo,1,1,0,0,,
+1592290,PARANOIA PLACE,1,1,0,0,,
+1592360,Kitten Burst,1,1,0,0,,
+1593350,Increlution,1,1,0,0,,
+269190,Edge Of Eternity,1,1,0,1,,
+1573360,Infinity Kingdom,1,1,0,0,1.0,1.0
+1574310,OXENFREE II: Lost Signals,1,1,0,1,1.0,1.0
+1575940,Sins of a Solar Empire II,1,1,0,0,,
+1583320,Pro Soccer Online,1,1,0,0,,
+1583720,Entropy : Zero 2,1,1,0,1,1.0,1.0
+1584760,Lake Demo,1,1,0,0,,
+1585180,Drova - Forsaken Kin,1,1,0,0,,
+1585850,Car Mechanic Simulator 2021 Demo,1,1,0,0,1.0,1.0
+281610,Homeworld: Deserts of Kharak,1,1,0,0,1.0,1.0
+282760,Circuits,1,1,0,0,1.0,1.0
+1597480,Zombie Gunship Survival,1,1,0,0,,
+1599020,Tinykin,1,1,0,0,1.0,1.0
+1599330,Wildmender,1,1,0,1,,
+1599880,Cats in Time,1,1,0,0,1.0,1.0
+1600370,Not Tonight 2,1,1,0,0,1.0,1.0
+1571440,Lunch Lady,1,1,0,0,,
+271240,Offworld Trading Company,1,1,0,0,,
+272890,Vertiginous Golf,1,1,0,0,1.0,1.0
+274290,Gods Will Be Watching,1,1,0,0,1.0,1.0
+274940,Depth,1,1,0,0,1.0,1.0
+275100,Shelter 2,1,1,0,0,,
+275390,Guacamelee! Super Turbo Championship Edition,1,1,0,0,,
+277490,Battle Group 2,1,1,0,0,1.0,1.0
+277590,Assassin's Creed Freedom Cry,1,1,0,0,,
+1552550,Castlevania Advance Collection,1,1,0,1,,
+1554790,Coloring Game 4,1,1,0,0,,
+1556190,My Married Cousin's Need for Seed,1,1,0,0,1.0,1.0
+1559600,The Ranch of Rivershine,1,1,0,1,1.0,1.0
+1560410,HereSphere VR Video Player Demo,1,1,0,0,1.0,1.0
+1564600,The Last Plague: Blight,1,1,0,1,1.0,1.0
+1565220,Gamer Girls (18+),1,1,0,0,,
+1565750,SAELIG Demo,1,1,0,0,1.0,1.0
+1537830,Disney Speedstorm,1,1,0,0,,
+1540570,Fractal Block World,1,1,0,0,,
+1545820,Pixel Art Coloring Book,1,1,1,0,,
+1546860,Saiko no sutoka,1,1,0,0,,
+1547670,A Day Out,1,1,0,0,1.0,1.0
+1547890,Let's Build a Zoo,1,1,0,0,,
+1548180,Worship,1,1,0,0,1.0,1.0
+1548750,Dahlia View,1,1,0,0,,
+1614440,Bō: Path of the Teal Lotus,1,1,0,0,,
+1614990,Grid Leaper,1,1,0,0,,
+1616280,Chronicles of Taldun: The Remainder,1,1,0,0,,
+1617220,Thirsty Suitors,1,1,0,0,1.0,1.0
+1621140,Clawfish,1,1,0,0,,
+1622310,Kity Builder,1,1,0,0,,
+1622800,Super Dungeon Maker,1,1,0,0,,
+1624540,Storyteller,1,1,0,0,,
+1602000,Hotel Architect,1,1,0,0,,
+1602010,Persona 4 Arena Ultimax,1,1,0,0,,
+1602560,The Many Pieces of Mr. Coo,1,1,0,0,1.0,1.0
+1604670,They Are Here Demo,1,1,0,0,,
+1608700,Soundfall,1,1,0,0,,
+1609230,Scarlet Hollow,1,1,0,0,,
+1610900,The Genesis Project,1,1,0,0,,
+1611490,Night Delivery | 例外配達,1,1,0,0,,
+1510470,PRIM,1,1,0,0,,
+1511460,InfraSpace,1,1,0,0,1.0,1.0
+1511630,TrackDayR,1,1,0,0,,
+1521580,Perfect Heist 2,1,1,0,0,1.0,1.0
+1522160,Disney Epic Mickey: Rebrushed,1,1,0,0,,
+1522820,Orcs Must Die! 3,1,1,0,1,,
+1522870,Supraland Six Inches Under,1,1,0,0,,
+1530160,Digimon World: Next Order,1,1,0,0,,
+1658280,Eiyuden Chronicle: Hundred Heroes,1,1,0,0,1.0,1.0
+1491670,Venba,1,1,0,0,,
+1492730,DORAEMON STORY OF SEASONS: Friends of the Great Kingdom,1,1,0,0,,
+1493760,Youtubers Life 2,1,1,0,0,1.0,1.0
+1494420,Silica,1,1,0,0,1.0,1.0
+1494560,Rogue Voltage,1,1,0,0,1.0,1.0
+1502190,From Space,1,1,0,1,,
+1503530,Minit Fun Racer,1,1,0,0,,
+1642220,FIND ALL,1,1,0,0,1.0,1.0
+1644320,Railway Empire 2,1,1,0,0,,
+1646790,Striving for Light,1,1,0,0,,
+1647160,Deepest Sword,1,1,0,0,1.0,1.0
+1649950,News Tower,1,1,0,0,,
+1652250,Tales And Tactics,1,1,0,0,1.0,1.0
+1656930,Coridden,1,1,0,0,,
+1657090,MiniRoyale,1,1,0,0,,
+1569040,Football Manager 2022,1,1,1,1,1.0,1.0
+1569200,Brewmaster: Beer Brewing Simulator,1,1,0,0,1.0,1.0
+1570020,World's End Club,1,1,0,0,1.0,1.0
+1627570,The Plucky Squire,1,1,0,0,,
+1628390,Starship Simulator Demo,1,1,0,0,,
+1637730,Crystal Project,1,1,0,0,1.0,1.0
+1639790,Northern Journey,1,1,0,0,,
+1641960,Forever Skies,1,1,0,0,,
+1457320,Techtonica,1,1,0,0,1.0,1.0
+1462570,Lost in Random™,1,1,0,0,1.0,1.0
+1465460,Infection Free Zone,1,1,0,0,1.0,1.0
+1466390,Kathy Rain 2: Soothsayer,1,1,0,1,1.0,1.0
+1472560,I Am Fish,1,1,0,0,,
+1473050,100 hidden birds,1,1,0,0,,
+1477020,Wordle 4,1,1,0,0,1.0,1.0
+1477590,EZ2ON REBOOT : R,1,1,1,0,,
+1671340,Fears to Fathom - Episode 1,1,1,0,0,,
+1671450,Successor Playtest,1,1,0,0,,
+1672140,Bot Wars,1,1,0,0,,
+1672310,Decarnation,1,1,0,0,,
+1451090,Tactics Ogre: Reborn,1,1,0,0,,
+1451810,LEGO® 2K Drive,1,1,0,0,1.0,1.0
+1453490,Deducto,1,1,0,0,1.0,1.0
+1455920,EQI,1,1,0,0,1.0,1.0
+261570,Ori and the Blind Forest,1,1,0,0,1.0,1.0
+262940,Broken Sword 5 - the Serpent's Curse,1,1,0,0,1.0,1.0
+263300,BlazBlue: Calamity Trigger,1,1,0,0,1.0,1.0
+264730,Deadly 30,1,1,0,0,1.0,1.0
+266110,Tower of Guns,1,1,0,0,,
+266470,Dark Horizons: Mechanized Corps (Classic),1,1,0,0,1.0,1.0
+267530,The LEGO® Movie - Videogame,1,1,0,0,,
+268540,The Whispered World Special Edition,1,1,0,0,,
+1532690,BLACKTAIL,1,1,0,0,,
+1533390,Gorilla Tag,1,1,0,0,,
+1669480,Firefighting Simulator: Ignite,1,1,0,1,1.0,1.0
+257030,Project Nimbus: Complete Edition,1,1,0,0,1.0,1.0
+257730,Infinity Wars - Animated Trading Card Game,1,1,0,0,1.0,1.0
+259680,Tales of Maj'Eyal,1,1,0,0,,
+261030,The Walking Dead: Season Two,1,1,0,0,,
+261110,Killer is Dead,1,1,0,0,1.0,1.0
+1716360,Infinite Stars - The Visual Novel,1,1,0,0,1.0,1.0
+1718570,ASTLIBRA ～生きた証～ Revision,1,1,0,0,1.0,1.0
+1719460,My Furry Dictator,1,1,0,0,,
+1722840,Everdell,1,1,0,0,1.0,1.0
+1725340,Elypse,1,1,0,0,1.0,1.0
+1726190,No Straight Roads: Encore Edition,1,1,0,0,1.0,1.0
+1726760,Curse Crackers: For Whom the Belle Toils,1,1,0,0,,
+1727210,MINDHACK,1,1,0,0,,
+1701770,Coridden Demo,1,1,0,0,,
+1702120,Adapt Demo,1,1,0,0,1.0,1.0
+1705520,My Furry Neighbour,1,1,0,0,,
+1710540,Fall of Porcupine,1,1,0,0,1.0,1.0
+1712830,Baldi's Basics Classic Remastered,1,1,0,0,,
+1714080,---Red---Tether-->,1,1,0,0,,
+1714320,Find Love or Die Trying,1,1,0,0,1.0,1.0
+1714420,Fursan al-Aqsa: The Knights of the Al-Aqsa Mosque,1,1,0,0,1.0,1.0
+1680550,Impact Point,1,1,0,0,1.0,1.0
+1683150,Railroader,1,1,0,0,1.0,1.0
+1684930,CULTIC,1,1,0,0,1.0,1.0
+1686940,Bopl Battle,1,1,0,0,,
+1689500,Dune: Imperium,1,1,1,0,1.0,1.0
+1694510,Barista Simulator,1,1,0,0,,
+1699030,Geo Mythica,1,1,0,0,,
+1700870,Clanfolk,1,1,0,0,,
+1479140,AK-xolotl: Together,1,1,0,0,,
+1480120,100 hidden eternals,1,1,0,0,,
+1481080,DRAMAtical Murder,1,1,0,0,1.0,1.0
+1482770,Terra Firma,1,1,0,0,,
+1484280,Demeo,1,1,0,0,1.0,1.0
+1486630,Intravenous,1,1,0,0,,
+1487040,Robin Morningwood Adventure Demo - A gay RPG,1,1,0,0,1.0,1.0
+1679210,The Spirit and the Mouse,1,1,0,0,,
+286200,ReignMaker,1,1,0,0,,
+287290,Resident Evil Revelations 2,1,1,0,0,,
+288470,Fable Anniversary,1,1,0,1,1.0,1.0
+290080,Life is Feudal: Your Own,1,1,0,0,1.0,1.0
+290890,You Must Build A Boat,1,1,0,0,1.0,1.0
+291650,Pillars of Eternity,1,1,0,0,1.0,1.0
+1450830,At Dead Of Night,1,1,1,1,1.0,1.0
+1450900,Desynced,1,1,0,0,,
+1448440,Wo Long: Fallen Dynasty,1,1,0,0,1.0,1.0
+1449200,AI: THE SOMNIUM FILES - nirvanA Initiative,1,1,0,0,1.0,1.0
+1449280,Ghostbusters: The Video Game Remastered,1,1,0,1,,
+1450330,Concordia: Digital Edition,1,1,0,0,,
+283020,The Campaign Series: Fall Weiss,1,1,0,0,,
+283160,House of the Dying Sun,1,1,0,0,1.0,1.0
+283620,World of Subways 3 – London Underground Circle Line,1,1,0,0,,
+283960,Pajama Sam in No Need to Hide When It's Dark Outside,1,1,0,0,,
+1745510,Lunacid,1,1,0,0,1.0,1.0
+1747760,Momodora: Moonlit Farewell,1,1,0,0,,
+1754850,The Planet Crafter Demo,1,1,0,0,1.0,1.0
+1755830,Astrea: Six-Sided Oracles,1,1,0,0,,
+1444400,Scene Investigators Demo,1,1,0,0,,
+1444650,Haydee 2,1,1,0,0,,
+1445880,Rockbeasts,1,1,0,0,1.0,1.0
+1446650,BRAVELY DEFAULT II,1,1,0,0,1.0,1.0
+1729740,Luto,1,1,0,0,1.0,1.0
+1730590,The Entropy Centre,1,1,0,0,,
+1731460,LEGO® Brawls,1,1,0,0,,
+1732070,ZHP: Unlosing Ranger vs. Darkdeath Evilman,1,1,0,0,1.0,1.0
+1732190,FATAL FRAME / PROJECT ZERO: Maiden of Black Water,1,1,0,0,1.0,1.0
+1740300,Smushi Come Home,1,1,0,0,1.0,1.0
+1742020,Idol Showdown,1,1,0,0,1.0,1.0
+1743260,Welcome to Free Will,1,1,0,0,,
+1779990,My Furry Detective,1,1,0,0,,
+1782380,SCP: Containment Breach Multiplayer,1,1,0,0,1.0,1.0
+1782680,Caribbean Legend: Sandbox,1,1,0,0,,
+1793030,Romancing SaGa -Minstrel Song- Remastered,1,1,0,0,1.0,1.0
+1796580,Sorry We're Closed,1,1,0,0,1.0,1.0
+1798010,Mega Man Battle Network Legacy Collection Vol. 1,1,1,0,0,,
+1798020,Mega Man Battle Network Legacy Collection Vol. 2,1,1,0,0,,
+249230,Risen 3 - Titan Lords,1,1,0,0,,
+1760250,Madden NFL 23,1,1,0,0,,
+1761270,Half-Life: MMod,1,1,0,0,1.0,1.0
+1761910,Athanasia,1,1,0,0,1.0,1.0
+1763050,Fears to Fathom - Episode 2,1,1,0,0,,
+1766430,POSTAL Brain Damaged Demo,1,1,0,0,,
+1770460,Halloween SEX Party [18+],1,1,0,0,,
+1773890,100 hidden dogs,1,1,0,0,,
+1778840,Spirit of the North 2,1,1,0,0,,
+1432100,The Bookwalker,1,1,0,0,,
+1432850,Farewell North,1,1,0,0,,
+1432910,Godlike Burger,1,1,0,1,1.0,1.0
+1433120,STAR WARS™: The Old Republic™ - Public Test Server,1,1,0,0,,
+1433140,The Texas Chain Saw Massacre,1,1,0,0,,
+1437760,Peripeteia,1,1,0,0,,
+1442670,Hamster Playground,1,1,0,0,,
+1443200,Class of '09,1,1,0,0,,
+1411740,Urbek City Builder,1,1,0,0,,
+1416130,Perfect Vermin,1,1,0,0,,
+1416960,Everafter Falls,1,1,0,0,,
+1418720,Fleshcult,1,1,0,0,,
+1420050,Loot Grind Simulator,1,1,0,0,,
+1421290,Battle Shapers,1,1,0,0,,
+1428420,Nucleares,1,1,0,0,1.0,1.0
+1428820,Wordle 3,1,1,0,0,1.0,1.0
+304430,INSIDE,1,1,0,0,1.0,1.0
+305390,World War 2: Time of Wrath,1,1,0,0,,
+305780,Echo of the Wilds,1,1,0,0,1.0,1.0
+1400860,Against the Storm Demo,1,1,0,0,,
+1402020,SCP: Labrat,1,1,0,0,1.0,1.0
+1402120,9 Years of Shadows,1,1,0,0,1.0,1.0
+1403310,Garden Simulator,1,1,0,0,,
+1405500,Angel at Dusk,1,1,0,0,,
+294810,BlazBlue: Continuum Shift Extend,1,1,0,0,1.0,1.0
+296490,GemCraft - Chasing Shadows,1,1,0,0,,
+298240,War Trigger 3,1,1,0,0,,
+301120,Eastside Hockey Manager,1,1,0,0,1.0,1.0
+301640,Zombie Army Trilogy,1,1,0,0,,
+301840,City Of Brass,1,1,0,0,,
+301970,Screencheat,1,1,0,0,,
+302670,Call to Arms,1,1,0,0,,
+252870,PULSAR: Lost Colony,1,1,0,0,,
+253030,Race The Sun,1,1,0,0,1.0,1.0
+253710,theHunter Classic,1,1,0,0,,
+253750,Ikaruga,1,1,0,0,,
+254200,FortressCraft Evolved,1,1,0,0,,
+255520,Viscera Cleanup Detail: Shadow Warrior,1,1,0,0,,
+1803190,SimRail - The Railway Simulator: Prologue,1,1,0,0,,
+293780,Crawl,1,1,0,0,1.0,1.0
+249630,Delver,1,1,0,0,,
+249650,Blackguards,1,1,0,0,1.0,1.0
+249680,Marlow Briggs,1,1,0,0,1.0,1.0
+249870,Scribblenauts Unmasked,1,1,0,0,,
+250520,Underrail,1,1,0,1,1.0,1.0
+251470,TowerFall Ascension,1,1,0,0,1.0,1.0
+251950,WWII Online,1,1,0,0,,
+252530,OMSI 2,1,1,0,0,1.0,1.0
+1386630,Shujinkou,1,1,0,0,1.0,1.0
+1386780,City of Gangsters,1,1,0,1,,
+1389950,Amalgam,1,1,0,0,1.0,1.0
+1390350,Webbed,1,1,0,0,,
+1392340,Shop Tycoon,1,1,0,0,,
+1393750,Ocean's Heart,1,1,0,0,1.0,1.0
+1395030,Kathy Rain: Director's Cut,1,1,0,0,1.0,1.0
+292410,Street Racing Syndicate,1,1,0,0,,
+1839810,Out Of Hands,1,1,0,0,1.0,1.0
+1839880,King Of The Castle,1,1,1,0,1.0,1.0
+1370170,Diorama Builder,1,1,0,0,1.0,1.0
+1372150,Fish Game,1,1,0,0,1.0,1.0
+1376200,KARMA: The Dark World,1,1,0,0,,
+1380220,Starsand,1,1,0,0,,
+1383250,Please Fix The Road,1,1,0,0,,
+1384770,Scrutinized,1,1,0,0,,
+1813430,Beat Banger,1,1,0,0,1.0,1.0
+1814010,Stuck In Time,1,1,0,0,,
+1814170,Lingo,1,1,0,0,1.0,1.0
+1815330,Swelter,1,1,0,0,,
+1817000,Zodiacats,1,1,0,0,1.0,1.0
+1818370,My Furry Dragon,1,1,0,0,,
+1822910,Capybara Spa,1,1,0,0,1.0,1.0
+1838970,Crush the Castle Legacy Collection,1,1,0,0,,
+1407180,Lawgivers II,1,1,0,0,,
+1408730,KindFolx,1,1,0,0,,
+1804270,Swordship,1,1,0,0,,
+1806040,Snake Force,1,1,0,0,,
+1808680,Snufkin: Melody of Moominvalley,1,1,0,0,1.0,1.0
+1808800,Duck Simulator 2,1,1,0,0,,
+1811340,Spray Paint Simulator,1,1,0,0,,
+1812560,SUPER CRAZY RHYTHM CASTLE,1,1,0,0,,
+1347030,THE CORRIDOR,1,1,0,0,1.0,1.0
+1348690,Oaken,1,1,0,0,1.0,1.0
+1350200,IMMORTALITY,1,1,0,0,,
+1352330,Zoo 2: Animal Park,1,1,0,0,,
+1356040,Ampersat,1,1,0,0,1.0,1.0
+1359090,Zero Hour,1,1,0,0,1.0,1.0
+1359980,POSTAL Brain Damaged,1,1,0,0,1.0,1.0
+1360980,Fetish Locator Week One,1,1,0,0,,
+1871310,Hook 2,1,1,0,0,1.0,1.0
+1872790,Luckitown,1,1,0,0,1.0,1.0
+1874910,Arma Reforger Tools,1,1,0,0,,
+1875060,Reus 2,1,1,0,0,1.0,1.0
+1876590,I Am Your Beast,1,1,0,0,,
+1342490,Daemon X Machina: Titanic Scion,1,1,1,0,1.0,1.0
+1343240,Thymesia,1,1,0,0,,
+1343520,Survival: Lost Way,1,1,0,0,,
+1856030,Fresh Start Cleaning Simulator,1,1,0,0,,
+1857740,MOBILE SUIT GUNDAM SEED BATTLE DESTINY REMASTERED,1,1,0,0,,
+1858650,In Sink,1,1,0,0,,
+1859280,7 Days to End with You,1,1,0,0,,
+1861490,My Furry Teacher,1,1,0,0,,
+1868360,Deep Sleep: Labyrinth of the Forsaken,1,1,0,0,1.0,1.0
+1869290,Supraworld,1,1,0,0,1.0,1.0
+1869590,Omega Strikers,1,1,0,0,,
+1843310,FUNKO FUSION,1,1,0,0,,
+1844380,Warhammer Age of Sigmar: Realms of Ruin,1,1,0,1,,
+1846170,Iron Lung,1,1,0,0,,
+1846380,Need for Speed™ Unbound,1,1,0,0,,
+1847520,HITMAN 3 Free Starter Pack,1,1,0,0,,
+1850160,Poly Bridge 3,1,1,0,0,1.0,1.0
+1851280,Samurai Bringer,1,1,0,0,,
+1854430,How Fish Is Made,1,1,0,0,,
+1310330,Goodbye Volcano High,1,1,0,0,,
+1316680,VLADiK BRUTAL,1,1,0,0,,
+1320610,Patrick's Parabox Demo,1,1,0,0,,
+1322980,Bonfire Peaks Demo,1,1,0,0,,
+1324780,Easy Red 2,1,1,0,0,,
+1325890,SILT,1,1,0,1,,
+1334000,Wordle,1,1,0,0,1.0,1.0
+1337010,Alba: A Wildlife Adventure,1,1,0,0,1.0,1.0
+1902690,Fate/Samurai Remnant,1,1,0,0,1.0,1.0
+1907590,Psycho Patrol R,1,1,0,1,,
+1908720,Half-Life: VR Mod,1,1,0,0,1.0,1.0
+1912380,Soccer Story,1,1,0,0,1.0,1.0
+1918480,Dragon Sleuth Brittany,1,1,0,0,1.0,1.0
+1309480,DAVIGO KNIGHT'S PASS,1,1,0,0,,
+1309610,Line War,1,1,0,0,,
+1309950,Children of the Sun,1,1,0,0,,
+1879330,WARRIORS OROCHI 3 Ultimate Definitive Edition,1,1,0,0,,
+1882580,FALL GIRLS,1,1,0,0,,
+1892790,Polimines,1,1,0,0,,
+1895130,Darza's Dominion,1,1,0,1,,
+1895300,Shinobi Warfare,1,1,0,0,1.0,1.0
+1895360,Grand Mountain Adventure Demo,1,1,0,0,,
+1896390,Stickman Trenches,1,1,0,0,,
+1899060,Pocket Mirror ~ GoldenerTraum,1,1,0,0,,
+1361510,Teenage Mutant Ninja Turtles: Shredder's Revenge,1,1,0,0,,
+1364210,City Bus Manager,1,1,0,0,,
+1367080,MOBILE SUIT GUNDAM BATTLE OPERATION 2,1,1,0,0,1.0,1.0
+1367550,Kingdom Rush Vengeance,1,1,0,1,,
+1367590,Tormented Souls,1,1,0,0,,
+1368030,ANNO:Mutationem,1,1,0,0,,
+1368870,Field of Glory II: Medieval,1,1,0,0,,
+1878910,WooLoop,1,1,0,1,1.0,1.0
+311770,LEGO® Pirates of the Caribbean The Video Game,1,1,1,1,1.0,1.0
+312350,Commander : The Great War,1,1,0,0,,
+312560,Xanadu Next,1,1,0,0,,
+313120,Stranded Deep,1,1,0,0,,
+314650,SpaceEngine,1,1,0,0,1.0,1.0
+1304350,Urge,1,1,0,0,,
+1306630,Lost Ruins,1,1,0,0,1.0,1.0
+1307710,GRID Legends,1,1,0,0,,
+1303660,Geometric Sniper,1,1,0,0,,
+1303950,Toodee and Topdee,1,1,0,0,1.0,1.0
+307780,Mortal Kombat X,1,1,0,0,,
+307950,Caliber,1,1,0,0,,
+307960,IL-2 Sturmovik: Battle of Stalingrad,1,1,0,0,,
+310560,DiRT Rally,1,1,0,0,1.0,1.0
+311190,Super Panda Adventures,1,1,0,0,,
+311240,Zero Escape: Zero Time Dilemma,1,1,0,1,1.0,1.0
+1924780,Arzette: The Jewel of Faramore,1,1,0,0,1.0,1.0
+1932160,Neptunia: Sisters VS Sisters,1,1,0,0,,
+1937500,Let's School,1,1,0,0,,
+1937570,Horse Club Adventures 2: Hazelwood Stories,1,1,0,0,,
+1940040,The Price Of Flesh,1,1,0,0,1.0,1.0
+1941410,The Cub,1,1,0,0,,
+1946550,Toilet Chronicles,1,1,0,0,1.0,1.0
+242860,Verdun,1,1,0,0,1.0,1.0
+1337760,Potion Permit,1,1,0,0,,
+1338330,Lemon Cake,1,1,0,0,1.0,1.0
+1340480,The Cosmic Wheel Sisterhood,1,1,0,0,1.0,1.0
+1340990,Rise of the Ronin,1,1,0,0,,
+1341300,Cocaine Dealer,1,1,0,0,1.0,1.0
+1919470,Atari 50: The Anniversary Celebration,1,1,0,0,1.0,1.0
+1920430,FUMES,1,1,0,0,1.0,1.0
+1924490,Gigantic: Rampage Edition,1,1,0,0,,
+1289310,Helltaker,1,1,0,0,1.0,1.0
+1289810,Siralim Ultimate,1,1,0,0,1.0,1.0
+1292940,Cube Escape Collection,1,1,0,0,,
+1293180,SuchArt!,1,1,0,0,,
+1293770,Creeper World 4 Demo,1,1,0,0,,
+1299460,Wanderstop,1,1,0,0,,
+1299690,Gori: Cuddly Carnage,1,1,1,0,1.0,1.0
+1300430,Whiskey.Mafia. Leo's Family,1,1,0,0,,
+1953540,Furry Shades of Gay 3: Still Gayer,1,1,0,0,,
+1953780,純愛貓娘的同居生活,1,1,0,0,1.0,1.0
+1279630,Vampire: The Masquerade - Shadows of New York,1,1,0,0,,
+1281800,Samsara Room,1,1,0,0,,
+1282210,DEEMO -Reborn-,1,1,0,0,,
+1283410,Tails of Iron,1,1,0,0,,
+1286710,Hylics 2,1,1,0,0,,
+1288320,Way of the Hunter,1,1,0,0,1.0,1.0
+247020,"Cook, Serve, Delicious!",1,1,0,0,,
+248330,Dino Run DX,1,1,0,1,,
+248820,Risk of Rain (2013),1,1,0,0,1.0,1.0
+248860,NEO Scavenger,1,1,0,0,,
+249050,Dungeon of the ENDLESS™,1,1,0,0,,
+1947530,Fidget Spinner RPG,1,1,0,0,,
+1951080,Fantasy Zoo Demo,1,1,0,0,,
+1953230,Whisper Mountain Outbreak,1,1,0,0,1.0,1.0
+243750,Source SDK Base 2013 Multiplayer,1,1,0,0,,
+243800,Gas Guzzlers Extreme,1,1,0,0,,
+244630,NEOTOKYO°,1,1,0,0,1.0,1.0
+244810,Foul Play,1,1,0,0,1.0,1.0
+244910,Homesick,1,1,0,0,1.0,1.0
+245410,Wizardry 6: Bane of the Cosmic Forge,1,1,0,0,1.0,1.0
+245470,Democracy 3,1,1,0,0,,
+246840,FATE,1,1,0,0,,
+1270580,Mind Over Magic,1,1,0,0,1.0,1.0
+1270620,Project Chemistry,1,1,0,0,,
+1271100,Deadly Premonition 2,1,1,0,1,1.0,1.0
+1271700,HOT WHEELS UNLEASHED™,1,1,0,0,,
+1274290,Kidnapped Girl,1,1,0,0,1.0,1.0
+1275640,Coloring Game 3,1,1,0,0,,
+1983710,Dungeon Village 2,1,1,0,1,1.0,1.0
+1985170,"Warhammer 40,000: Warpforge",1,1,0,0,,
+1259980,RIDE 4,1,1,0,0,1.0,1.0
+1262560,Need for Speed™ Most Wanted,1,1,0,0,,
+1262890,Tidal Shock,1,1,0,0,,
+1263230,Cooking Companions,1,1,0,0,,
+1266030,The Pale Beyond,1,1,0,0,,
+1268080,When The Past Was Around Demo,1,1,0,0,,
+1268960,pureya,1,1,0,0,,
+1269300,This Means Warp,1,1,0,0,,
+1967430,Ghost Trick: Phantom Detective,1,1,1,0,1.0,1.0
+1967510,Railbound,1,1,0,0,1.0,1.0
+1968730,Bounty of One,1,1,0,0,,
+1972440,Shotgun King: The Final Checkmate,1,1,0,0,,
+1975570,Cricket Captain 2022,1,1,0,0,1.0,1.0
+1253920,Rogue Legacy 2,1,1,0,1,,
+1255560,Myst,1,1,0,0,,
+1259790,Puyo Puyo™ Tetris® 2,1,1,0,1,1.0,1.0
+1302860,Assembly Planter,1,1,0,0,,
+1955230,Penny’s Big Breakaway,1,1,0,0,,
+1955330,Save Room - Organization Puzzle,1,1,0,0,,
+1956040,Kingdom Eighties,1,1,0,0,1.0,1.0
+1958390,Innocence Or Money Season 1 - Episodes 1 to 3,1,1,0,0,1.0,1.0
+1962890,IN HEAT: Lustful Nights,1,1,0,0,1.0,1.0
+1964220,MergeCrafter,1,1,0,0,,
+1965800,Dice Tribes: Ambitions,1,1,0,0,,
+329050,Devil May Cry 4 Special Edition,1,1,0,0,,
+329440,Sonic Lost World,1,1,0,0,,
+329490,Phantom Breaker: Battle Grounds,1,1,0,0,1.0,1.0
+1249200,Ghostrunner Demo,1,1,0,0,1.0,1.0
+1249970,Test Drive Unlimited Solar Crown,1,1,0,0,1.0,1.0
+1252330,DEATHLOOP,1,1,0,0,,
+1219540,Last Slice,1,1,0,0,,
+1220140,Cartel Tycoon,1,1,0,0,,
+317360,Double Action: Boogaloo,1,1,0,0,1.0,1.0
+317400,Portal Stories: Mel,1,1,0,0,1.0,1.0
+317820,Guild of Dungeoneering Ultimate Edition,1,1,0,0,1.0,1.0
+320140,Absolute Drift,1,1,0,0,,
+320240,We Happy Few,1,1,0,0,1.0,1.0
+322210,"Guns, Gore & Cannoli",1,1,0,0,1.0,1.0
+323670,Super Indie Karts,1,1,0,0,1.0,1.0
+326990,Deep Eclipse,1,1,0,0,,
+1997180,dotAGE Demo,1,1,0,0,,
+1999530,CATO: Buttered Cat Demo,1,1,0,0,1.0,1.0
+2001340,Fuga: Melodies of Steel 2,1,1,0,0,,
+2001550,Spirittea Demo,1,1,0,0,,
+2010030,Denizen,1,1,0,0,1.0,1.0
+2011600,JoJo's Bizarre Adventure: All-Star Battle R Demo version,1,1,0,0,1.0,1.0
+2011780,Yellow Taxi Goes Vroom,1,1,0,0,,
+2012320,Parallel Experiment,1,1,0,0,1.0,1.0
+1985690,The Looker,1,1,0,0,1.0,1.0
+1985820,Call of Duty®: Vanguard,1,1,0,0,,
+1985960,Ogu and the Secret Forest,1,1,0,0,1.0,1.0
+1987080,Inside the Backrooms,1,1,0,0,1.0,1.0
+1990690,Cooking Live: Restaurant Game,1,1,0,0,1.0,1.0
+1990740,Barro GT,1,1,0,0,1.0,1.0
+1992330,Potion Permit Demo,1,1,0,0,,
+1993180,Quilts and Cats of Calico,1,1,0,0,,
+238320,Outlast,1,1,0,0,,
+239350,Spelunky,1,1,0,0,,
+241560,The Crew,1,1,0,0,1.0,1.0
+2050590,发糖模拟器,1,1,1,0,,
+2051120,HOT WHEELS UNLEASHED™ 2 - Turbocharged,1,1,0,0,1.0,1.0
+2052040,Golden Lap,1,1,0,0,,
+2056210,LONESTAR,1,1,0,0,,
+2058190,Lost Judgment,1,1,0,1,1.0,1.0
+2025840,Gunvein,1,1,0,0,1.0,1.0
+236110,Dungeon Defenders II,1,1,0,0,,
+236150,Starpoint Gemini 2,1,1,0,0,1.0,1.0
+236450,PAC-MAN Championship Edition DX+,1,1,0,0,,
+236870,HITMAN™,1,1,0,1,1.0,1.0
+237110,Mortal Kombat Komplete Edition,1,1,0,0,1.0,1.0
+237990,The Banner Saga,1,1,0,0,,
+238210,System Shock® 2 (Classic),1,1,0,0,,
+1238040,Dragon Age II,1,1,0,0,,
+1238880,Battlefield™ Hardline,1,1,0,0,1.0,1.0
+1244090,Sea of Stars,1,1,1,1,1.0,1.0
+1244800,Terraformers,1,1,0,0,,
+2012670,Maiden Cops,1,1,0,0,1.0,1.0
+2015270,Rotwood,1,1,0,0,,
+2020240,We Who Are About To Die Demo,1,1,0,0,,
+2020710,Havendock,1,1,0,0,1.0,1.0
+1220150,Blue Fire,1,1,0,0,,
+1221250,NORCO,1,1,0,0,,
+1224020,Creepy Tale,1,1,0,0,,
+1227690,Severed Steel,1,1,0,0,1.0,1.0
+1233540,How Buddy’s parents met - jigsaw puzzle,1,1,0,0,,
+1233590,Warhammer Age of Sigmar: Storm Ground,1,1,0,0,1.0,1.0
+1233950,Wayhaven Chronicles: Book Two,1,1,0,0,,
+1234430,Ad Infinitum,1,1,0,0,1.0,1.0
+339040,Chicken Little,1,1,0,0,,
+339230,ZOMBI,1,1,0,0,,
+339600,VEGA Conflict,1,1,0,0,1.0,1.0
+341940,Hatred,1,1,0,0,,
+342200,MechWarrior Online,1,1,0,0,1.0,1.0
+342580,12 Labours of Hercules,1,1,0,0,,
+343070,World of Subways 4 – New York Line 7,1,1,0,0,,
+343860,Tacoma,1,1,0,0,1.0,1.0
+2086430,NIMRODS,1,1,0,0,1.0,1.0
+2086810,Golden Rails: World’s Fair,1,1,0,0,,
+333300,ADOM (Ancient Domains Of Mystery),1,1,0,0,1.0,1.0
+334310,Plebby Quest: The Crusades,1,1,0,0,,
+334940,Yoku's Island Express,1,1,0,1,,
+335620,Star Traders: Frontiers,1,1,0,0,,
+335670,LISA,1,1,0,0,,
+336420,Bloodsports.TV,1,1,0,0,1.0,1.0
+2074890,少女妖精弹珠台 Elf Girl Pinball,1,1,0,0,,
+2078230,Badlands Crew,1,1,0,0,,
+2078450,"Warhammer 40,000: Speed Freeks",1,1,0,0,,
+2083070,Soulstone Survivors Demo,1,1,0,0,,
+2084050,Unsolved Case,1,1,0,0,,
+2085040,ToriDori,1,1,0,0,,
+2085540,Stick It to the Stickman,1,1,0,1,1.0,1.0
+2085560,Stick It to the Stickman Demo,1,1,0,0,1.0,1.0
+2058570,Rift Wizard 2,1,1,0,0,,
+2060160,The Farmer Was Replaced,1,1,0,0,,
+2063420,CozyTyper,1,1,0,0,,
+2066950,Quadrata,1,1,0,0,,
+2068280,Nordic Ashes,1,1,0,1,1.0,1.0
+2069040,Unboxing the Cryptic Killer,1,1,0,0,,
+2070550,A Castle Full of Cats,1,1,0,0,,
+2073620,Arena Breakout: Infinite,1,1,0,0,1.0,1.0
+1184050,Gears Tactics,1,1,0,1,1.0,1.0
+1184480,Inertial Drift,1,1,0,0,,
+1184760,Shovel Knight Pocket Dungeon,1,1,0,0,,
+1185160,Inunaki Tunnel | 犬鳴トンネル,1,1,0,0,,
+1186740,Kyle is Famous,1,1,0,0,1.0,1.0
+1194630,The Dark Pictures Anthology: Little Hope,1,1,0,0,,
+1200860,The Good Time Garden,1,1,0,0,1.0,1.0
+1201230,Immortal Life,1,1,0,0,1.0,1.0
+2096610,Crysis 3 Remastered,1,1,0,0,,
+2102450,Enotria: The Last Song,1,1,0,0,1.0,1.0
+2107520,Krimson,1,1,0,0,,
+2108950,Mice Tea,1,1,0,0,1.0,1.0
+2111090,Let's! Revolution!,1,1,0,0,1.0,1.0
+2118120,Kind Words 2,1,1,0,0,,
+1182020,WGT Golf,1,1,0,0,,
+1182110,Weed Shop 3,1,1,0,0,,
+2089250,Alpha Response,1,1,0,0,1.0,1.0
+2090150,Furry Sex: Poker 🃏♥️,1,1,0,0,,
+2090700,WikiArena,1,1,0,0,,
+2093150,A Webbing Journey Demo,1,1,0,0,,
+2093170,Wizordum Demo,1,1,0,0,,
+2094320,Escape First Alchemist,1,1,0,0,,
+2095950,PAC-MAN Mega Tunnel Battle: Chomp Champs,1,1,0,0,,
+2096600,Crysis 2 Remastered,1,1,0,0,,
+345260,MEDIEVAL: Total War™ - Gold Edition,1,1,0,0,1.0,1.0
+1211370,Goonya Fighter,1,1,0,0,,
+1214470,Hotel Renovator,1,1,0,0,1.0,1.0
+1214590,The Puzzle Box Society,1,1,0,0,1.0,1.0
+1214670,Mr. Sun's Hatbox,1,1,0,0,,
+1216060,DNF DUEL,1,1,0,0,,
+1218500,Galactic Mining Corp,1,1,0,0,1.0,1.0
+2089060,Furry Boss,1,1,0,0,1.0,1.0
+2168610,雨にして人を外れ,1,1,0,0,1.0,1.0
+2169130,Lords of Infinity Demo,1,1,0,0,,
+1159690,Voidtrain,1,1,0,0,,
+1160920,Food Truck Simulator,1,1,0,0,1.0,1.0
+1161590,Punch Club 2: Fast Forward,1,1,0,1,1.0,1.0
+1163550,Captain Tsubasa - Rise of New Champions,1,1,0,0,1.0,1.0
+1170060,Boomerang X,1,1,0,0,,
+1170080,Foretales,1,1,0,1,,
+2137700,I'm on Observation Duty 6,1,1,0,0,1.0,1.0
+2141300,Road to Vostok Demo,1,1,0,0,1.0,1.0
+2143680,梦灯花,1,1,0,1,1.0,1.0
+2144740,Ghostrunner 2,1,1,0,0,1.0,1.0
+2149010,Little Nightmares Enhanced Edition,1,1,0,0,1.0,1.0
+2155180,Pioneers of Pagonia,1,1,0,0,,
+2159670,maboroshi caravan,1,1,0,0,,
+2161440,风帆纪元 Sailing Era,1,1,0,0,,
+2120060,Socrates Jones: Pro Philosopher,1,1,0,0,1.0,1.0
+2120900,Fears to Fathom - Episode 3,1,1,0,0,,
+2123640,Hollowbody,1,1,0,0,,
+2129670,Hardrock Sex 3D,1,1,0,0,,
+2130590,PUNCH FIT,1,1,0,0,1.0,1.0
+2131630,METAL GEAR SOLID - Master Collection Version,1,1,0,1,1.0,1.0
+2134770,SteamWorld Build,1,1,0,0,,
+2135960,Rhythm Storm,1,1,0,0,,
+1201270,A Space for the Unbound,1,1,0,0,,
+1201540,HELLCARD,1,1,0,0,,
+1202900,Assemble with Care,1,1,0,0,1.0,1.0
+1203710,UnMetal,1,1,0,1,,
+1205520,Pentiment,1,1,0,0,,
+1206290,Goblin Summer Camp,1,1,0,0,1.0,1.0
+2118420,Stories from Sol: The Gun-Dog,1,1,0,0,1.0,1.0
+2118850,Daigaku Gurashi,1,1,0,0,,
+2174560,Bus Flipper Simulator,1,1,0,0,1.0,1.0
+2175800,LONGEYED PROJ,1,1,0,0,1.0,1.0
+2176560,Dreamland,1,1,0,0,,
+2183650,MEGA MAN X DiVE Offline,1,1,0,0,1.0,1.0
+2184770,Broken Lens,1,1,0,0,1.0,1.0
+2191190,FIND ALL 4: Magic,1,1,0,0,1.0,1.0
+2194530,Yog-Sothoth's Yard,1,1,0,0,,
+2194700,Sex Gym 3D,1,1,0,0,,
+232430,Gone Home,1,1,0,0,1.0,1.0
+233130,Shadow Warrior,1,1,0,0,1.0,1.0
+233210,Air Conflicts: Vietnam,1,1,0,0,1.0,1.0
+233290,MURDERED: SOUL SUSPECT™,1,1,0,0,,
+233740,Organ Trail: Director's Cut,1,1,0,0,1.0,1.0
+234080,Castlevania: Lords of Shadow - Ultimate Edition,1,1,0,0,,
+235540,Warhammer: End Times - Vermintide,1,1,0,1,1.0,1.0
+2172010,Until Dawn™,1,1,0,0,,
+1180380,Stay Out,1,1,0,0,1.0,1.0
+1181550,Carnival Hunt,1,1,0,0,,
+2170370,SPY×ANYA: Operation Memories,1,1,0,0,,
+226320,Marvel Heroes Omega,1,1,0,0,,
+226840,Age of Wonders III,1,1,0,0,,
+228440,Cubemen 2,1,1,0,0,1.0,1.0
+230330,FINAL FANTASY® XI: Ultimate Collection Seekers Edition NA,1,1,0,0,,
+231670,Football Manager 2014,1,1,0,0,,
+1170570,The Drifter,1,1,0,0,1.0,1.0
+1171320,Frog Detective 3: Corruption at Cowboy County,1,1,0,0,,
+1172650,INDUSTRIA,1,1,0,0,,
+1173120,Markov Alg,1,1,0,0,,
+1173370,Slapshot: Rebound,1,1,0,0,,
+1176470,Terra Invicta,1,1,0,0,,
+1176710,Space Crew: Legendary Edition,1,1,0,0,,
+1178220,ICBM,1,1,0,0,,
+360640,12 Labours of Hercules II: The Cretan Bull,1,1,0,0,,
+360650,12 Labours of Hercules III: Girl Power,1,1,0,0,,
+360740,Downwell,1,1,0,0,,
+1151050,Golf Gang,1,1,0,0,,
+1154810,Going Under,1,1,0,1,,
+1155970,Roadwarden,1,1,0,0,,
+1157220,Nebuchadnezzar,1,1,0,1,1.0,1.0
+1157700,Pro Wrestling Sim,1,1,0,0,1.0,1.0
+354140,Five Nights at Freddy's 3,1,1,0,0,1.0,1.0
+355510,Crazy Belts,1,1,0,0,,
+355790,Styx: Shards of Darkness,1,1,0,0,,
+356040,Sheltered,1,1,0,0,,
+356500,STAR WARS™ Galactic Battlegrounds Saga,1,1,0,0,1.0,1.0
+356650,Death's Gambit: Afterlife,1,1,0,0,,
+356670,Spooky's Jump Scare Mansion,1,1,0,0,,
+359840,Shift Happens,1,1,1,0,1.0,1.0
+2206500,Star Crystal Warriors Go!,1,1,0,1,1.0,1.0
+2207440,LOK Digital,1,1,0,0,1.0,1.0
+2213120,While We Wait Here,1,1,0,0,,
+1150150,Superball Demo,1,1,0,0,,
+1150950,Timelie,1,1,0,0,1.0,1.0
+347160,Steredenn,1,1,0,0,1.0,1.0
+348250,Google Earth VR,1,1,0,0,,
+350070,Environmental Station Alpha,1,1,0,0,,
+2196240,Furry Survivals 18+,1,1,0,0,,
+2197890,Paranormal Cleanup,1,1,0,0,1.0,1.0
+2200120,Mars Tactics Playtest,1,1,0,0,1.0,1.0
+2200190,The Karaoke | ヒトカラ,1,1,0,0,1.0,1.0
+2200650,Bits & Bops Demo,1,1,0,0,1.0,1.0
+2200780,My dream setup,1,1,0,0,1.0,1.0
+2202710,Athenian Rhapsody: Thunder Goober's Personality Dungeon,1,1,0,0,,
+2203230,OCTOPATH TRAVELER II Prologue Demo,1,1,0,0,1.0,1.0
+1137750,Farmer's Life,1,1,0,0,,
+1138190,Poker Championship,1,1,0,0,,
+1138440,Galactic Ruler,1,1,0,0,,
+1140150,东方光耀夜 ~ Lost Branch of Legend,1,1,0,0,,
+1144770,SLUDGE LIFE,1,1,0,0,1.0,1.0
+1147550,Not For Broadcast,1,1,0,0,1.0,1.0
+1147890,Bonfire Peaks,1,1,0,0,,
+1148350,The Powder Toy,1,1,0,0,,
+1127840,Landlord's Super,1,1,0,0,,
+1129190,Our Life: Beginnings & Always,1,1,0,0,1.0,1.0
+1129540,Orc Massage,1,1,0,0,1.0,1.0
+1131620,Dominion,1,1,0,0,,
+1134100,Frozenheim,1,1,0,0,1.0,1.0
+1134570,F1 2021,1,1,0,0,1.0,1.0
+1134710,NIMBY Rails,1,1,0,0,,
+1137300,Sherlock Holmes Chapter One,1,1,0,0,1.0,1.0
+2235870,Purrrifiers: Cleaning Chaos Demo,1,1,0,0,1.0,1.0
+2237970,Outpath,1,1,0,1,1.0,1.0
+2239550,Watch Dogs: Legion,1,1,0,0,1.0,1.0
+2242760,The Escape: Together,1,1,0,0,,
+2243110,EMPTY SHELL,1,1,0,0,1.0,1.0
+2246470,Kulebra and the Souls of Limbo,1,1,1,0,1.0,1.0
+2246880,STANDBOX,1,1,0,0,1.0,1.0
+2251400,Everdeep Aurora,1,1,0,0,,
+2213180,Plan B: Terraform Demo,1,1,0,0,,
+2213190,DEATH NOTE Killer Within,1,1,0,0,1.0,1.0
+2221920,Immortals Fenyx Rising,1,1,0,0,1.0,1.0
+2226430,CraftCraft,1,1,0,0,1.0,1.0
+2226730,OVIS LOOP,1,1,0,0,1.0,1.0
+2229850,Command & Conquer: Red Alert™ 2 and Yuri’s Revenge™,1,1,0,0,1.0,1.0
+2229870,Command & Conquer™: Generals,1,1,0,0,1.0,1.0
+2234150,BACKROOMS: APPREHENSION,1,1,0,0,1.0,1.0
+1108590,Eldest Souls,1,1,0,0,1.0,1.0
+1110100,Power Rangers: Battle for the Grid,1,1,0,0,,
+1110910,Mortal Shell,1,1,0,0,,
+1111210,The Backrooms Game FREE Edition,1,1,0,0,1.0,1.0
+1111390,ROBOTICS;NOTES DaSH,1,1,0,0,,
+1111940,Quiplash 2 InterLASHional,1,1,0,0,,
+1114380,Orgynizer,1,1,0,0,1.0,1.0
+1116170,CyberCorp,1,1,0,0,,
+2272540,FBC: Firebreak,1,1,0,0,,
+2276980,FACEMINER,1,1,0,0,,
+1100990,Aimbeast,1,1,0,0,1.0,1.0
+1102130,Florence,1,1,0,0,,
+1102930,KoboldKare,1,1,0,0,1.0,1.0
+1104380,The Room VR: A Dark Matter,1,1,0,0,1.0,1.0
+1105510,Yakuza 5 Remastered,1,1,0,0,,
+1106840,Hydroneer,1,1,0,0,1.0,1.0
+221020,Towns,1,1,0,0,1.0,1.0
+221540,Defense Grid 2,1,1,0,0,,
+222480,Resident Evil Revelations,1,1,0,0,,
+223280,Cut the Rope,1,1,0,0,,
+224940,Legacy of Kain: Soul Reaver 2 (2001),1,1,0,0,,
+224980,Tomb Raider: The Last Revelation (1999),1,1,0,0,1.0,1.0
+2262890,Whispers in the dark,1,1,0,0,1.0,1.0
+2269950,The Karters 2: Turbo Charged,1,1,0,0,,
+1148590,DOOM 64,1,1,0,1,1.0,1.0
+2253720,Sim Companies,1,1,0,0,,
+2260530,Hidden Cats in New York,1,1,0,0,1.0,1.0
+216890,Blood Bowl: Chaos Edition,1,1,0,0,1.0,1.0
+217060,Total War Battles: SHOGUN,1,1,0,0,,
+219890,Antichamber,1,1,0,0,,
+220440,DmC Devil May Cry,1,1,0,0,,
+220780,Thomas Was Alone,1,1,0,0,,
+2315430,The Executive - Movie Industry Tycoon,1,1,0,0,,
+2316130,Escape From Lavender Island Demo,1,1,0,0,1.0,1.0
+364470,The Elder Scrolls: Legends,1,1,0,0,,
+365450,Hacknet,1,1,0,0,,
+365660,OlliOlli2: Welcome to Olliwood,1,1,0,0,,
+365960,rFactor 2,1,1,0,0,,
+366220,Wurm Unlimited,1,1,0,1,,
+367450,Poly Bridge,1,1,0,0,,
+2299660,Fossilfuel 2,1,1,0,0,,
+2300300,Growth,1,1,0,1,1.0,1.0
+2302560,Demonologist Demo,1,1,0,0,,
+2302660,Homicipher,1,1,0,0,,
+2304640,Hidden Through Time 2: Myths & Magic,1,1,0,0,,
+2310150,Tome of Fates,1,1,0,0,1.0,1.0
+2311080,TOUCHSTARVED: Demo,1,1,0,0,,
+2315020,Froguelike,1,1,0,0,,
+2288350,RAIDOU Remastered: The Mystery of the Soulless Army,1,1,0,0,,
+2288630,Taiko no Tatsujin: Rhythm Festival,1,1,0,0,1.0,1.0
+2291020,ANONYMOUS;CODE,1,1,0,0,,
+2291850,Underground Blossom,1,1,0,0,,
+2292260,STAR WARS™: Dark Forces Remaster,1,1,0,0,,
+2296100,Chillquarium Demo,1,1,0,0,,
+2296380,I Expect You To Die 3,1,1,0,0,,
+2297650,Re:Fresh,1,1,0,0,1.0,1.0
+1119710,looK INside,1,1,0,0,1.0,1.0
+1121640,The Wandering Village,1,1,0,0,,
+1124180,Rail Route,1,1,0,0,1.0,1.0
+1126320,Being a DIK,1,1,0,0,,
+2278740,Moonstone Island Demo,1,1,0,0,1.0,1.0
+2285870,The Karters 2 - Beta Tests,1,1,0,0,,
+2286600,HOTEL BARCELONA,1,1,0,0,1.0,1.0
+2287520,Five Nights at Freddy's: Help Wanted 2,1,1,0,0,,
+2346410,Border Pioneer,1,1,0,0,1.0,1.0
+2351560,Apocalypse Party,1,1,0,0,,
+2354520,Roommate Corruption,1,1,0,0,,
+2355150,Mudborne,1,1,0,0,,
+208480,Assassin's Creed® III,1,1,0,1,,
+209060,Drunken Robot Pornography,1,1,0,0,,
+209170,Call of Duty: Ghosts - Multiplayer,1,1,0,0,1.0,1.0
+209230,Sherlock Holmes and The Hound of The Baskervilles,1,1,0,0,1.0,1.0
+2327140,Daemonium,1,1,0,0,1.0,1.0
+2328730,Polimines 2,1,1,0,0,1.0,1.0
+2334730,Death Must Die,1,1,0,0,1.0,1.0
+2337460,Gym Manager,1,1,0,0,,
+2337640,Pinball M,1,1,0,0,1.0,1.0
+2337820,The Crush House,1,1,0,0,,
+2338060,Ascendant Playtest,1,1,0,0,1.0,1.0
+2342920,OBSCURA,1,1,0,0,,
+375450,NOBUNAGA'S AMBITION: Sphere of Influence - Ascension,1,1,0,0,,
+375600,Air Brawl,1,1,0,0,1.0,1.0
+1094820,徒花異譚 / Adabana Odd Tales,1,1,0,1,1.0,1.0
+1097430,依盖之书 book of yog,1,1,0,0,,
+1098610,Crush the Industry,1,1,0,0,,
+2318310,Class of '09: The Re-Up,1,1,0,0,,
+2321350,StormEdge,1,1,0,0,,
+2324650,The Murder of Sonic the Hedgehog,1,1,0,0,,
+367580,Hook,1,1,0,0,,
+368390,The Darkside Detective,1,1,0,0,1.0,1.0
+369990,"Gremlins, Inc.",1,1,0,0,1.0,1.0
+370060,Coffee Shop Tycoon,1,1,0,0,1.0,1.0
+370240,NBA 2K16,1,1,0,0,,
+370910,Kathy Rain,1,1,0,0,1.0,1.0
+372800,RPG MO,1,1,0,0,1.0,1.0
+374900,Agatha Christie - The ABC Murders,1,1,0,0,,
+1087760,The Gunk,1,1,0,0,,
+1088710,Yakuza 3 Remastered,1,1,0,1,,
+1088790,Rebel Inc: Escalation,1,1,0,0,,
+1089090,ONE PIECE: PIRATE WARRIORS 4,1,1,0,0,,
+1089130,Quake II RTX,1,1,0,0,,
+1089980,The Henry Stickmin Collection,1,1,0,1,1.0,1.0
+1090670,Orbi Universo,1,1,0,0,,
+1091920,Plantera 2: Golden Acorn,1,1,1,0,1.0,1.0
+1075740,Banners of Ruin,1,1,0,0,,
+1079450,Escape Lala 2,1,1,0,0,,
+1079830,Cris Tales,1,1,0,0,,
+1080110,F1 2020,1,1,0,0,,
+1082450,Gold Hunter,1,1,0,0,,
+1082710,Bug Fables: The Everlasting Sapling,1,1,0,0,1.0,1.0
+1083500,PlanetSide 2 - Test,1,1,0,0,,
+1085630,VASARA Collection,1,1,0,0,,
+2362100,Punch Club 2: Fast Forward Demo,1,1,0,0,,
+2362680,"Grandma, No!",1,1,0,0,1.0,1.0
+1067850,Kindergarten 2,1,1,0,0,,
+1070710,Kind Words,1,1,0,0,,
+1072040,Panzer Corps 2,1,1,0,0,1.0,1.0
+1072420,DRAGON QUEST BUILDERS™ 2,1,1,0,0,,
+1073440,コイカツ / Koikatsu Party,1,1,0,0,,
+1074080,SENRAN KAGURA Peach Ball,1,1,0,1,,
+209650,Call of Duty: Advanced Warfare,1,1,0,0,,
+210770,Sanctum 2,1,1,0,0,,
+211420,DARK SOULS™: Prepare To Die Edition,1,1,0,0,,
+213120,Transformers: Fall of Cybertron,1,1,0,0,1.0,1.0
+214170,Divine Divinity,1,1,0,0,1.0,1.0
+214820,E.Y.E: Divine Cybermancy Demo,1,1,0,0,1.0,1.0
+215160,The Book of Unwritten Tales,1,1,0,0,1.0,1.0
+2358770,Million Monster Militia,1,1,0,0,,
+1054550,Phantom Rose,1,1,0,0,,
+1055430,Swords and Sandals Classic Collection,1,1,0,0,1.0,1.0
+1055540,A Short Hike,1,1,0,0,,
+1056960,Wolfenstein: Youngblood,1,1,0,0,1.0,1.0
+1059980,Just King,1,1,0,0,1.0,1.0
+1061090,Jump King,1,1,0,0,,
+1067720,Hellsinker.,1,1,0,0,,
+2400160,Glyphica: Typing Survival,1,1,0,0,1.0,1.0
+2396240,SteamWorld Heist II,1,1,0,0,,
+2399160,Soulash 2,1,1,0,0,,
+1042380,Hundred Days,1,1,0,0,1.0,1.0
+1043180,Lovers of Aether,1,1,0,0,1.0,1.0
+1043260,Gladiator Guild Manager,1,1,0,1,,
+1043340,No Time,1,1,0,0,1.0,1.0
+1045570,∀kashicforce Demo,1,1,0,0,1.0,1.0
+1051690,Nightmare Reaper,1,1,0,0,,
+2379740,Wizardry Variants Daphne,1,1,0,0,,
+2381620,Steam Engine Simulator,1,1,0,0,1.0,1.0
+2383820,Super 10 Pin,1,1,0,1,1.0,1.0
+2383860,Octodad (Student Edition),1,1,0,0,,
+2392040,Antbassador,1,1,0,0,,
+2393160,Nice Day for Fishing,1,1,0,1,,
+2393760,Tall Trails,1,1,0,0,1.0,1.0
+2394650,Crypt Custodian,1,1,0,0,,
+1092730,Hello Neighbor Alpha 3,1,1,0,0,1.0,1.0
+1094390,Waltz of the Wizard,1,1,0,0,,
+363440,Mega Man Legacy Collection,1,1,0,0,,
+2373630,Moonring,1,1,0,1,,
+2374190,Nikoderiko: The Magical World — Director’s Cut,1,1,0,0,1.0,1.0
+2375530,Descenders Next,1,1,0,0,1.0,1.0
+2377970,Cats Hidden Around the World,1,1,0,1,,
+2379390,Tom Clancy’s Rainbow Six Extraction,1,1,0,0,,
+1021210,Cyber Knights: Flashpoint,1,1,0,0,,
+1021770,Wanba Warriors,1,1,0,0,1.0,1.0
+1025440,Fantasy General II,1,1,0,0,,
+1026680,FINAL FANTASY VIII - REMASTERED,1,1,0,0,,
+1026820,Coloring Game,1,1,0,0,,
+1030210,Torchlight III,1,1,0,0,1.0,1.0
+1031020,Hadaka Shitsuji - Naked Butlers,1,1,0,0,1.0,1.0
+1034140,Subverse,1,1,0,0,,
+2429270,The RPG,1,1,0,0,1.0,1.0
+2431660,Let's School Homeroom,1,1,0,0,,
+1012570,Knuckle Sandwich,1,1,0,0,,
+1012630,Epido,1,1,0,0,1.0,1.0
+1013750,Legal Dungeon,1,1,0,0,,
+1016120,PGA TOUR 2K21,1,1,0,0,,
+1016770,Interrogation: You will be deceived,1,1,0,0,,
+1019450,Table Manners,1,1,0,0,1.0,1.0
+2421800,Lewd Puzzle [18+],1,1,0,0,,
+2423070,Speakeasy,1,1,0,0,,
+2424490,Endling,1,1,0,0,1.0,1.0
+2424650,Froggy's Battle,1,1,0,0,,
+2426960,Summoners War,1,1,0,0,1.0,1.0
+2428840,Miniatures,1,1,0,0,1.0,1.0
+2429050,Fretless - The Wrath of Riffson,1,1,0,0,1.0,1.0
+2429210,Shogun Showdown Demo,1,1,0,0,1.0,1.0
+2400430,Capcom Fighting Collection 2,1,1,0,0,1.0,1.0
+2403950,"Double Cheeseburger, Medium Fries",1,1,0,0,,
+2407270,AI Limit,1,1,0,0,,
+2412110,Rogue Labyrinth,1,1,0,0,1.0,1.0
+2413830,Dungeons & Degenerate Gamblers Demo,1,1,0,0,,
+2414270,Sunderfolk,1,1,0,0,1.0,1.0
+2417280,Star★Vaders Demo,1,1,0,0,1.0,1.0
+2421410,Cyber Manhunt 2: New World - The Hacking Simulator,1,1,0,0,1.0,1.0
+2460550,Despelote Demo,1,1,0,0,,
+2461850,Senua’s Saga: Hellblade II,1,1,0,0,,
+2462000,Roboom,1,1,0,0,,
+999220,Amnesia: Rebirth,1,1,0,0,1.0,1.0
+376680,Splendor,1,1,0,1,,
+377300,Thunder Tier One,1,1,0,0,,
+377860,Mushihimesama,1,1,0,0,1.0,1.0
+378360,Ymir,1,1,0,0,,
+2451330,Monster Mop Up Demo,1,1,0,0,1.0,1.0
+2452700,Jump Space Playtest,1,1,0,0,1.0,1.0
+2453360,鸡械绿洲,1,1,0,0,,
+2454890,DEATH IN UNISON,1,1,0,0,,
+2454960,The Great Villainess: Strategy of Lily,1,1,0,0,1.0,1.0
+2456970,STRAFTAT 4 Players Playtest,1,1,0,0,,
+2458560,Zoochosis,1,1,0,0,1.0,1.0
+2459140,Bubblegum Galaxy Demo,1,1,0,0,1.0,1.0
+2437570,Chambers,1,1,0,0,1.0,1.0
+2437750,Paradise Lust 2,1,1,0,0,,
+2438160,World War Armies,1,1,0,1,,
+2440510,Forza Motorsport,1,1,0,0,1.0,1.0
+2443110,South Scrimshaw Part One,1,1,0,0,,
+2445480,Go-Go Town! Demo,1,1,0,0,,
+2445990,Bloomtown: A Different Story,1,1,0,1,,
+2450700,Drug Lord Tycoon,1,1,0,0,,
+1034160,Exteme Racing on Highway,1,1,0,0,,
+1037130,Dandy Ace,1,1,0,0,,
+1038280,Nobodies,1,1,0,0,1.0,1.0
+1038300,New Super Lucky's Tale,1,1,0,0,1.0,1.0
+1039940,Hashihime of the Old Book Town,1,1,0,0,,
+1040230,Curious Expedition 2,1,1,0,0,1.0,1.0
+2432200,The Chef's Shift Demo,1,1,0,0,,
+2433730,Unsorted Horror,1,1,0,0,,
+207650,A Virus Named TOM,1,1,0,0,,
+2470300,Hookah Haze,1,1,0,0,,
+2471460,Copycat Demo,1,1,0,0,1.0,1.0
+2483150,8-Colors Star Guardians +,1,1,0,0,1.0,1.0
+2486750,Beecarbonize,1,1,0,0,,
+2488660,Brave Escape Demo,1,1,0,0,,
+2491610,Kill The Crows Demo,1,1,0,0,,
+2492390,Logiart Grimoire,1,1,0,1,,
+202170,Sleeping Dogs™,1,1,0,1,,
+203650,SONIC THE HEDGEHOG 4 Episode II,1,1,0,0,,
+204630,Retro City Rampage™ DX,1,1,0,0,,
+205710,EverQuest Free-to-Play,1,1,0,0,,
+205910,Tiny and Big: Grandpa's Leftovers,1,1,0,1,,
+205950,Jet Set Radio,1,1,0,0,1.0,1.0
+207210,Tony Hawk's Pro Skater HD,1,1,0,0,1.0,1.0
+207320,Ys: The Oath in Felghana,1,1,0,0,1.0,1.0
+1004490,Tools Up!,1,1,0,0,,
+1011670,Totally Reliable Delivery Service,1,1,0,0,,
+2464880,Terracards,1,1,0,0,,
+2466680,Kebab Simulator: Prologue,1,1,0,0,1.0,1.0
+2468100,Pyrene,1,1,0,0,1.0,1.0
+2468730,Dungeon Stalkers,1,1,0,0,1.0,1.0
+2469550,Mortanis Prisoners Prologue,1,1,0,0,,
+201700,DiRT Showdown,1,1,0,0,1.0,1.0
+378540,The Surge,1,1,0,0,,
+378720,Thea: The Awakening,1,1,0,0,1.0,1.0
+380840,Teeworlds,1,1,0,0,1.0,1.0
+381020,Sky Rogue,1,1,0,0,,
+384110,Pathologic Classic HD,1,1,0,0,,
+384190,ABZÛ,1,1,0,0,1.0,1.0
+384360,Fingered,1,1,0,0,1.0,1.0
+1004330,My Exercise,1,1,0,0,,
+989790,The Vale,1,1,0,0,,
+990630,The Last Campfire,1,1,0,1,1.0,1.0
+991260,Borderlands 2 VR,1,1,0,0,1.0,1.0
+991270,The Legend of Heroes: Trails of Cold Steel III,1,1,0,1,,
+991590,ZeroRanger Demo,1,1,0,0,,
+992300,嗜血印 Bloody Spell,1,1,0,0,1.0,1.0
+994140,Lightmatter,1,1,0,0,1.0,1.0
+2523720,Gears of War: Reloaded,1,1,0,1,1.0,1.0
+977880,Eastward,1,1,0,1,,
+978780,STORY OF SEASONS: Friends of Mineral Town,1,1,0,0,,
+979070,Just Die Already,1,1,0,0,,
+979640,Cepheus Protocol,1,1,0,0,1.0,1.0
+984800,Automachef,1,1,0,0,,
+985810,GrandChase,1,1,0,1,1.0,1.0
+985890,Streets of Rage 4,1,1,0,0,,
+989440,Phantom Abyss,1,1,0,0,1.0,1.0
+2511140,Kitchen Confidence Demo,1,1,0,0,,
+2513380,Logic Escape,1,1,0,1,,
+2522260,Erenshor Demo,1,1,0,0,,
+2523310,Lingo 2,1,1,0,0,,
+973230,We Who Are About To Die,1,1,0,0,1.0,1.0
+973580,Sniper Ghost Warrior Contracts,1,1,0,0,1.0,1.0
+975470,Silver Chains,1,1,0,0,1.0,1.0
+976890,Hidden Deep,1,1,0,1,,
+2497790,Quartet Demo,1,1,0,0,1.0,1.0
+2504250,Telebbit,1,1,0,0,1.0,1.0
+2504480,Indigo Park,1,1,0,0,1.0,1.0
+2506960,Cabernet Demo,1,1,0,0,,
+2507920,Hookah Haze Demo,1,1,0,0,,
+2508550,Secret Forest,1,1,0,1,1.0,1.0
+2510710,Kunitsu-Gami: Path of the Goddess,1,1,0,0,,
+2510960,Temtem: Swarm,1,1,0,1,1.0,1.0
+962580,Summer in Mara,1,1,0,0,1.0,1.0
+963000,Frog Detective 1: The Haunted Island,1,1,0,0,,
+964040,Snood,1,1,0,0,,
+965230,DORAEMON  STORY OF SEASONS,1,1,0,0,,
+965590,Sagrada,1,1,0,0,,
+966320,Later Alligator,1,1,0,0,1.0,1.0
+966870,SinVR,1,1,0,0,,
+969170,Project: Gorgon Demo,1,1,0,0,,
+944220,Gachi Heroes,1,1,0,0,,
+946030,Axiom Verge 2,1,1,0,0,1.0,1.0
+949600,Intergalactic Fishing,1,1,0,0,,
+950660,WRAITH OPS,1,1,0,0,1.0,1.0
+951830,The Last Sovereign,1,1,0,0,1.0,1.0
+952070,RESIDENT EVIL RESISTANCE,1,1,0,0,,
+953880,First Class Trouble,1,1,0,0,1.0,1.0
+956450,Rogue Fable III,1,1,0,0,1.0,1.0
+2545650,DOOM Eternal: idStudio,1,1,0,0,1.0,1.0
+2549340,PARKSIDE: DECAYED SOUL MANIPULATION Demo,1,1,0,0,,
+2550170,WILD SEX: WET GIRLS,1,1,0,0,,
+2559270,Gym Simulator 24,1,1,0,0,,
+2563270,The Bornless Playtest,1,1,0,0,,
+2568050,BAR,1,1,0,0,,
+2569510,MLB Rivals,1,1,0,1,1.0,1.0
+2570210,Eden Crafters,1,1,0,0,,
+2525380,Tomb Raider IV-VI Remastered,1,1,0,0,,
+2527520,MiSide Demo,1,1,0,0,,
+2527870,Half Sword Playtest,1,1,0,0,,
+2532470,Bellfortis,1,1,0,0,,
+2532690,Neyyah Demo,1,1,0,0,,
+2540100,Crime Scene Cleaner: Prologue,1,1,0,0,1.0,1.0
+2542430,5050,1,1,0,0,1.0,1.0
+2545360,Lonely Mountains: Snow Riders,1,1,0,0,,
+385850,Life in the Dorms,1,1,0,0,,
+386180,Crossout,1,1,0,0,,
+386750,Cashtronauts,1,1,0,0,,
+387280,Inferno 2,1,1,1,0,1.0,1.0
+388090,Five Nights at Freddy's 4,1,1,0,0,1.0,1.0
+388880,Oxenfree,1,1,0,0,1.0,1.0
+391120,The Archetype,1,1,0,0,,
+392110,ENDLESS™ Space 2,1,1,0,0,1.0,1.0
+200010,Quantum Conundrum,1,1,0,0,,
+200080,Nancy Drew: Shadow at the Water's Edge,1,1,0,0,,
+2581940,Fretless - The Wrath of Riffson Demo,1,1,0,0,,
+2582150,Ruffy and the Riverside Demo,1,1,0,0,,
+2585720,Sex Apocalypse 2,1,1,0,0,,
+2591070,Piczle Cross Story of Seasons,1,1,0,1,,
+385730,WWE 2K16,1,1,0,0,,
+385800,NEKOPARA Vol. 0,1,1,0,0,1.0,1.0
+80350,Blackwell Convergence,1,1,0,0,1.0,1.0
+91600,Sanctum,1,1,0,0,1.0,1.0
+91700,E.Y.E: Divine Cybermancy,1,1,0,0,1.0,1.0
+102600,Orcs Must Die!,1,1,0,0,,
+105450,Age of Empires® III (2007),1,1,0,0,,
+107310,Cthulhu Saves the World,1,1,0,0,1.0,1.0
+113020,Monaco,1,1,0,0,,
+115320,PROTOTYPE 2,1,1,0,0,,
+970830,The Dungeon Of Naheulbeuk: The Amulet Of Chaos,1,1,0,0,,
+2575900,Corn Kidz 64,1,1,0,0,1.0,1.0
+2581410,Stygian: Outer Gods,1,1,0,0,1.0,1.0
+70300,VVVVVV,1,1,0,0,,
+71250,Sonic Adventure DX,1,1,0,0,,
+72000,Closure,1,1,0,0,1.0,1.0
+73170,Darkest Hour: A Hearts of Iron Game,1,1,0,0,,
+80340,Blackwell Unbound,1,1,0,0,1.0,1.0
+2655470,Alruna and the Necro-Industrialists,1,1,0,0,,
+2658510,Animal Shelter 2,1,1,0,1,1.0,1.0
+2658720,Vampire: The Masquerade - Reckoning of New York,1,1,0,0,,
+2660100,Cake Game,1,1,0,0,,
+2668430,The Legend of Heroes: Trails through Daybreak II,1,1,0,0,,
+2669490,Chambers: The Outlaw,1,1,0,0,,
+2671320,Hidden Cats in Tokyo,1,1,0,0,,
+2673310,Gacha Fever,1,1,0,0,1.0,1.0
+2632930,Life Eater,1,1,0,0,,
+2641740,Arsenal Online,1,1,0,0,,
+2643810,Betrayal Beach,1,1,0,0,1.0,1.0
+2643980,Emberward Demo,1,1,0,0,,
+2649480,Spirit Valley,1,1,0,0,1.0,1.0
+2651270,Enginefall Playtest,1,1,0,0,,
+2653470,Little Problems,1,1,0,0,1.0,1.0
+2653790,８番出口,1,1,0,0,,
+2607060,From Glory To Goo,1,1,0,0,1.0,1.0
+2612700,S4U: CITYPUNK 2011 AND LOVE PUNCH,1,1,0,0,,
+2614400,Little Goody Two Shoes Demo,1,1,0,0,,
+2616460,Dungeon Keeper™ 2,1,1,0,0,,
+2617420,DarkSwarm Closed Alpha,1,1,0,0,1.0,1.0
+2617700,Tinkerlands,1,1,0,0,,
+2624480,Outpath Demo,1,1,0,0,,
+2631960,14 Minesweeper Variants 2,1,1,0,0,1.0,1.0
+394260,Dance Magic,1,1,0,0,,
+394600,Mighty Gunvolt,1,1,0,0,,
+395170,DISTRAINT: Deluxe Edition,1,1,0,0,,
+938560,INMOST,1,1,0,0,,
+939960,Far Cry New Dawn,1,1,0,0,,
+940710,Colt Canyon,1,1,0,0,1.0,1.0
+2600140,"Please, Touch The Artwork 2",1,1,0,0,,
+2602030,Entropy Survivors,1,1,0,1,1.0,1.0
+928960,Godfall,1,1,0,0,1.0,1.0
+929010,Swag and Sorcery,1,1,0,0,,
+930780,Blood Card,1,1,0,0,,
+934410,ReThink 2,1,1,0,0,1.0,1.0
+935580,True Fear: Forsaken Souls Part 2,1,1,0,0,1.0,1.0
+873940,Crying Suns,1,1,0,0,1.0,1.0
+876160,Occupy White Walls,1,1,0,0,,
+877810,Anodyne 2: Return to Dust,1,1,0,1,1.0,1.0
+914800,Coffee Talk,1,1,0,0,,
+915810,Midnight Ghost Hunt,1,1,0,0,1.0,1.0
+916100,Telefrag VR,1,1,0,0,,
+917150,Godhood,1,1,0,0,,
+918820,Headliner: NoviNews,1,1,0,0,1.0,1.0
+919640,Steel Division 2,1,1,0,0,,
+922460,Cheeky Chooks,1,1,0,0,,
+922500,KILL la KILL -IF,1,1,0,0,,
+2697560,Mojika,1,1,0,0,,
+897030,Paratopic,1,1,0,0,,
+897450,The Survivalists,1,1,0,1,,
+898890,Endling - Extinction is Forever,1,1,0,0,,
+898920,Axis & Allies 1942 Online,1,1,0,0,,
+900040,ELEX II,1,1,0,1,,
+908070,Mystic Vale,1,1,0,0,,
+914620,Mist Survival,1,1,0,0,1.0,1.0
+2674590,Beltmatic,1,1,0,0,,
+2676540,Brush Burial,1,1,0,0,1.0,1.0
+2685370,Meowmunitions,1,1,0,0,1.0,1.0
+2689120,Gladio Mori,1,1,0,0,,
+2692730,Three Wishes,1,1,0,0,1.0,1.0
+2693710,HARDCODED,1,1,0,0,,
+2693930,Dice & Fold,1,1,0,0,,
+2695940,PANICORE,1,1,0,0,1.0,1.0
+2731920,Tachyon Dreams Anthology,1,1,0,0,1.0,1.0
+2732100,Medieval Blacksmith,1,1,0,0,,
+43160,Metro: Last Light Complete Edition,1,1,0,0,,
+43600,Nancy Drew: Warnings at Waverly Academy,1,1,0,0,,
+844260,Rustler,1,1,0,0,,
+846030,ΔV: Rings of Saturn,1,1,0,1,,
+848480,Creeper World 4,1,1,0,0,,
+850170,EMERGENCY,1,1,0,0,,
+2718240,PolyPine,1,1,0,0,,
+2719060,Mirage Feathers,1,1,0,0,,
+2719750,Star Birds,1,1,0,0,1.0,1.0
+2720950,Grunn,1,1,0,0,,
+2721240,Brothel Secrets 🔞,1,1,0,0,,
+2721890,Öoo,1,1,0,0,1.0,1.0
+2726080,The Bard for Her,1,1,0,0,,
+2728140,Metropolis 1998 Demo,1,1,0,0,,
+893050,Hasbro's BATTLESHIP,1,1,0,0,,
+893680,Project Warlock,1,1,0,0,1.0,1.0
+894940,Littlewood,1,1,0,0,1.0,1.0
+2698940,The Crew Motorfest,1,1,0,0,,
+2706450,Hands of Necromancy II,1,1,0,0,,
+2707940,FPV Kamikaze Drone,1,1,0,0,,
+2708210,Paradise,1,1,0,0,,
+2717830,Trash Goblin Demo,1,1,0,0,1.0,1.0
+880850,War Rock,1,1,0,0,,
+882100,XCOM: Chimera Squad,1,1,0,0,1.0,1.0
+882250,Metro Sim Hustle,1,1,0,0,,
+883360,Beyond Blue,1,1,0,0,,
+886250,Vegas Infinite by PokerStars,1,1,0,0,,
+889510,SENRAN KAGURA Burst Re:Newal,1,1,0,0,1.0,1.0
+889910,Hell Pie,1,1,0,1,,
+890550,RUMBLE,1,1,0,0,,
+2756770,Tavern Manager Simulator,1,1,0,0,1.0,1.0
+2761240,Presidents Tower Defense,1,1,0,0,,
+2761940,Haunted Arcade,1,1,0,0,,
+2769210,Scarmonde,1,1,0,0,1.0,1.0
+2772990,Ghost Janitors,1,1,0,0,1.0,1.0
+2774550,骰子浪游者 Demo,1,1,0,0,,
+2776780,Blood Bar Tycoon,1,1,0,0,,
+2780690,Hidden Cats in Rio de Janeiro,1,1,0,0,,
+57690,Tropico 4,1,1,0,0,1.0,1.0
+57900,Duke Nukem Forever,1,1,0,0,,
+65540,Gothic 1 Classic,1,1,0,0,1.0,1.0
+65790,Arma: Cold War Assault,1,1,0,0,,
+2736860,The Bibites: Digital Life,1,1,0,0,1.0,1.0
+2737970,Mashiroiro Symphony HD -Love is Pure White-,1,1,0,1,,
+2751000,Prince of Persia The Lost Crown,1,1,0,1,,
+2753240,Dice Gambit: The First Act,1,1,0,0,1.0,1.0
+867210,Songs of Conquest,1,1,0,0,,
+868520,killer7,1,1,0,0,,
+870200,Juno: New Origins,1,1,0,0,,
+46480,Still Life,1,1,0,0,1.0,1.0
+46550,Post Mortem,1,1,0,0,1.0,1.0
+47540,Puzzle Quest 2,1,1,0,0,,
+48240,Anno 2070,1,1,0,0,1.0,1.0
+48800,Ship Simulator Extremes,1,1,0,0,1.0,1.0
+850190,Goat Simulator 3,1,1,0,0,,
+851640,Marble Race,1,1,0,0,1.0,1.0
+857980,Void Bastards,1,1,0,0,1.0,1.0
+858820,Tribes of Midgard,1,1,0,0,,
+860950,Mark of the Ninja: Remastered,1,1,0,0,1.0,1.0
+862480,The Spiral Scouts,1,1,0,0,1.0,1.0
+865610,Tails Noir,1,1,0,0,,
+866800,The Walking Dead: The Final Season,1,1,0,1,,
+405820,Turok,1,1,0,0,,
+405830,Turok 2: Seeds of Evil,1,1,0,0,,
+405900,Disgaea PC,1,1,0,0,,
+406150,Refunct,1,1,0,0,1.0,1.0
+406350,KartKraft,1,1,0,0,,
+408410,X-Morph: Defense,1,1,0,1,,
+841190,"Honey, I Joined a Cult",1,1,0,0,,
+842850,Newt One,1,1,0,0,1.0,1.0
+402560,Tabletopia,1,1,0,0,,
+403120,THE GAME OF LIFE,1,1,0,0,,
+403190,Planetbase,1,1,0,0,,
+403430,ARCADE GAME SERIES: GALAGA,1,1,0,1,,
+404410,Endless Sky,1,1,0,0,,
+405290,Charlie Murder,1,1,0,0,1.0,1.0
+405640,Pony Island,1,1,0,0,,
+405710,Staxel,1,1,0,0,1.0,1.0
+2804490,Pawn Simulator,1,1,0,0,1.0,1.0
+2807150,Worshippers of Cthulhu,1,1,0,0,1.0,1.0
+396900,GRIP: Combat Racing,1,1,0,0,1.0,1.0
+397740,Hylics,1,1,0,0,,
+397950,Clustertruck,1,1,0,0,1.0,1.0
+397960,Mystery Expedition: Prisoners of Ice,1,1,0,0,,
+400080,Out of Space,1,1,0,0,1.0,1.0
+400450,NeuroVoider,1,1,0,0,1.0,1.0
+2782530,Shrimp.io,1,1,0,0,,
+2786020,Vindefiant,1,1,0,0,,
+2788310,Twilight Survivors,1,1,0,0,1.0,1.0
+2790090,Sirocco,1,1,0,0,,
+2791180,Seraphim Slum,1,1,0,0,1.0,1.0
+2794180,Signal Control Simulator,1,1,0,0,1.0,1.0
+2794830,Cinnabunny,1,1,0,0,,
+2797340,Cat God Ranch,1,1,0,0,,
+809310,Sipho,1,1,0,0,1.0,1.0
+816090,Space Hulk: Deathwing - Enhanced Edition,1,1,0,0,,
+816490,Hidden Paws,1,1,0,0,,
+817130,WWE 2K19,1,1,0,0,,
+820520,Deceive Inc.,1,1,0,0,,
+824830,Corpse Party: Blood Drive,1,1,0,0,1.0,1.0
+826630,Iron Harvest,1,1,0,0,,
+829110,LEGO® DC Super-Villains,1,1,0,0,1.0,1.0
+2841770,Phantom Squad,1,1,0,0,,
+2842890,Kunitsu-Gami: Path of the Goddess - Demo,1,1,0,0,,
+2842990,MIMESIS Demo,1,1,0,0,,
+795420,The Darkside Detective: A Fumble in the Dark,1,1,0,0,1.0,1.0
+798510,SUPER DRAGON BALL HEROES WORLD MISSION,1,1,0,0,,
+803330,Destroy All Humans!,1,1,0,0,1.0,1.0
+804010,SteamWorld Quest: Hand of Gilgamech,1,1,0,0,,
+804270,Chex Quest HD,1,1,0,0,1.0,1.0
+2822370,Chocolate Factory Simulator,1,1,0,0,1.0,1.0
+2824230,last seen online,1,1,0,0,1.0,1.0
+2831340,Rabbit Hole,1,1,0,0,,
+2832330,Aeons Echo,1,1,0,0,,
+2833080,Slice & Dice Demo,1,1,0,0,,
+2834910,Rocksmith+,1,1,0,0,,
+2835530,Backrooms: Extractions,1,1,0,0,,
+2840190,Great God Grove,1,1,0,0,,
+843390,Vertigo 2,1,1,0,0,1.0,1.0
+2808730,Tormented Souls 2 Demo,1,1,0,0,,
+2811830,Ocean World: Eden Crafters Prologue,1,1,0,0,,
+2819550,Temtem: Swarm Demo,1,1,0,0,1.0,1.0
+2820360,The Adventures of Sir Kicksalot Demo,1,1,0,0,,
+2820820,Jotunnslayer: Hordes of Hel,1,1,0,0,1.0,1.0
+2821800,Drill Core,1,1,0,0,1.0,1.0
+2821920,Angeline Era Demo,1,1,0,0,,
+2897240,Puffin Planes,1,1,0,0,,
+32900,Restaurant Empire II,1,1,0,1,1.0,1.0
+33230,Assassin's Creed II,1,1,0,1,1.0,1.0
+33460,From Dust,1,1,0,0,1.0,1.0
+33600,Broken Sword 2 - the Smoking Mirror: Remastered (2010),1,1,0,0,1.0,1.0
+33610,Broken Sword 3 - the Sleeping Dragon (2003),1,1,0,0,1.0,1.0
+34000,Football Manager 2010,1,1,0,0,,
+34410,Death to Spies: Moment of Truth,1,1,0,0,1.0,1.0
+2878140,Gooba Ball,1,1,0,0,1.0,1.0
+2878710,Desvelado,1,1,0,0,1.0,1.0
+2879840,Escape Simulator 2,1,1,0,0,,
+2880730,AI2U: With You 'Til The End,1,1,0,0,,
+2882400,Wagotabi Demo,1,1,0,0,1.0,1.0
+2887870,Over The Top: WWI Playtest,1,1,0,0,,
+2888370,Cybersex: Lust Story,1,1,0,0,,
+2888830,DAISY THE SWIMMER,1,1,0,0,1.0,1.0
+2857980,Einstein's Cats,1,1,0,0,,
+2859200,Alex Hill: Whispers at White Oak Inn,1,1,0,0,1.0,1.0
+2861930,YASUKE: A Lost Descendant ALPHA Demo,1,1,0,0,1.0,1.0
+2864520,RKGK Demo,1,1,0,0,1.0,1.0
+2865700,JETRUNNER Demo,1,1,0,0,1.0,1.0
+2870570,Find 101 Doomers,1,1,0,0,,
+2873080,The NOexistenceN of you AND me,1,1,0,0,,
+2877950,Furry Hitler 2,1,1,0,0,,
+829280,Kaze and the Wild Masks,1,1,0,0,1.0,1.0
+832360,Hotel Magnate,1,1,0,0,1.0,1.0
+833360,Star Valor,1,1,0,0,1.0,1.0
+396750,EVERSPACE™,1,1,0,0,,
+396800,12 Labours of Hercules IV: Mother Nature,1,1,0,0,1.0,1.0
+2847380,Fallacy Quiz,1,1,0,0,,
+2854740,Nunholy,1,1,0,0,1.0,1.0
+2857000,refarm,1,1,0,0,,
+782250,Hush Hush - Only Your Love Can Save Them,1,1,0,0,,
+785890,Hexologic,1,1,0,0,1.0,1.0
+787860,Farming Simulator 19,1,1,0,0,,
+790060,The Void Rains Upon Her Heart,1,1,0,0,,
+790820,Valkyria Chronicles 4 Complete Edition,1,1,0,1,1.0,1.0
+791180,1 Screen Platformer,1,1,0,0,,
+792100,7 Billion Humans,1,1,0,0,1.0,1.0
+793350,Swarmlake,1,1,0,0,1.0,1.0
+770720,Hunt: Showdown 1896 (Test Server),1,1,0,0,,
+773370,Exo One,1,1,0,0,1.0,1.0
+773790,Ostriv,1,1,0,1,1.0,1.0
+774861,Project Winter,1,1,0,0,,
+774941,Squad - Public Testing,1,1,0,0,,
+775500,SCARLET NEXUS,1,1,0,0,1.0,1.0
+778700,Amorous,1,1,0,0,,
+781480,Tech Support: Error Unknown,1,1,0,0,1.0,1.0
+42670,Singularity,1,1,0,0,1.0,1.0
+42690,Call of Duty®: Modern Warfare® 3 (2011) - Multiplayer,1,1,0,0,,
+42960,Victoria II,1,1,0,1,,
+2900570,Dawnmaker Demo,1,1,0,0,1.0,1.0
+2903160,Midori no Kaori,1,1,0,0,,
+2904890,The Game of Sisyphus,1,1,0,0,,
+2908050,Catto's Post Office,1,1,0,0,1.0,1.0
+2915750,Crime or Punishment Demo,1,1,0,0,1.0,1.0
+35310,Clutch,1,1,0,0,,
+38400,Fallout,1,1,0,0,,
+38410,Fallout 2,1,1,0,0,,
+39190,Dungeon Siege,1,1,0,0,1.0,1.0
+40100,Supreme Commander 2,1,1,0,0,,
+40300,Risen,1,1,0,0,,
+41070,Serious Sam 3: BFE,1,1,0,0,1.0,1.0
+41700,S.T.A.L.K.E.R.: Call of Pripyat,1,1,0,0,1.0,1.0
+754530,IL-2 Sturmovik: Cliffs of Dover Blitz,1,1,0,0,,
+755410,Vengeful Rites,1,1,0,0,,
+758100,E-Startup,1,1,0,0,,
+758190,Dragon Cliff 龙崖,1,1,0,0,,
+758870,Kynseed,1,1,0,0,,
+760060,Mutant Year Zero: Road to Eden,1,1,0,0,,
+760160,Vampire: The Masquerade - Bloodhunt,1,1,0,0,1.0,1.0
+761350,Booth: A Dystopian Adventure,1,1,0,0,,
+745330,StrikeForce Kitty,1,1,0,0,1.0,1.0
+746850,Cloudpunk,1,1,0,0,1.0,1.0
+748300,Treasure Hunter Simulator,1,1,0,1,,
+748490,The Legend of Heroes: Trails of Cold Steel II,1,1,0,0,,
+750130,The Sinking City,1,1,0,0,,
+750920,Shadow of the Tomb Raider,1,1,0,0,1.0,1.0
+751630,After The Fall,1,1,0,0,1.0,1.0
+754500,Plutocracy,1,1,0,0,,
+2941730,Bloodthief Demo,1,1,0,0,,
+2942170,Cat Apocalypse,1,1,0,0,,
+2951770,Leap Year,1,1,0,0,,
+2953340,Eye Of The Summoner,1,1,0,0,,
+2957700,Sensei! I Like You So Much!,1,1,0,0,,
+2959610,Cabin Crew Life Simulator,1,1,0,0,1.0,1.0
+2960200,The Whims of the Gods Demo,1,1,0,0,,
+2963840,EA SPORTS FC™ 25 SHOWCASE,1,1,0,0,,
+2922150,Crime Simulator (DEMO),1,1,0,0,1.0,1.0
+2928940,Yarn Guardians,1,1,0,0,1.0,1.0
+2929170,MONOPOLY 2024,1,1,0,0,1.0,1.0
+2930540,Nautical Survival Demo,1,1,0,0,,
+2932960,A Merchant's Promise,1,1,0,0,,
+2935840,POOOOL,1,1,0,0,,
+2936450,Paper Sky Demo,1,1,0,0,,
+2939640,Broventure: The Wild Co-op,1,1,0,0,,
+417360,OnlyCans: Thirst Date,1,1,0,0,,
+418190,Helen's Mysterious Castle,1,1,0,0,1.0,1.0
+418340,RWBY: Grimm Eclipse,1,1,0,0,,
+418670,Pankapu,1,1,0,0,,
+420000,Home Design 3D,1,1,0,0,,
+420530,OneShot,1,1,0,0,1.0,1.0
+420560,Firefighting Simulator - The Squad,1,1,0,0,,
+421020,DiRT 4,1,1,0,0,1.0,1.0
+2995560,Wildkeepers Rising,1,1,0,0,,
+3005620,Drop Pockets,1,1,0,0,1.0,1.0
+3008200,PAPERHEAD EP0,1,1,0,0,,
+3014600,SEX Airlines 🔞✈️,1,1,0,0,,
+3015240,Phantom Line Playtest,1,1,0,0,,
+412880,Drift Streets Japan,1,1,0,0,,
+414870,Super Mega Baseball 2,1,1,0,0,1.0,1.0
+416610,The Growth Journey,1,1,0,0,,
+2967920,ShapeHero Factory Demo,1,1,0,0,1.0,1.0
+2969140,Checkout: Cashier Simulator,1,1,0,1,1.0,1.0
+2972990,ホロライブお宝マウンテン,1,1,0,0,,
+2984660,He is Coming Demo,1,1,0,0,,
+2986370,Food Delivery Simulator,1,1,0,1,1.0,1.0
+2986450,Metro Gravity,1,1,0,0,1.0,1.0
+2989820,Pocket Waifu: Desktop Pet,1,1,0,0,1.0,1.0
+2989950,The Bathhouse | 地獄銭湯 Restored Ver.,1,1,0,0,1.0,1.0
+761620,Beholder 2,1,1,0,0,,
+764790,The Messenger,1,1,0,0,,
+765410,Bean Battles,1,1,0,0,1.0,1.0
+765810,Mars Horizon,1,1,0,0,,
+765910,Leisure Suit Larry 6 - Shape Up Or Slip Out,1,1,0,0,,
+766570,Russian Fishing 4,1,1,0,0,,
+2963890,Expelled!,1,1,0,0,,
+2966850,Shotgun Cop Man,1,1,0,0,1.0,1.0
+711660,CHUCHEL,1,1,0,0,1.0,1.0
+714120,Little Misfortune,1,1,0,0,1.0,1.0
+716490,EXAPUNKS,1,1,0,0,,
+718850,Age of Wonders: Planetfall,1,1,0,0,1.0,1.0
+722730,Cogmind,1,1,0,0,,
+723270,Rumu,1,1,0,0,,
+725780,PLAY WITH ME,1,1,0,0,,
+726840,City Game Studio,1,1,0,0,1.0,1.0
+31130,Wallace & Gromit Ep 4: The Bogey Man,1,1,0,0,,
+31930,Nancy Drew: The White Wolf of Icicle Creek,1,1,0,1,,
+32450,LEGO® Indiana Jones™ 2: The Adventure Continues,1,1,0,0,,
+32800,The Lord of the Rings: War in the North,1,1,0,0,,
+3026410,CraftCraft Demo,1,1,0,0,1.0,1.0
+3027290,Full Fathom Demo,1,1,0,0,,
+3027930,Karate Survivor,1,1,0,0,1.0,1.0
+710920,Darksiders Genesis,1,1,0,0,1.0,1.0
+3021100,Five Hearts Under One Roof,1,1,0,0,,
+3021940,Critter Cove Demo,1,1,0,0,,
+22450,Hunted: The Demon's Forge,1,1,0,0,1.0,1.0
+23490,Tropico 3 - Steam Special Edition,1,1,0,0,,
+24240,PAYDAY: The Heist,1,1,0,0,1.0,1.0
+24960,Battlefield: Bad Company™ 2,1,1,0,0,1.0,1.0
+25000,Overgrowth,1,1,0,0,,
+26800,Braid,1,1,0,0,,
+422970,Devil Daggers,1,1,0,0,1.0,1.0
+424840,Little Nightmares,1,1,0,0,,
+736850,We. The Revolution,1,1,0,0,1.0,1.0
+738520,Breathedge,1,1,0,0,,
+738540,Tales of Vesperia: Definitive Edition,1,1,0,0,1.0,1.0
+742420,Saints Row,1,1,0,0,,
+744190,Rusty Lake Paradise,1,1,0,0,,
+3017450,Dirty League,1,1,0,0,,
+3068300,Katawa Shoujo,1,1,0,0,,
+3069330,STRIKER! Demo,1,1,0,0,,
+3075800,Subterranauts,1,1,0,0,,
+3079970,Airport X-Ray Simulator,1,1,0,0,1.0,1.0
+680380,Night Call,1,1,0,0,,
+680980,HEADLINER,1,1,0,0,1.0,1.0
+681280,Descenders,1,1,0,0,1.0,1.0
+685240,Paradiddle,1,1,0,0,,
+3055250,Gothic Clicker,1,1,0,0,1.0,1.0
+3061650,Frogs,1,1,0,0,,
+3062740,Once Upon a Galaxy,1,1,0,0,1.0,1.0
+3062970,Fishlike,1,1,0,0,1.0,1.0
+3063040,Click Painter,1,1,0,1,1.0,1.0
+3064030,Whimside,1,1,0,0,1.0,1.0
+3064420,Innocence Or Money | Season 2 | Episode 1,1,1,0,0,1.0,1.0
+3065170,Monster Hunter Wilds Beta test,1,1,0,0,,
+3037090,Storage Hunter Simulator Demo,1,1,0,0,,
+3040220,Captain Blood,1,1,0,1,,
+3043710,Diplomacy is Not an Option: Shareware,1,1,0,0,1.0,1.0
+3045010,PandaBomber,1,1,0,0,,
+3045310,Beatblock Demo,1,1,0,0,,
+3046570,VoiceAttack 2 Demo,1,1,0,0,1.0,1.0
+3051280,Haven & Hearth,1,1,0,0,,
+3052830,Aim Assault Demo,1,1,0,0,1.0,1.0
+730840,Burger Shop,1,1,0,0,,
+732690,FIVE NIGHTS AT FREDDY'S: HELP WANTED,1,1,0,0,1.0,1.0
+735280,EMERGENCY 20,1,1,0,0,1.0,1.0
+736190,Chinese Parents,1,1,0,0,1.0,1.0
+410900,Forts,1,1,0,0,1.0,1.0
+411960,TY the Tasmanian Tiger,1,1,0,0,,
+412460,Villagers,1,1,0,0,,
+3035500,Fantasy Map Simulator,1,1,0,0,,
+3136700,Orbo's Exodus Demo,1,1,0,0,,
+3139570,Co-op Kaiju Horror Cooking,1,1,0,0,1.0,1.0
+3140120,Wordatro!,1,1,0,0,,
+3145320,Elements and Build,1,1,0,0,,
+3145660,Warborne Above Ashes (Playtest),1,1,0,0,,
+3150290,Laura of Reigetsu Demo,1,1,0,0,1.0,1.0
+3153020,Skatehouse,1,1,0,0,1.0,1.0
+3153440,The Berlin Apartment Demo,1,1,0,0,1.0,1.0
+3110070,Fever Meme,1,1,0,0,1.0,1.0
+3110830,Bobo Bay Demo,1,1,0,0,1.0,1.0
+3112070,Train Station Project Demo,1,1,0,0,1.0,1.0
+3121590,Shadows of Chroma Tower Playtest,1,1,0,0,,
+3125250,STORROR Parkour Pro,1,1,0,0,,
+3126150,BOKURA: planet,1,1,0,0,,
+3126530,Jupiter Hell Classic,1,1,0,0,1.0,1.0
+3133060,Gnomes,1,1,0,0,1.0,1.0
+703860,GRID (2019),1,1,0,0,,
+3083300,Proverbs,1,1,0,1,1.0,1.0
+3086060,Date Banger,1,1,0,0,1.0,1.0
+3087650,A Shelter Full of Cats,1,1,0,0,1.0,1.0
+3094480,Bad Cheese,1,1,0,0,1.0,1.0
+3099840,君と彼女のリリィヴァガンザ,1,1,0,0,,
+3107070,THE JOY OF CREATION Demo,1,1,0,0,,
+3107330,Nodebuster,1,1,0,0,1.0,1.0
+688130,Pogostuck: Rage With Your Friends,1,1,0,0,,
+690040,SUPERHOT: MIND CONTROL DELETE,1,1,0,0,,
+692840,Underworld Ascendant,1,1,0,0,,
+694500,Army Men RTS,1,1,0,0,1.0,1.0
+699170,Fell Seal: Arbiter's Mark,1,1,0,0,1.0,1.0
+700920,Placement,1,1,0,0,1.0,1.0
+701470,TTV2,1,1,0,0,,
+703500,ReThink | Evolved,1,1,0,0,1.0,1.0
+671210,FINAL FANTASY XV WINDOWS EDITION PLAYABLE DEMO,1,1,0,0,1.0,1.0
+671440,Rise of Industry,1,1,0,0,,
+673130,AMID EVIL,1,1,0,0,,
+673610,Airport CEO,1,1,0,0,,
+673750,Super Bunny Man,1,1,0,0,1.0,1.0
+673850,Neofeud,1,1,0,0,,
+678800,SAS: Zombie Assault 4,1,1,0,0,1.0,1.0
+3182460,Warlord: Awaji Demo,1,1,0,0,,
+655730,This Strange Realm Of Mine,1,1,0,0,,
+657120,Flix and Chill 2: Millennials,1,1,0,0,1.0,1.0
+657240,Tracks - The Train Set Game,1,1,0,0,1.0,1.0
+658700,V-Rally 4,1,1,0,0,1.0,1.0
+659300,Super Farming Boy,1,1,0,0,1.0,1.0
+666570,Infectonator 3: Apocalypse,1,1,0,0,1.0,1.0
+667530,Drunken Wrestlers 2,1,1,0,0,,
+670290,Real Pool 3D - Poolians,1,1,0,0,,
+3167540,Not Monday Cafe,1,1,0,0,,
+3168290,Runeborn Demo,1,1,0,0,1.0,1.0
+3173560,Anomalous Coffee Machine,1,1,0,0,,
+3176190,Sips and Sonnets,1,1,0,0,1.0,1.0
+3176210,Emissary Zero Demo,1,1,0,0,,
+3178350,WARRIORS: Abyss,1,1,0,0,,
+652190,Emily Wants to Play Too,1,1,0,0,,
+654990,Dude Simulator,1,1,0,0,,
+3154560,Apogea Playtest,1,1,0,0,,
+3155280,Divine Dynamo Flamefrit Demo,1,1,0,0,1.0,1.0
+3155430,FIND ALL 5: Vikings,1,1,0,0,1.0,1.0
+3158480,Hotel Owner Simulator,1,1,0,0,,
+3159570,Lynked: Banner of the Spark,1,1,0,0,,
+3163250,44 Hidden Naomis Demo,1,1,0,0,,
+3165140,Cats & Dice Demo,1,1,0,0,,
+3165680,Avakin Life,1,1,0,0,1.0,1.0
+437250,A House of Many Doors,1,1,0,0,1.0,1.0
+438140,Star Realms,1,1,0,0,1.0,1.0
+438820,Hyper Box,1,1,0,0,,
+440420,True Fear: Forsaken Souls Part 1,1,1,0,0,1.0,1.0
+441960,American Truck Simulator Demo,1,1,0,0,1.0,1.0
+442070,Drawful 2,1,1,0,0,1.0,1.0
+442120,Pinball FX3,1,1,0,0,,
+645730,RESONANCE OF FATE™/END OF ETERNITY™ 4K/HD EDITION,1,1,0,0,,
+22310,Rogue Warrior,1,1,0,0,,
+3187030,Satisfactory Modeler,1,1,0,0,1.0,1.0
+3191990,Tiny House Simulator,1,1,0,0,1.0,1.0
+428550,Momodora: Reverie Under the Moonlight,1,1,0,0,,
+428690,Youtubers Life,1,1,0,0,1.0,1.0
+429790,AdventureQuest 3D,1,1,0,0,1.0,1.0
+434260,My Name is Mayo,1,1,0,0,1.0,1.0
+435400,Hidden Folks,1,1,0,0,1.0,1.0
+17480,Command & Conquer™ Red Alert™ 3,1,1,0,0,1.0,1.0
+18050,DeathSpank: Thongs Of Virtue,1,1,0,0,,
+20500,Red Faction: Guerrilla Steam Edition,1,1,0,0,,
+20570,"Warhammer 40,000: Dawn of War II - Chaos Rising",1,1,0,0,,
+20920,The Witcher 2: Assassins of Kings Enhanced Edition,1,1,0,0,1.0,1.0
+21010,Watchmen: The End Is Nigh,1,1,0,0,1.0,1.0
+21100,F.E.A.R. 3,1,1,0,0,1.0,1.0
+21130,LEGO® Harry Potter: Years 1-4,1,1,0,0,1.0,1.0
+3182520,Into the Dead: Our Darkest Days Demo,1,1,0,0,,
+13570,Tom Clancy's Splinter Cell: Chaos Theory,1,1,0,0,,
+15120,Tom Clancy's Rainbow Six: Vegas 2,1,1,0,0,,
+15320,IL-2 Sturmovik: 1946,1,1,0,0,,
+15740,Oddworld: Munch's Oddysee,1,1,0,0,,
+16450,F.E.A.R. 2: Project Origin,1,1,0,0,1.0,1.0
+16700,Stronghold Crusader Extreme HD,1,1,0,0,1.0,1.0
+17470,Dead Space (2008),1,1,0,0,1.0,1.0
+628960,Journey to Alien Worlds,1,1,0,0,,
+633460,Tannenberg,1,1,0,0,,
+635850,Sentience: The Android's Tale,1,1,0,0,,
+637100,Sonic Forces,1,1,0,1,1.0,1.0
+639490,Umineko When They Cry - Answer Arcs,1,1,0,0,,
+640590,The LEGO® NINJAGO® Movie Video Game,1,1,0,0,,
+3258200,Conquest Dark Demo,1,1,0,0,,
+3260280,Towa and the Guardians of the Sacred Tree Demo,1,1,0,0,1.0,1.0
+3256650,Foundation Demo,1,1,0,0,,
+618630,Astral Traveler,1,1,0,0,,
+619390,Oddworld: Soulstorm Enhanced Edition,1,1,0,0,,
+619910,Just Cause™ 3: Multiplayer Mod,1,1,0,0,,
+624690,NEXT JUMP: Shmup Tactics,1,1,0,0,,
+625960,Stoneshard,1,1,0,0,,
+628760,The Adventurer - Episode 1: Beginning of the End,1,1,0,0,,
+628800,Super Hydorah,1,1,0,0,,
+3215870,Dreadway Playtest,1,1,0,0,,
+3227140,Supersize My Heart,1,1,0,0,,
+3232610,Bendy: Lone Wolf,1,1,0,0,1.0,1.0
+3233760,Renown Playtest,1,1,0,0,,
+3245100,Critter Café Demo,1,1,0,0,1.0,1.0
+3246380,RANDOMAX Demo,1,1,0,0,1.0,1.0
+3254080,THE HALLWAY Demo,1,1,0,0,,
+3256480,As We Descend Demo,1,1,0,0,,
+647830,LEGO® MARVEL Super Heroes 2,1,1,0,0,,
+649640,Ashes Cricket,1,1,0,0,,
+650700,Yume Nikki,1,1,0,0,,
+3194550,Bao Bao's Cozy Laundromat,1,1,0,0,,
+3208560,Trainatic,1,1,1,0,1.0,1.0
+3211680,Tobacco Shop Simulator,1,1,0,0,1.0,1.0
+3211690,Tobacco Shop Simulator: Prologue,1,1,0,0,1.0,1.0
+3213920,13Z Playtest,1,1,0,0,,
+603850,Age of History II,1,1,0,0,,
+604010,Chimpology,1,1,0,0,,
+605740,Flashing Lights,1,1,0,0,,
+607260,McOsu,1,1,0,0,,
+609150,STAR OCEAN™ - THE LAST HOPE™ - 4K & Full HD Remaster,1,1,0,1,1.0,1.0
+609920,Hotshot Racing,1,1,0,0,,
+611360,Video Horror Society,1,1,0,0,,
+611710,Kaiju Big Battel: Fighto Fantasy,1,1,0,1,,
+3298460,Pushing it! Together - Sisyphus Co-op,1,1,0,0,,
+3298720,Fish Shop Simulator,1,1,0,0,1.0,1.0
+3300410,Garten of Banban 0,1,1,0,0,,
+3304670,Acts of Blood Demo,1,1,0,0,,
+600480,Megaquarium,1,1,0,1,,
+601430,The Evil Within 2,1,1,0,0,,
+602320,Train Valley 2,1,1,0,0,,
+603530,A Robot Named Fight,1,1,0,0,1.0,1.0
+3275500,FATAL FURY: City of the Wolves Open Beta Test,1,1,0,0,,
+3281900,The Cleaning Game,1,1,0,0,,
+3286700,Eros Raiders,1,1,0,0,,
+3287300,Bit-cremental: Fishistry,1,1,0,0,1.0,1.0
+3288180,Tales Beyond The Tomb - Pineville Night Stalker,1,1,0,0,,
+3288300,Dark Fairy Tale: Dreamland Survivors,1,1,0,0,,
+3290600,Cottonville,1,1,0,0,,
+3290710,RATSHAKER™,1,1,0,0,,
+3263370,FART BUBBLE DX,1,1,0,0,,
+3267910,Primordialis Demo,1,1,0,0,1.0,1.0
+3269860,Locomotive 115,1,1,0,0,,
+3271080,Mister Antonio,1,1,0,0,1.0,1.0
+3271420,Insider Trading Demo,1,1,0,0,,
+3272300,Yasuke Simulator,1,1,0,0,,
+3272690,Seasonala Cemetery,1,1,0,0,1.0,1.0
+3273570,Darkwater Demo,1,1,0,0,,
+454650,DRAGON BALL XENOVERSE 2,1,1,0,0,1.0,1.0
+456670,Hand of Fate 2,1,1,0,0,,
+456750,The Room Three,1,1,0,0,,
+457420,Surgeon Simulator VR: Meet The Medic,1,1,0,0,1.0,1.0
+457550,Bigscreen Beta,1,1,0,0,,
+593150,Ooblets,1,1,0,0,,
+3359480,Model Casting,1,1,0,0,,
+3361040,Lost Skies Demo,1,1,0,0,,
+3354750,skate.,1,1,0,0,1.0,1.0
+448560,Mind Games,1,1,0,0,,
+448850,Overload,1,1,0,0,,
+449160,Land it Rocket,1,1,0,0,,
+450950,Danmaku Unlimited 3,1,1,0,0,1.0,1.0
+451570,Demetrios - The BIG Cynical Adventure,1,1,0,0,1.0,1.0
+452060,Caveblazers,1,1,0,0,1.0,1.0
+454080,Burst,1,1,0,0,,
+3334710,Pro Wrestler Story,1,1,0,0,,
+3342860,BRAINDEAD Demo,1,1,0,0,,
+3343590,FIND ALL: Christmas,1,1,0,0,1.0,1.0
+3346170,Perimbó,1,1,0,0,,
+3351870,Microvania Demo,1,1,0,0,1.0,1.0
+3352550,Like a Dragon: Pirate Yakuza in Hawaii Demo,1,1,0,0,,
+3353360,Desktop Survivors 98 Demo,1,1,0,0,,
+3353860,Exo-Calibre,1,1,0,0,,
+612720,SAELIG,1,1,0,0,1.0,1.0
+614570,Dishonored®: Death of the Outsider™,1,1,0,0,1.0,1.0
+3306030,Fruit Stand Fortune,1,1,0,0,,
+3313970,Lern Island Letters,1,1,0,0,,
+3317910,Heroes of Valor Playtest,1,1,0,0,,
+3320800,Book Bound,1,1,0,0,,
+3326640,A Merchant's Promise Demo,1,1,0,0,,
+3327470,Cinemaster Cinema Simulator,1,1,0,0,,
+583270,Cosmic Express,1,1,0,0,1.0,1.0
+583470,The End Is Nigh,1,1,0,0,,
+585420,Trailmakers,1,1,0,1,1.0,1.0
+585690,Minimalism,1,1,0,0,1.0,1.0
+586130,Survival Driver,1,1,0,0,,
+588030,Derail Valley,1,1,0,1,1.0,1.0
+589730,Tyd wag vir Niemand,1,1,0,0,,
+591460,Parkasaurus,1,1,0,0,,
+3414600,Tropical Monster Girls Demo,1,1,0,0,1.0,1.0
+3415000,神圣战歌,1,1,0,0,,
+3417120,Lakeside Bar,1,1,0,0,1.0,1.0
+578620,GORN,1,1,0,0,,
+580200,Yonder: The Cloud Catcher Chronicles,1,1,0,0,1.0,1.0
+581630,Sword With Sauce,1,1,0,1,,
+582550,Passpartout: The Starving Artist,1,1,0,0,,
+583090,SeaBed,1,1,0,1,1.0,1.0
+3391350,WHITE CHOCOLATE,1,1,0,0,,
+3392420,GeckoShop,1,1,0,0,,
+3393740,Firefly Village,1,1,0,0,1.0,1.0
+3399960,Fish to Dish: Idle Sushi,1,1,0,0,1.0,1.0
+3401490,Replicube,1,1,0,0,1.0,1.0
+3404930,FREEZIA Demo,1,1,0,0,1.0,1.0
+3411050,3D Escape Room: Detective Story,1,1,0,0,1.0,1.0
+3413740,Deliver At All Costs Demo,1,1,0,0,,
+3362820,Exoborne Playtest,1,1,0,0,1.0,1.0
+3363690,Phantom Squad Demo,1,1,0,0,,
+3365900,"Oh, Bugger!",1,1,0,0,,
+3366190,Monaco 2 Demo,1,1,0,0,,
+3373670,Dice People,1,1,0,0,,
+3378390,Rekindled Trails Demo,1,1,0,0,,
+3382220,OVERDOSE,1,1,0,0,,
+3387180,Robes & Wrinkles,1,1,0,0,,
+552700,WORLD OF FINAL FANTASY,1,1,0,0,,
+554000,Crypt of the NecroDancer: AMPLIFIED,1,1,0,0,1.0,1.0
+554620,Life is Strange: Before the Storm,1,1,0,0,,
+555950,Danganronpa Another Episode: Ultra Despair Girls,1,1,0,0,,
+557340,My Friend Pedro,1,1,0,0,,
+558230,Elsword Free-to-Play,1,1,0,0,1.0,1.0
+558990,Opus Magnum,1,1,0,0,1.0,1.0
+559650,Witch It,1,1,0,0,,
+3444480,Nebulock,1,1,0,0,,
+3445320,Tower of Babel: Survivors of Chaos (Demo),1,1,0,0,,
+3446190,Hatsune Miku Logic Paint S+,1,1,0,0,1.0,1.0
+3446200,Sharks and Minnows,1,1,0,0,,
+3448280,Gothic 1 Remake - Demo (Nyras Prologue),1,1,0,0,,
+3449040,Machick 2,1,1,0,0,1.0,1.0
+3451380,Game of Grass,1,1,0,0,1.0,1.0
+3452270,Secret Paws - Cozy Offices,1,1,0,0,1.0,1.0
+3430450,Zombie Graveyard Simulator,1,1,0,0,1.0,1.0
+3434070,Concentration Required,1,1,0,0,,
+3436440,Whimside Demo,1,1,0,0,,
+3438330,Firefly Village Demo,1,1,0,0,1.0,1.0
+3439000,The Candle,1,1,0,0,,
+3440980,It's Raining Acorn!,1,1,0,0,,
+3442120,Book Bound Demo,1,1,0,0,1.0,1.0
+3442630,BOKURA: planet  Special Demo,1,1,0,0,,
+591790,BREACH IT,1,1,0,0,,
+445110,Tasty Planet: Back for Seconds,1,1,0,0,,
+445190,Expeditions: Viking,1,1,0,0,,
+448080,Fibbage XL,1,1,0,0,,
+3421320,Leadlight,1,1,0,0,1.0,1.0
+3424330,Tower Wizard Demo,1,1,0,0,,
+3426480,GeckoShop Playtest,1,1,0,0,,
+3428320,オルト・ブレイズ体験版,1,1,0,0,1.0,1.0
+3465460,Let Them Trade Demo,1,1,0,0,,
+3466550,Gemporium Demo,1,1,0,0,1.0,1.0
+3468980,METAL EDEN Demo 2025,1,1,0,0,1.0,1.0
+3469820,Cipheur,1,1,0,0,1.0,1.0
+3472040,NBA 2K26,1,1,0,0,1.0,1.0
+3472400,PHASE ZERO Demo,1,1,0,0,1.0,1.0
+3472550,The Mr. Rabbit Magic Show,1,1,0,0,,
+3473500,幻想神域 - 源神啟動,1,1,0,0,,
+12810,Overlord II,1,1,0,0,,
+13250,Unreal Gold,1,1,0,0,1.0,1.0
+13520,Far Cry,1,1,0,0,1.0,1.0
+3455150,Gal Guardians: Servants of the Dark Demo,1,1,0,0,,
+3456560,Cubic Odyssey Demo,1,1,0,0,1.0,1.0
+3460890,Mushroom Hunter Simulator Demo,1,1,0,0,1.0,1.0
+3462260,Aethermancer Demo,1,1,0,0,,
+3462440,Solasta II Demo,1,1,0,0,,
+572410,Steel Division: Normandy 44,1,1,0,0,1.0,1.0
+573100,Battlefleet Gothic: Armada 2,1,1,0,0,1.0,1.0
+577890,Arena: Blood on the Sand VR,1,1,0,0,,
+8850,BioShock 2,1,1,0,0,1.0,1.0
+9880,Champions Online,1,1,0,0,1.0,1.0
+10110,Space Quest Collection,1,1,0,0,,
+12100,Grand Theft Auto III,1,1,0,0,,
+12360,FlatOut: Ultimate Carnage Collector's Edition,1,1,0,0,1.0,1.0
+560710,Leap Up no jutsu,1,1,0,0,,
+563320,Mountain Trap: The Manor of Memories,1,1,0,0,,
+563330,Mountain Trap 2: Under the Cloak of Fear,1,1,0,0,,
+564230,Fire Pro Wrestling World,1,1,0,0,,
+564310,Serious Sam Fusion 2017 (beta),1,1,0,0,,
+567380,Heartbound,1,1,0,0,1.0,1.0
+568090,Tattletail,1,1,0,0,,
+569860,Thimbleweed Park,1,1,0,0,1.0,1.0
+547820,Kitten Squad,1,1,0,0,,
+549260,Alwa's Awakening,1,1,0,0,,
+549860,One Night Stand,1,1,0,0,1.0,1.0
+551170,Onmyoji,1,1,0,1,,
+551770,ECHO,1,1,0,0,1.0,1.0
+552080,IronWolf VR,1,1,0,0,,
+3499580,Streetdog BMX Demo,1,1,0,0,,
+3508770,Haydee 3,1,1,0,1,,
+536220,The Walking Dead: A New Frontier,1,1,0,1,,
+538680,The Legend of Heroes: Trails of Cold Steel,1,1,0,0,,
+540900,Nuclear Contingency,1,1,0,0,,
+541670,Disney Infinity 3.0: Gold Edition,1,1,0,0,1.0,1.0
+542930,Painted Memories,1,1,0,0,,
+544550,Stationeers,1,1,0,0,1.0,1.0
+544610,Battlestar Galactica Deadlock,1,1,0,0,,
+547050,RYB,1,1,0,0,1.0,1.0
+3499540,COMBOLITE,1,1,0,0,1.0,1.0
+523000,Princess Maker 2 Refine,1,1,0,0,,
+523780,Emily is Away Too,1,1,0,0,1.0,1.0
+525190,The Construct,1,1,0,0,,
+527710,Crown Champion: Legends of the Arena,1,1,0,0,,
+529590,"Please, Don't Touch Anything 3D",1,1,0,0,,
+530320,Wandersong,1,1,0,1,,
+530930,Soulblight,1,1,0,0,,
+3477260,Demon Tides Demo,1,1,0,0,,
+3477660,Replicube Demo,1,1,0,0,,
+3478700,The Children of Clay,1,1,0,0,,
+3487800,Tower Dominion Demo,1,1,0,0,,
+3490390,Sandustry Demo,1,1,0,0,,
+3490770,Wartorn Demo,1,1,0,0,,
+3498190,gogh: Focus with Your Avatar Demo,1,1,0,0,,
+3498990,"Ship, Inc. Demo",1,1,0,0,,
+470270,Tribal Pass,1,1,0,0,,
+470780,She Remembered Caterpillars,1,1,0,0,1.0,1.0
+471810,Death Squared,1,1,0,0,1.0,1.0
+475190,Scanner Sombre,1,1,0,0,1.0,1.0
+476620,Call of Duty: WWII - Multiplayer,1,1,0,0,,
+477740,Zero Escape: The Nonary Games,1,1,0,1,1.0,1.0
+520950,DRIFT CE,1,1,0,0,1.0,1.0
+521350,Use Your Words,1,1,0,0,,
+3544080,Analog - Skin off,1,1,0,0,,
+3546440,Rentlord,1,1,0,0,,
+461040,PICO PARK:Classic Edition,1,1,0,0,,
+462780,Darksiders Warmastered Edition,1,1,0,0,1.0,1.0
+464060,RUINER,1,1,0,0,,
+466160,Arelite Core,1,1,0,0,,
+466500,35MM,1,1,0,0,,
+469600,Legion TD 2,1,1,0,0,,
+3531260,Superhero Simulator,1,1,0,0,1.0,1.0
+3532140,Super 10 Pin Demo,1,1,0,0,1.0,1.0
+3532440,Feral Metaverse Demo,1,1,0,0,,
+3534350,Dungeon Warfare 3 Demo,1,1,0,0,1.0,1.0
+3535720,Restaurats Playtest,1,1,0,0,,
+3536130,Monster Prom 4: Monster Con - Demo,1,1,0,0,,
+3540150,Momento Playtest,1,1,0,0,1.0,1.0
+3543720,FIND ALL: Bunker,1,1,0,0,1.0,1.0
+3510670,Plant Nursery Simulator Demo,1,1,0,0,1.0,1.0
+3511800,Brew Demo,1,1,0,0,1.0,1.0
+3512680,Astro Prospector Prologue,1,1,0,0,1.0,1.0
+3513550,奥术扳机 Demo,1,1,0,0,1.0,1.0
+3521430,Cats & Cups Demo,1,1,0,0,1.0,1.0
+3523330,Brickadia Demo,1,1,0,0,,
+3524160,Crescent Tower,1,1,0,0,1.0,1.0
+3530640,Pecking Order,1,1,0,0,,
+3587600,Nightingale Demo,1,1,0,0,,
+3589100,HUNTER×HUNTER NEN×IMPACT Demo,1,1,0,0,,
+3592280,Easy Delivery Co. Demo,1,1,0,0,,
+3595270,Call of Duty®: Modern Warfare® III,1,1,0,0,1.0,1.0
+3599480,WonderLang Polyglot,1,1,0,0,1.0,1.0
+3600750,Compensation Not Guaranteed Demo,1,1,0,0,1.0,1.0
+3605110,The Lonesome Guild Demo,1,1,0,0,,
+3608380,Frosthaven Demo,1,1,0,1,,
+3575780,Death of a Dungslinger Demo,1,1,0,0,,
+3576170,Vindictus: Defying Fate Demo,1,1,0,0,,
+3577060,World War Legion,1,1,0,0,1.0,1.0
+3579380,Pestilence Demo,1,1,0,0,,
+3585630,this game will end in 205 clicks.,1,1,0,0,1.0,1.0
+3585800,Keep Digging,1,1,0,0,1.0,1.0
+3587140,Ark Re:Code,1,1,0,0,1.0,1.0
+3587580,Snakecremental Demo,1,1,0,0,,
+3562850,Naica,1,1,0,0,,
+3564440,Nitro Battle Racing,1,1,0,0,,
+3566610,Age of War,1,1,0,0,,
+3567950,彩云物语 Demo,1,1,0,0,,
+3568660,Flick Shot Rogues Demo,1,1,0,0,,
+3570830,Scriptorium: Master of Manuscripts Playtest,1,1,0,0,,
+3571530,Channel Surfing,1,1,0,1,1.0,1.0
+3571550,Rentlord Demo,1,1,0,0,,
+521890,Hello Neighbor,1,1,0,0,1.0,1.0
+3547900,Solo Leveling: ARISE OVERDRIVE Demo,1,1,0,0,,
+3548320,Paper Trails: A Scrapbooking Story Demo,1,1,0,0,1.0,1.0
+3548990,Kill The Skeletons,1,1,0,0,,
+3554020,Hexbound,1,1,0,0,1.0,1.0
+3555320,How was your Day? Demo,1,1,0,0,,
+3556350,DRAFTYCAR 2,1,1,0,0,1.0,1.0
+3560030,Cataclysm: The Last Generation,1,1,0,0,,
+506840,The Dungeons of Castle Madness,1,1,0,0,,
+507490,Ashes of the Singularity: Escalation,1,1,0,0,1.0,1.0
+509580,The Lord of the Rings: Adventure Card Game - Definitive Edition,1,1,0,0,,
+510540,Long Gone Days,1,1,0,0,1.0,1.0
+511230,The Last,1,1,0,0,,
+511470,Glass Masquerade,1,1,0,0,,
+513930,J.U.R : Japan Underground Racing,1,1,0,0,,
+514900,Observer,1,1,0,0,,
+497080,Construct: Escape the System,1,1,0,0,,
+497730,The Wardrobe,1,1,0,0,1.0,1.0
+498240,Batman - The Telltale Series,1,1,0,0,,
+502910,The Return Home Remastered,1,1,0,0,,
+503620,Fictorum,1,1,0,1,,
+504370,Battlerite,1,1,0,0,1.0,1.0
+505170,Carmageddon: Max Damage,1,1,0,0,1.0,1.0
+505730,Holy Potatoes! We’re in Space?!,1,1,0,0,,
+3627870,卡牌店模拟器 多人联机版 试玩版,1,1,0,0,,
+3629400,Loophole,1,1,0,0,1.0,1.0
+3632190,SignalDemo,1,1,0,0,,
+493840,Marvel vs. Capcom: Infinite,1,1,0,0,,
+494150,The Thrill of the Fight,1,1,0,0,,
+495140,NARUTO: Ultimate Ninja STORM,1,1,0,0,,
+496460,Life is Feudal: Forest Village,1,1,0,0,1.0,1.0
+496640,Strange Night,1,1,0,0,,
+3609770,Sejm The Game Demo,1,1,0,0,,
+3612530,VOID/BREAKER Demo,1,1,0,0,,
+3612640,Infiniclick,1,1,0,0,,
+3614100,Accretion,1,1,0,0,,
+3615160,Teddy's Haven,1,1,0,0,1.0,1.0
+3616590,Expedition: Into Darkness Playtest,1,1,0,0,,
+3620010,Dinkum Demo,1,1,0,0,1.0,1.0
+3625510,Cozy Sanctuary Demo,1,1,0,0,1.0,1.0
+3696680,Chrono Gear: Warden of Time Demo,1,1,0,0,,
+3697950,Scratchers,1,1,0,0,,
+3699750,Pair A Dice Demo,1,1,0,0,,
+3701470,World of Warships: Legends Closed Beta,1,1,0,0,1.0,1.0
+3702930,Bum: Revenge,1,1,0,0,1.0,1.0
+3704280,Reflections of the void Demo,1,1,0,0,1.0,1.0
+3708040,BULLET YEETERS Demo,1,1,0,0,,
+3709490,Star Clicker Odyssey,1,1,0,0,,
+3671640,The Trolley Solution Demo,1,1,0,0,,
+3675960,Mighty Miners Demo,1,1,1,0,1.0,1.0
+3676860,After Inc: Revival Demo,1,1,0,0,,
+3680610,Starlight Re:Volver Demo,1,1,0,0,,
+3685470,Struggle Demo,1,1,0,0,,
+3686530,Cast n Chill Demo,1,1,0,0,,
+3689520,Bioprototype,1,1,0,0,,
+3694200,GODBREAKERS Demo,1,1,0,0,1.0,1.0
+3642750,Entropia Universe,1,1,0,0,1.0,1.0
+3648570,Klostyn Demo,1,1,0,0,,
+3649970,Lane Hunters Demo,1,1,0,0,,
+3650620,Barn Quest,1,1,0,0,1.0,1.0
+3659280,Off The Grid,1,1,0,0,,
+3660900,Rogue Scum,1,1,0,0,,
+3664010,Drift Legends 2,1,1,0,0,1.0,1.0
+3670000,Moonlighter 2: The Endless Vault Demo,1,1,0,0,,
+515180,Bus Simulator 18,1,1,0,0,,
+517790,Caesar 3,1,1,0,0,,
+3636440,Click To Continue,1,1,0,0,1.0,1.0
+3637730,FIND ALL 8: The road to the Maya,1,1,0,0,1.0,1.0
+3638700,inKonbini Demo,1,1,0,0,,
+3641420,Magecraft: Spellbuilding,1,1,0,0,1.0,1.0
+3641940,The Count of Monte Clicker,1,1,0,0,1.0,1.0
+3642470,DUNGEON SLASHER Demo,1,1,0,0,1.0,1.0
+3789400,Anthro Heat Demo,1,1,0,0,,
+3801000,Ved:疗愈所 Playtest,1,1,0,0,1.0,1.0
+3805710,Treasure Tiger,1,1,0,0,1.0,1.0
+3808460,Bird Game,1,1,0,0,,
+3748570,Organized Inside Demo,1,1,0,0,1.0,1.0
+3749450,Gears of War: Reloaded Beta,1,1,0,1,,
+3749710,Terra Firma 2 Demo,1,1,0,0,1.0,1.0
+3765570,STUNTBOOST Demo,1,1,0,0,1.0,1.0
+2640,Call of Duty: United Offensive,1,1,0,0,1.0,1.0
+2710,Act of War: Direct Action,1,1,0,0,,
+3773880,Dfiance Demo,1,1,0,0,,
+3777270,Lots of Cats on an Adventure,1,1,0,0,1.0,1.0
+3778410,DECON Protocol,1,1,0,0,1.0,1.0
+3779600,Batta? Batta!,1,1,0,0,,
+3780460,WRAITH OPS Playtest,1,1,0,0,1.0,1.0
+3781820,Outhold Demo,1,1,0,0,,
+3700,Sniper Elite,1,1,0,0,1.0,1.0
+3720,Evil Genius,1,1,0,1,,
+629,Portal 2 Authoring Tools,1,1,0,0,1.0,1.0
+630,Alien Swarm,1,1,0,0,,
+1300,SiN Episodes: Emergence,1,1,0,0,,
+1520,DEFCON,1,1,0,0,,
+2100,Dark Messiah of Might & Magic Single Player,1,1,0,0,1.0,1.0
+380,Half-Life 2: Episode One,1,1,0,0,,
+481510,Night in the Woods,1,1,0,0,1.0,1.0
+482400,System Shock,1,1,0,0,1.0,1.0
+484900,Aven Colony,1,1,0,0,1.0,1.0
+485460,The Banner Saga 3,1,1,0,0,,
+486720,Bastard Bonds,1,1,0,0,,
+487120,Citadel: Forged With Fire,1,1,0,0,,
+3390,Feeding Frenzy 2: Shipwreck Showdown Deluxe,1,1,0,0,,
+3620,Zuma's Revenge,1,1,0,0,,
+3744210,Sparkball - Next Fest Demo,1,1,0,0,,
+3744730,A World of Keflings Demo,1,1,0,0,,
+3745500,Whispers from the Star Demo,1,1,0,0,1.0,1.0
+269310,Infectonator : Survivors,1,1,0,0,,
+269650,Dex,1,1,0,0,,
+269770,Secrets of Grindea,1,1,0,0,1.0,1.0
+270150,RUNNING WITH RIFLES,1,1,0,0,1.0,1.0
+270630,Haunt the House: Terrortown,1,1,0,0,,
+4890,Cossacks II: Battle for Europe,1,1,0,0,,
+6220,FlatOut,1,1,0,0,,
+6310,The Longest Journey,1,1,0,0,1.0,1.0
+6850,Hitman 2: Silent Assassin,1,1,0,0,1.0,1.0
+6860,Hitman: Blood Money,1,1,0,0,,
+7670,BioShock,1,1,0,0,1.0,1.0
+3738150,Astro Prospector Playtest,1,1,0,0,,
+3743050,Rogue Point Demo,1,1,0,0,,
+3917840,Shaolin vs Wutang Legends,1,1,0,0,1.0,1.0
+3918510,SpiritVale Playtest,1,1,0,0,1.0,1.0
+3919760,Anno 117: Pax Romana Demo,1,1,0,0,1.0,1.0
+3924870,Legitimate Space Corp Simulator LLC Playtest,1,1,0,0,1.0,1.0
+3809140,巨石岛 Playtest,1,1,0,0,1.0,1.0
+3814210,Monsters are Coming! Rock & Road Demo,1,1,0,0,1.0,1.0
+3900,Sid Meier's Civilization IV,1,1,0,0,1.0,1.0
+3920,Sid Meier's Pirates!,1,1,0,0,,
+3766720,TROLEU Demo,1,1,0,0,,
+3766930,Flowers And Favours: Florist Simulator Demo,1,1,0,0,1.0,1.0
+3769330,Road Trip to the End of the World,1,1,0,0,1.0,1.0
+3856520,Service with a Shotgun Demo,1,1,0,0,1.0,1.0
+3864490,Sheepherds! Playtest,1,1,0,0,1.0,1.0
+3889500,Spreadsheets and Nothing More Demo,1,1,0,0,1.0,1.0
+130,Half-Life: Blue Shift,1,1,0,0,1.0,1.0
+3904010,Archon Soul Demo,1,1,0,0,1.0,1.0

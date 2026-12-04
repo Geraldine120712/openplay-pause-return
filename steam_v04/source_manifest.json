@@ -1,0 +1,42 @@
+{
+  "repository": "https://github.com/digital-wellbeing/open-play",
+  "commit": "7e55b04db889bfc2b2b1df5632271bd048dbe602",
+  "files": [
+    {
+      "path": "data/clean/steam.csv.gz",
+      "url": "https://raw.githubusercontent.com/digital-wellbeing/open-play/7e55b04db889bfc2b2b1df5632271bd048dbe602/data/clean/steam.csv.gz",
+      "size": 31699360,
+      "sha256": "1e54f473aa2c7863617d0348f9eec44c2c0814d201b6add9c7f1a4e1abecd8ce"
+    },
+    {
+      "path": "data/clean/survey_daily.csv.gz",
+      "url": "https://raw.githubusercontent.com/digital-wellbeing/open-play/7e55b04db889bfc2b2b1df5632271bd048dbe602/data/clean/survey_daily.csv.gz",
+      "size": 574828,
+      "sha256": "7e0a4060fe55e2e808185aacac8361fa129f35dc97e4156df8f88011ce5057f2"
+    },
+    {
+      "path": "data/clean/survey_biweekly.csv.gz",
+      "url": "https://raw.githubusercontent.com/digital-wellbeing/open-play/7e55b04db889bfc2b2b1df5632271bd048dbe602/data/clean/survey_biweekly.csv.gz",
+      "size": 1034954,
+      "sha256": "26629abef801904f8331bb104131f982671e587e1fa432ff5065fe6bab2dd3e5"
+    },
+    {
+      "path": "data/raw/telemetry_steam_account_linking_raw.csv.gz",
+      "url": "https://raw.githubusercontent.com/digital-wellbeing/open-play/7e55b04db889bfc2b2b1df5632271bd048dbe602/data/raw/telemetry_steam_account_linking_raw.csv.gz",
+      "size": 1623206,
+      "sha256": "2d5c4c30f6feb6081cf9e7a29e4bd9ca0b32ec61848037cd11fff98946ca1bf9"
+    },
+    {
+      "path": "data/raw/telemetry_steam_raw.csv.gz",
+      "url": "https://raw.githubusercontent.com/digital-wellbeing/open-play/7e55b04db889bfc2b2b1df5632271bd048dbe602/data/raw/telemetry_steam_raw.csv.gz",
+      "sha256": "9f7cf121dd8c9a224bd60221bc48800d6c366bb4fe83ae4693c88213c89f939d",
+      "size": 16799790
+    },
+    {
+      "path": "data/clean/game_metadata.csv.gz",
+      "url": "https://raw.githubusercontent.com/digital-wellbeing/open-play/7e55b04db889bfc2b2b1df5632271bd048dbe602/data/clean/game_metadata.csv.gz",
+      "sha256": "200cd39225080f5ea35041da1651a4b3a128c5e15bc2010c1ad71fb0607bd4fc",
+      "size": 4551663
+    }
+  ]
+}

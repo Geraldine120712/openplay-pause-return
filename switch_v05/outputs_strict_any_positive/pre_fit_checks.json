@@ -1,0 +1,33 @@
+{
+  "input_rows": 322662,
+  "input_players": 1630,
+  "input_games": 167,
+  "invalid_clean_endpoints": 0,
+  "clean_duration_error_max": 5.684341886080802e-14,
+  "clean_sessions_before_account_creation": 359,
+  "clean_sessions_after_pull": 2043,
+  "merged_sessions": 322419,
+  "crossplatform_primary": {
+    "events": 9332,
+    "players": 655,
+    "quiet_events": 1386,
+    "quiet_players": 477,
+    "quiet_positive": 230,
+    "quiet_unique_positive_players": 107
+  },
+  "raw_valid_unique_sessions": 722936,
+  "raw_not_contained_clean": 245983,
+  "synthetic_interval_and_day_boundaries": "passed",
+  "independent_label_checks": 100,
+  "flow": {
+    "candidate_pauses": 38352,
+    "excluded_followup": 720,
+    "excluded_history28": 761,
+    "excluded_raw_focal_activity": 11284
+  },
+  "eligible_events": 25587,
+  "eligible_players": 1594,
+  "eligible_games": 160,
+  "fit_started_at_utc": "2026-12-01T12:11:40.020663+00:00",
+  "protocol_sha256": "074238dac75dfa30c0a3b2aa9aa42e9404fb2f20720f70a137ce01e0373cfef5"
+}

@@ -1,0 +1,56 @@
+Event flow {'candidate_pause_events': 53431, 'right_censored_global': 5594, 'excluded_coverage_or_history28': 11046, 'excluded_filtered_focal_increments_or_resets': 362} eligible 36429 players 2545
+Features 1 players 56 events
+Features 301 players 3786 events
+Features 601 players 13647 events
+Features 901 players 19956 events
+Features 1201 players 23677 events
+Features 1501 players 27791 events
+Features 1801 players 31743 events
+Features 2101 players 34489 events
+Features 2401 players 36090 events
+Splits [{'split': 'train', 'events': 8874, 'players': 1029, 'games': 2052, 'return_rate': np.float64(0.19720531890917287), 'first_confirmation': '2025-01-07 21:02:51+00:00', 'last_confirmation': '2025-05-24 23:04:54+00:00'}, {'split': 'validation', 'events': 9633, 'players': 1766, 'games': 2240, 'return_rate': np.float64(0.20429772656493303), 'first_confirmation': '2025-06-01 00:01:02+00:00', 'last_confirmation': '2025-07-24 23:31:16+00:00'}, {'split': 'refit', 'events': 19393, 'players': 2181, 'games': 3276, 'return_rate': np.float64(0.19991749600371267), 'first_confirmation': '2025-01-07 21:02:51+00:00', 'last_confirmation': '2025-07-24 23:31:16+00:00'}, {'split': 'test', 'events': 15065, 'players': 1995, 'games': 2837, 'return_rate': np.float64(0.20351808828410223), 'first_confirmation': '2025-08-01 00:20:12+00:00', 'last_confirmation': '2025-09-23 23:26:08+00:00'}]
+Model A C 0.1 {'brier': 0.14739324917904303, 'log_loss': 0.4630505252581553, 'auc': 0.7022902321660095, 'observed_rate': np.float64(0.20351808828410223), 'predicted_rate': np.float64(0.1863117218460675)}
+Model B C 0.1 {'brier': 0.14714558763215524, 'log_loss': 0.46250679287119106, 'auc': 0.7003852571536865, 'observed_rate': np.float64(0.20351808828410223), 'predicted_rate': np.float64(0.19584880553788858)}
+Model C C 0.1 {'brier': 0.14710678823321732, 'log_loss': 0.4621112584972315, 'auc': 0.7020430926321485, 'observed_rate': np.float64(0.20351808828410223), 'predicted_rate': np.float64(0.1942546622787923)}
+Model D C 0.1 {'brier': 0.14685892176670357, 'log_loss': 0.46135583373952394, 'auc': 0.7037969080593637, 'observed_rate': np.float64(0.20351808828410223), 'predicted_rate': np.float64(0.1953974500623317)}
+Model A_activity C 0.1 {'brier': 0.14734372472210636, 'log_loss': 0.4626659376896607, 'auc': 0.7037844314814885, 'observed_rate': np.float64(0.20351808828410223), 'predicted_rate': np.float64(0.18505132008529018)}
+{
+  "platform": "Steam",
+  "commit": "7e55b04db889bfc2b2b1df5632271bd048dbe602",
+  "cutoff": "2025-10-01 00:00:00+00:00",
+  "input_rows": 837041,
+  "input_players": 2801,
+  "raw_players": 3027,
+  "coverage_intervals": 56672,
+  "clean_records_outside_inferred_intervals": 5324,
+  "excluded_software_rows": 23677,
+  "excluded_software_titles": 83,
+  "demo_test_events": 1466,
+  "candidate_pause_events": 53431,
+  "right_censored_global": 5594,
+  "excluded_coverage_or_history28": 11046,
+  "excluded_filtered_focal_increments_or_resets": 362,
+  "eligible_events": 36429,
+  "eligible_players": 2545,
+  "games": 4596,
+  "returns": 7340,
+  "rhythm_missing": 27776,
+  "coverage_under90": 20863,
+  "survey_players": 1365,
+  "chosen_C": {
+    "A": 0.1,
+    "B": 0.1,
+    "C": 0.1,
+    "D": 0.1,
+    "A_activity": 0.1
+  },
+  "checks": {
+    "coverage_state_boundary": "passed",
+    "time_boundary": "passed",
+    "independent_clean_event_checks": 100
+  },
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0"
+}

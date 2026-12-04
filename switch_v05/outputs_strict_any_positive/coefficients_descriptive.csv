@@ -1,0 +1,746 @@
+model,feature,coefficient
+A,num__focal_minutes28,0.25874715249563823
+A,num__focal_days28,0.5215561593897281
+A,num__focal_hours28,-0.16048427319132527
+A,num__focal_minutes90,-0.30652283289318094
+A,num__focal_days90,0.6584701905670557
+A,num__focal_recent7_days,-0.49285470731556064
+A,num__focal_active_trend,0.345633669837226
+A,num__last_update_minutes,0.06848854771970413
+A,num__focal_seen_days,-0.026355148207784188
+A,num__monitoring_days,0.017335965412968786
+A,num__covered_history90_days,-0.06045656907349557
+A,game__appid_Advance Wars 1 2 Re Boot Camp,0.3204748054328069
+A,game__appid_Animal Crossing New Horizons,0.3500250719221554
+A,game__appid_Bayonetta 3,0.12472787393582493
+A,game__appid_Big Brain Academy Brain vs Brain,0.2646810885078604
+A,game__appid_Captain Toad Treasure Tracker,-0.08904158022260403
+A,game__appid_Clubhouse Games 51 Worldwide Classics,0.16321976134373214
+A,game__appid_Clubhouse Games 51 Worldwide Classics (Demo),-0.016165808755960062
+A,game__appid_Detective Pikachu Returns,0.008156498521801373
+A,game__appid_Donkey Kong Country Tropical Freeze,0.2525885109503062
+A,game__appid_F ZERO 99,-0.090160370478763
+A,game__appid_Fire Emblem Engage,-0.058462018925726875
+A,game__appid_Fire Emblem Three Houses,-0.05512993533538365
+A,game__appid_Fire Emblem Warriors Three Hopes,-0.09042312028367565
+A,game__appid_Game Boy Advance Nintendo Classics,-0.09127621619719296
+A,game__appid_Game Boy Nintendo Switch Online,0.05960739750172949
+A,game__appid_Good Job,0.15284725939989352
+A,game__appid_Hyrule Warriors Age of Calamity,-0.035429922462436446
+A,game__appid_Kirby Star Allies,-0.017370814991528153
+A,game__appid_Kirby and the Forgotten Land,-0.26356842790396456
+A,game__appid_Kirby and the Forgotten Land (Demo),-0.01477217969558694
+A,game__appid_Kirbys Dream Buffet,0.2786894655247756
+A,game__appid_Kirbys Return to Dream Land Deluxe,-0.1384137145611531
+A,game__appid_Kirbys Return to Dream Land Deluxe (Demo),-0.03481017551604115
+A,game__appid_Luigis Mansion 2 HD,-0.04265886243187112
+A,game__appid_Luigis Mansion 3,-0.16863172667179424
+A,game__appid_Mario Golf Super Rush,-0.22707808697514262
+A,game__appid_Mario Kart 8 Deluxe,-0.10761247262270233
+A,game__appid_Mario Party Superstars,-0.2824107392472756
+A,game__appid_Mario Strikers Battle League,-0.0933626509327609
+A,game__appid_Mario Tennis Aces,-0.019911024506534862
+A,game__appid_Mario vs Donkey Kong,-0.06752530186572067
+A,game__appid_Mario vs Donkey Kong (Demo),-0.1869047374841406
+A,game__appid_Metroid Dread,-0.05450617783540921
+A,game__appid_Metroid Prime Remastered,0.1044807835555283
+A,game__appid_Miitopia,0.0432939443637291
+A,game__appid_New Pokemon Snap,-0.00012064531579988793
+A,game__appid_New Super Mario Bros U Deluxe,-0.06928851818666125
+A,game__appid_Nintendo 64 Nintendo Classics,0.005626816778788887
+A,game__appid_Nintendo Entertainment System Nintendo Switch Online,0.14044470651809743
+A,game__appid_Nintendo Switch Sports,0.11988577369993689
+A,game__appid_Paper Mario The Thousand Year Door,0.03539981868784476
+A,game__appid_Pikmin 3 Deluxe,-0.16648293042360446
+A,game__appid_Pikmin 4,-0.23228164095130457
+A,game__appid_Pikmin 4 (Demo),-0.05562743378090092
+A,game__appid_Pokemon Brilliant Diamond / Shining Pearl,-0.08813349169851967
+A,game__appid_Pokemon Cafe ReMix,0.6270088906133743
+A,game__appid_Pokemon HOME,0.47282974763772906
+A,game__appid_Pokemon Legends Arceus,0.007961976435546705
+A,game__appid_Pokemon Lets Go Pikachu / Eevee,0.045509537933904616
+A,game__appid_Pokemon Mystery Dungeon Rescue Team DX,-0.006830113437302549
+A,game__appid_Pokemon Quest,-0.14389629979877952
+A,game__appid_Pokemon Scarlet / Violet,0.09064398938392906
+A,game__appid_Pokemon Sword / Shield,-0.005204373412785097
+A,game__appid_Pokemon UNITE,0.20239495778916466
+A,game__appid_Pokken Tournament DX,-0.14733797255234699
+A,game__appid_Princess Peach Showtime,-0.0040569049276370514
+A,game__appid_Princess Peach Showtime (Demo),-0.3010912918126707
+A,game__appid_RingFit Adventure,0.22804931020293184
+A,game__appid_SEGA Genesis Nintendo Switch Online,0.09300783849969327
+A,game__appid_Shin Megami Tensei V,0.03468515937581732
+A,game__appid_Splatoon 2,0.22404030149869208
+A,game__appid_Splatoon 3,0.09723562627610657
+A,game__appid_Splatoon 3 (Demo | Splatfest World Premiere),-0.1267310076665782
+A,game__appid_Super Kirby Clash,-0.12155438209684631
+A,game__appid_Super Mario 3D All Stars,-0.7434107910803436
+A,game__appid_Super Mario 3D World Bowsers Fury,-0.004470134557275208
+A,game__appid_Super Mario Bros Wonder,0.30109949224815347
+A,game__appid_Super Mario Maker 2,0.18349084228621432
+A,game__appid_Super Mario Odyssey,-0.014870616787574998
+A,game__appid_Super Mario Party,-0.5153580536541559
+A,game__appid_Super Mario Party Jamboree,-0.46542907507741127
+A,game__appid_Super Mario RPG,-0.08608920455703811
+A,game__appid_Super Nintendo Entertainment System Nintendo Classics,0.032419825905857166
+A,game__appid_Super Smash Bros Ultimate,0.23055233776803588
+A,game__appid_Tetris 99,0.6497405744223567
+A,game__appid_The Legend of Zelda Breath of the Wild,-0.1737391056606735
+A,game__appid_The Legend of Zelda Echoes of Wisdom,0.12090127644837192
+A,game__appid_The Legend of Zelda Links Awakening,-0.09839455226778167
+A,game__appid_The Legend of Zelda Skyward Sword HD,-0.2691227588737496
+A,game__appid_The Legend of Zelda Tears of the Kingdom,0.2218931808666754
+A,game__appid_WarioWare Get It Together,-0.11298339535083052
+A,game__appid_WarioWare Move It,-0.03560870861782752
+A,game__appid_Xenoblade Chronicles 3,-0.09998029740912999
+A,game__appid_Xenoblade Chronicles Definitive Edition,-0.06439985497329331
+A,game__appid_Yoshis Crafted World,-0.0648335577127372
+A,game__appid_infrequent_sklearn,-0.24459738756506746
+AB,num__focal_minutes28,0.20772089292770315
+AB,num__focal_days28,0.5010810176198093
+AB,num__focal_hours28,-0.09330033326584176
+AB,num__focal_minutes90,-0.24411778693364572
+AB,num__focal_days90,0.7076212544926093
+AB,num__focal_recent7_days,-0.4842437691606663
+AB,num__focal_active_trend,0.35051457471801883
+AB,num__last_update_minutes,0.05972592777497053
+AB,num__focal_seen_days,-0.04484994247136263
+AB,num__monitoring_days,0.028359305892290434
+AB,num__covered_history90_days,-0.04474947194918119
+AB,num__gap_median,0.10205425289231251
+AB,num__gap_q90,0.07854257493305691
+AB,num__gap_cv,-0.05382873491506376
+AB,num__gap_share_ge7,0.05165146702302327
+AB,num__seven_day_percentile,0.1224421465717551
+AB,num__rhythm_missing,0.08863674291817504
+AB,game__appid_Advance Wars 1 2 Re Boot Camp,0.3316357792945378
+AB,game__appid_Animal Crossing New Horizons,0.37736340668123697
+AB,game__appid_Bayonetta 3,0.13263357882746007
+AB,game__appid_Big Brain Academy Brain vs Brain,0.25726483474757
+AB,game__appid_Captain Toad Treasure Tracker,-0.09026633413555166
+AB,game__appid_Clubhouse Games 51 Worldwide Classics,0.1637653710538147
+AB,game__appid_Clubhouse Games 51 Worldwide Classics (Demo),-0.012782690162877695
+AB,game__appid_Detective Pikachu Returns,0.005972392628619576
+AB,game__appid_Donkey Kong Country Tropical Freeze,0.24976194155331063
+AB,game__appid_F ZERO 99,-0.08067287017672546
+AB,game__appid_Fire Emblem Engage,-0.04990345736437809
+AB,game__appid_Fire Emblem Three Houses,-0.0511351392246447
+AB,game__appid_Fire Emblem Warriors Three Hopes,-0.09428208976800795
+AB,game__appid_Game Boy Advance Nintendo Classics,-0.0866275212811901
+AB,game__appid_Game Boy Nintendo Switch Online,0.06910609223357919
+AB,game__appid_Good Job,0.143491858239655
+AB,game__appid_Hyrule Warriors Age of Calamity,-0.019287084066152958
+AB,game__appid_Kirby Star Allies,-0.011488090186819592
+AB,game__appid_Kirby and the Forgotten Land,-0.26307048136601
+AB,game__appid_Kirby and the Forgotten Land (Demo),-0.004322058683706676
+AB,game__appid_Kirbys Dream Buffet,0.266387388232606
+AB,game__appid_Kirbys Return to Dream Land Deluxe,-0.14204299830475903
+AB,game__appid_Kirbys Return to Dream Land Deluxe (Demo),-0.033042155113879916
+AB,game__appid_Luigis Mansion 2 HD,-0.04562812535651294
+AB,game__appid_Luigis Mansion 3,-0.17185079492858113
+AB,game__appid_Mario Golf Super Rush,-0.22319677747419664
+AB,game__appid_Mario Kart 8 Deluxe,-0.11407607070702706
+AB,game__appid_Mario Party Superstars,-0.3078512903836664
+AB,game__appid_Mario Strikers Battle League,-0.10494113832830604
+AB,game__appid_Mario Tennis Aces,-0.021562551776630735
+AB,game__appid_Mario vs Donkey Kong,-0.0638863866681766
+AB,game__appid_Mario vs Donkey Kong (Demo),-0.18815542314556666
+AB,game__appid_Metroid Dread,-0.06371362371119046
+AB,game__appid_Metroid Prime Remastered,0.10184548652140336
+AB,game__appid_Miitopia,0.04946362498980865
+AB,game__appid_New Pokemon Snap,-0.002386399314987572
+AB,game__appid_New Super Mario Bros U Deluxe,-0.082064869256565
+AB,game__appid_Nintendo 64 Nintendo Classics,-0.0008274388180120396
+AB,game__appid_Nintendo Entertainment System Nintendo Switch Online,0.14584534107439734
+AB,game__appid_Nintendo Switch Sports,0.1044998692240989
+AB,game__appid_Paper Mario The Thousand Year Door,0.0459552386794404
+AB,game__appid_Pikmin 3 Deluxe,-0.16844717651182942
+AB,game__appid_Pikmin 4,-0.22615411426656484
+AB,game__appid_Pikmin 4 (Demo),-0.0554219581818141
+AB,game__appid_Pokemon Brilliant Diamond / Shining Pearl,-0.07612343982299245
+AB,game__appid_Pokemon Cafe ReMix,0.5998286735481844
+AB,game__appid_Pokemon HOME,0.47165304825882587
+AB,game__appid_Pokemon Legends Arceus,0.01936181993958953
+AB,game__appid_Pokemon Lets Go Pikachu / Eevee,0.05326364538188961
+AB,game__appid_Pokemon Mystery Dungeon Rescue Team DX,-0.006088450953435375
+AB,game__appid_Pokemon Quest,-0.1454741358808874
+AB,game__appid_Pokemon Scarlet / Violet,0.10336992249335716
+AB,game__appid_Pokemon Sword / Shield,-0.011359765618111336
+AB,game__appid_Pokemon UNITE,0.2114100186683493
+AB,game__appid_Pokken Tournament DX,-0.15376531880339941
+AB,game__appid_Princess Peach Showtime,-0.019878302956691143
+AB,game__appid_Princess Peach Showtime (Demo),-0.300836457186117
+AB,game__appid_RingFit Adventure,0.2225408402402792
+AB,game__appid_SEGA Genesis Nintendo Switch Online,0.08953665766779613
+AB,game__appid_Shin Megami Tensei V,0.029631702282014345
+AB,game__appid_Splatoon 2,0.2340667636250676
+AB,game__appid_Splatoon 3,0.1015571061228323
+AB,game__appid_Splatoon 3 (Demo | Splatfest World Premiere),-0.13063535577028332
+AB,game__appid_Super Kirby Clash,-0.12252358076922874
+AB,game__appid_Super Mario 3D All Stars,-0.7419035712305228
+AB,game__appid_Super Mario 3D World Bowsers Fury,-0.00021058181724050568
+AB,game__appid_Super Mario Bros Wonder,0.2969174445376181
+AB,game__appid_Super Mario Maker 2,0.18737994899360225
+AB,game__appid_Super Mario Odyssey,-0.011621843289224238
+AB,game__appid_Super Mario Party,-0.5366643678209014
+AB,game__appid_Super Mario Party Jamboree,-0.4664798658601015
+AB,game__appid_Super Mario RPG,-0.08442718641354675
+AB,game__appid_Super Nintendo Entertainment System Nintendo Classics,0.02898223760444494
+AB,game__appid_Super Smash Bros Ultimate,0.22138457976808626
+AB,game__appid_Tetris 99,0.6334394266091726
+AB,game__appid_The Legend of Zelda Breath of the Wild,-0.16068656328998168
+AB,game__appid_The Legend of Zelda Echoes of Wisdom,0.12232566916785285
+AB,game__appid_The Legend of Zelda Links Awakening,-0.09813158679307452
+AB,game__appid_The Legend of Zelda Skyward Sword HD,-0.2589566748797611
+AB,game__appid_The Legend of Zelda Tears of the Kingdom,0.23260528708317382
+AB,game__appid_WarioWare Get It Together,-0.11486375878644885
+AB,game__appid_WarioWare Move It,-0.03378263095572814
+AB,game__appid_Xenoblade Chronicles 3,-0.10137287680064032
+AB,game__appid_Xenoblade Chronicles Definitive Edition,-0.05436374188199349
+AB,game__appid_Yoshis Crafted World,-0.058218870512473556
+AB,game__appid_infrequent_sklearn,-0.2331660275314354
+AC,num__focal_minutes28,0.25587495882401246
+AC,num__focal_days28,0.5001713747083243
+AC,num__focal_hours28,-0.15099853852043144
+AC,num__focal_minutes90,-0.29888362088281545
+AC,num__focal_days90,0.6477813185269609
+AC,num__focal_recent7_days,-0.47720264272891505
+AC,num__focal_active_trend,0.3359214219212986
+AC,num__last_update_minutes,0.06824531915699704
+AC,num__focal_seen_days,-0.02829755998885376
+AC,num__monitoring_days,0.016752324454998736
+AC,num__covered_history90_days,-0.05779209356639559
+AC,num__other_minutes_pause,-0.06561929026807409
+AC,num__other_days_pause,-0.00871227951078522
+AC,num__other_any_pause,0.0069319740927171625
+AC,num__other_minutes28,-0.024594633612857367
+AC,num__other_days28,0.11913428020957609
+AC,game__appid_Advance Wars 1 2 Re Boot Camp,0.32119098850638245
+AC,game__appid_Animal Crossing New Horizons,0.36823578264722
+AC,game__appid_Bayonetta 3,0.11976909304368206
+AC,game__appid_Big Brain Academy Brain vs Brain,0.2488431675475551
+AC,game__appid_Captain Toad Treasure Tracker,-0.08494524100282563
+AC,game__appid_Clubhouse Games 51 Worldwide Classics,0.16373920292655988
+AC,game__appid_Clubhouse Games 51 Worldwide Classics (Demo),-0.014302045639936813
+AC,game__appid_Detective Pikachu Returns,0.0014583757574985904
+AC,game__appid_Donkey Kong Country Tropical Freeze,0.2500521553855536
+AC,game__appid_F ZERO 99,-0.0963359191486321
+AC,game__appid_Fire Emblem Engage,-0.05345584034371598
+AC,game__appid_Fire Emblem Three Houses,-0.05247164432583006
+AC,game__appid_Fire Emblem Warriors Three Hopes,-0.08192449856168177
+AC,game__appid_Game Boy Advance Nintendo Classics,-0.1036210503907476
+AC,game__appid_Game Boy Nintendo Switch Online,0.042355987847060794
+AC,game__appid_Good Job,0.1483031801440591
+AC,game__appid_Hyrule Warriors Age of Calamity,-0.048941210278541245
+AC,game__appid_Kirby Star Allies,-0.018664336400609927
+AC,game__appid_Kirby and the Forgotten Land,-0.2609281803030685
+AC,game__appid_Kirby and the Forgotten Land (Demo),-0.021419702524035175
+AC,game__appid_Kirbys Dream Buffet,0.2412209292255253
+AC,game__appid_Kirbys Return to Dream Land Deluxe,-0.14727978805741707
+AC,game__appid_Kirbys Return to Dream Land Deluxe (Demo),-0.038846426181716215
+AC,game__appid_Luigis Mansion 2 HD,-0.03813792295170348
+AC,game__appid_Luigis Mansion 3,-0.16813345690335937
+AC,game__appid_Mario Golf Super Rush,-0.22331600002017274
+AC,game__appid_Mario Kart 8 Deluxe,-0.09649755857905154
+AC,game__appid_Mario Party Superstars,-0.27975214275292504
+AC,game__appid_Mario Strikers Battle League,-0.08998062625285723
+AC,game__appid_Mario Tennis Aces,-0.021621287695555803
+AC,game__appid_Mario vs Donkey Kong,-0.0633360233293967
+AC,game__appid_Mario vs Donkey Kong (Demo),-0.1837240830441944
+AC,game__appid_Metroid Dread,-0.056484480071669056
+AC,game__appid_Metroid Prime Remastered,0.10501298561603464
+AC,game__appid_Miitopia,0.04420195145972901
+AC,game__appid_New Pokemon Snap,-0.0020698960733647733
+AC,game__appid_New Super Mario Bros U Deluxe,-0.061432123470587956
+AC,game__appid_Nintendo 64 Nintendo Classics,-0.0046340557898054986
+AC,game__appid_Nintendo Entertainment System Nintendo Switch Online,0.12717002274922273
+AC,game__appid_Nintendo Switch Sports,0.12102111263964932
+AC,game__appid_Paper Mario The Thousand Year Door,0.0428771183518299
+AC,game__appid_Pikmin 3 Deluxe,-0.1645225022785077
+AC,game__appid_Pikmin 4,-0.22443446504222278
+AC,game__appid_Pikmin 4 (Demo),-0.057797829012279145
+AC,game__appid_Pokemon Brilliant Diamond / Shining Pearl,-0.08182237299200548
+AC,game__appid_Pokemon Cafe ReMix,0.6228018031179269
+AC,game__appid_Pokemon HOME,0.45836362102251693
+AC,game__appid_Pokemon Legends Arceus,0.016352046367208932
+AC,game__appid_Pokemon Lets Go Pikachu / Eevee,0.045675030770830086
+AC,game__appid_Pokemon Mystery Dungeon Rescue Team DX,-0.012415838838426941
+AC,game__appid_Pokemon Quest,-0.14365708431431304
+AC,game__appid_Pokemon Scarlet / Violet,0.08938438408052307
+AC,game__appid_Pokemon Sword / Shield,-0.009075535672963417
+AC,game__appid_Pokemon UNITE,0.1960617988260435
+AC,game__appid_Pokken Tournament DX,-0.15139214951857524
+AC,game__appid_Princess Peach Showtime,-0.018600503854144523
+AC,game__appid_Princess Peach Showtime (Demo),-0.2971039157718221
+AC,game__appid_RingFit Adventure,0.2384720130563448
+AC,game__appid_SEGA Genesis Nintendo Switch Online,0.08548928256951953
+AC,game__appid_Shin Megami Tensei V,0.03411490637304665
+AC,game__appid_Splatoon 2,0.21589830450131745
+AC,game__appid_Splatoon 3,0.10929691540120975
+AC,game__appid_Splatoon 3 (Demo | Splatfest World Premiere),-0.1273041052175645
+AC,game__appid_Super Kirby Clash,-0.1277116113756973
+AC,game__appid_Super Mario 3D All Stars,-0.7364250754137033
+AC,game__appid_Super Mario 3D World Bowsers Fury,0.0029860129952269158
+AC,game__appid_Super Mario Bros Wonder,0.3088739881035473
+AC,game__appid_Super Mario Maker 2,0.16383575130425124
+AC,game__appid_Super Mario Odyssey,-0.021675306232035223
+AC,game__appid_Super Mario Party,-0.5140742640577071
+AC,game__appid_Super Mario Party Jamboree,-0.45520946139321533
+AC,game__appid_Super Mario RPG,-0.08187571884260986
+AC,game__appid_Super Nintendo Entertainment System Nintendo Classics,0.022461527415436288
+AC,game__appid_Super Smash Bros Ultimate,0.2354328764445719
+AC,game__appid_Tetris 99,0.6338580718519516
+AC,game__appid_The Legend of Zelda Breath of the Wild,-0.16273015430314847
+AC,game__appid_The Legend of Zelda Echoes of Wisdom,0.1294427424841225
+AC,game__appid_The Legend of Zelda Links Awakening,-0.09913278839177324
+AC,game__appid_The Legend of Zelda Skyward Sword HD,-0.25816884199497353
+AC,game__appid_The Legend of Zelda Tears of the Kingdom,0.22364500792542458
+AC,game__appid_WarioWare Get It Together,-0.10673794527043044
+AC,game__appid_WarioWare Move It,-0.0374520686523557
+AC,game__appid_Xenoblade Chronicles 3,-0.09514728660917922
+AC,game__appid_Xenoblade Chronicles Definitive Edition,-0.05830377229750158
+AC,game__appid_Yoshis Crafted World,-0.06709178911201182
+AC,game__appid_infrequent_sklearn,-0.2486260295178607
+ABCD,num__focal_minutes28,0.20554122341536776
+ABCD,num__focal_days28,0.48016021484005
+ABCD,num__focal_hours28,-0.08837703382035045
+ABCD,num__focal_minutes90,-0.22802780405847153
+ABCD,num__focal_days90,0.6935161465186674
+ABCD,num__focal_recent7_days,-0.45905701735132787
+ABCD,num__focal_active_trend,0.3361206515029871
+ABCD,num__last_update_minutes,0.05930514350891368
+ABCD,num__focal_seen_days,-0.05804594612473627
+ABCD,num__monitoring_days,0.027983093280579366
+ABCD,num__covered_history90_days,-0.04167414233552034
+ABCD,num__gap_median,0.10022132102557105
+ABCD,num__gap_q90,0.08007822351829294
+ABCD,num__gap_cv,-0.05508493931004193
+ABCD,num__gap_share_ge7,0.05507190007744529
+ABCD,num__seven_day_percentile,0.12533479168998699
+ABCD,num__rhythm_missing,0.09573130994642948
+ABCD,num__other_minutes_pause,-0.04561649803101121
+ABCD,num__other_days_pause,0.004314422327665064
+ABCD,num__other_any_pause,-0.21229793528326757
+ABCD,num__other_minutes28,-0.036062328682328226
+ABCD,num__other_days28,0.10478439893896195
+ABCD,num__other_titles_pause,0.0497863685114538
+ABCD,num__other_top_share,0.08651612773313656
+ABCD,num__other_hhi,0.12212115744853913
+ABCD,num__other_first_observed_share,-0.11572886100696465
+ABCD,game__appid_Advance Wars 1 2 Re Boot Camp,0.3299308735171491
+ABCD,game__appid_Animal Crossing New Horizons,0.38958060342629824
+ABCD,game__appid_Bayonetta 3,0.12312011092701859
+ABCD,game__appid_Big Brain Academy Brain vs Brain,0.24235569876959
+ABCD,game__appid_Captain Toad Treasure Tracker,-0.08653452612832428
+ABCD,game__appid_Clubhouse Games 51 Worldwide Classics,0.16122147353968103
+ABCD,game__appid_Clubhouse Games 51 Worldwide Classics (Demo),-0.008709083145542149
+ABCD,game__appid_Detective Pikachu Returns,-0.0033042896124156266
+ABCD,game__appid_Donkey Kong Country Tropical Freeze,0.25149200336840805
+ABCD,game__appid_F ZERO 99,-0.08510647362970301
+ABCD,game__appid_Fire Emblem Engage,-0.04767992856768153
+ABCD,game__appid_Fire Emblem Three Houses,-0.04592342061412282
+ABCD,game__appid_Fire Emblem Warriors Three Hopes,-0.08872759466633412
+ABCD,game__appid_Game Boy Advance Nintendo Classics,-0.09513453357515922
+ABCD,game__appid_Game Boy Nintendo Switch Online,0.05600802622825297
+ABCD,game__appid_Good Job,0.14139892704278256
+ABCD,game__appid_Hyrule Warriors Age of Calamity,-0.026729460012324232
+ABCD,game__appid_Kirby Star Allies,-0.0038521500491184575
+ABCD,game__appid_Kirby and the Forgotten Land,-0.25958638313094673
+ABCD,game__appid_Kirby and the Forgotten Land (Demo),-0.007487876998021866
+ABCD,game__appid_Kirbys Dream Buffet,0.22888747652058006
+ABCD,game__appid_Kirbys Return to Dream Land Deluxe,-0.14561697840113605
+ABCD,game__appid_Kirbys Return to Dream Land Deluxe (Demo),-0.041152421118992547
+ABCD,game__appid_Luigis Mansion 2 HD,-0.041430331769037966
+ABCD,game__appid_Luigis Mansion 3,-0.17392000058918264
+ABCD,game__appid_Mario Golf Super Rush,-0.21413535420747606
+ABCD,game__appid_Mario Kart 8 Deluxe,-0.11004640325428793
+ABCD,game__appid_Mario Party Superstars,-0.30425359006307007
+ABCD,game__appid_Mario Strikers Battle League,-0.09494978533708441
+ABCD,game__appid_Mario Tennis Aces,-0.015457598651955022
+ABCD,game__appid_Mario vs Donkey Kong,-0.044707208482173695
+ABCD,game__appid_Mario vs Donkey Kong (Demo),-0.18222419979484422
+ABCD,game__appid_Metroid Dread,-0.06657822137110149
+ABCD,game__appid_Metroid Prime Remastered,0.1056660699604908
+ABCD,game__appid_Miitopia,0.04598176935481753
+ABCD,game__appid_New Pokemon Snap,-0.006423589407875917
+ABCD,game__appid_New Super Mario Bros U Deluxe,-0.07582371862389954
+ABCD,game__appid_Nintendo 64 Nintendo Classics,-0.0029854727692305194
+ABCD,game__appid_Nintendo Entertainment System Nintendo Switch Online,0.14300499301759256
+ABCD,game__appid_Nintendo Switch Sports,0.10451079398405032
+ABCD,game__appid_Paper Mario The Thousand Year Door,0.049203994405977065
+ABCD,game__appid_Pikmin 3 Deluxe,-0.1637452832288142
+ABCD,game__appid_Pikmin 4,-0.22146115507229938
+ABCD,game__appid_Pikmin 4 (Demo),-0.0603024919847121
+ABCD,game__appid_Pokemon Brilliant Diamond / Shining Pearl,-0.07298164354327004
+ABCD,game__appid_Pokemon Cafe ReMix,0.5995690993561171
+ABCD,game__appid_Pokemon HOME,0.4406402147947239
+ABCD,game__appid_Pokemon Legends Arceus,0.02610167332511648
+ABCD,game__appid_Pokemon Lets Go Pikachu / Eevee,0.05336143160860217
+ABCD,game__appid_Pokemon Mystery Dungeon Rescue Team DX,-0.017680671988747475
+ABCD,game__appid_Pokemon Quest,-0.14967702659617227
+ABCD,game__appid_Pokemon Scarlet / Violet,0.10348158562983888
+ABCD,game__appid_Pokemon Sword / Shield,-0.023937364228342972
+ABCD,game__appid_Pokemon UNITE,0.2051130484014537
+ABCD,game__appid_Pokken Tournament DX,-0.1632985838849663
+ABCD,game__appid_Princess Peach Showtime,-0.03210424578792473
+ABCD,game__appid_Princess Peach Showtime (Demo),-0.2984059737074717
+ABCD,game__appid_RingFit Adventure,0.23663943106905658
+ABCD,game__appid_SEGA Genesis Nintendo Switch Online,0.08670168683856196
+ABCD,game__appid_Shin Megami Tensei V,0.03226705541978169
+ABCD,game__appid_Splatoon 2,0.22514874230378001
+ABCD,game__appid_Splatoon 3,0.1261438957640057
+ABCD,game__appid_Splatoon 3 (Demo | Splatfest World Premiere),-0.14019419458019336
+ABCD,game__appid_Super Kirby Clash,-0.1235339489891654
+ABCD,game__appid_Super Mario 3D All Stars,-0.7365885953341268
+ABCD,game__appid_Super Mario 3D World Bowsers Fury,3.961928282980999e-05
+ABCD,game__appid_Super Mario Bros Wonder,0.3073868569703028
+ABCD,game__appid_Super Mario Maker 2,0.18010173970848842
+ABCD,game__appid_Super Mario Odyssey,-0.016988987180838504
+ABCD,game__appid_Super Mario Party,-0.533611544666494
+ABCD,game__appid_Super Mario Party Jamboree,-0.46908732562310357
+ABCD,game__appid_Super Mario RPG,-0.08511147839910435
+ABCD,game__appid_Super Nintendo Entertainment System Nintendo Classics,0.02688754325878027
+ABCD,game__appid_Super Smash Bros Ultimate,0.22477840559665047
+ABCD,game__appid_Tetris 99,0.6126364637643167
+ABCD,game__appid_The Legend of Zelda Breath of the Wild,-0.14829356823164846
+ABCD,game__appid_The Legend of Zelda Echoes of Wisdom,0.13188206753083237
+ABCD,game__appid_The Legend of Zelda Links Awakening,-0.1002294527482662
+ABCD,game__appid_The Legend of Zelda Skyward Sword HD,-0.24922673310662394
+ABCD,game__appid_The Legend of Zelda Tears of the Kingdom,0.2420897588886852
+ABCD,game__appid_WarioWare Get It Together,-0.11081101131432725
+ABCD,game__appid_WarioWare Move It,-0.03220873273202162
+ABCD,game__appid_Xenoblade Chronicles 3,-0.09671289683457082
+ABCD,game__appid_Xenoblade Chronicles Definitive Edition,-0.048762436092698896
+ABCD,game__appid_Yoshis Crafted World,-0.05439031586589873
+ABCD,game__appid_infrequent_sklearn,-0.23246555435113841
+ACD,num__focal_minutes28,0.25546851803014026
+ACD,num__focal_days28,0.4989729616179208
+ACD,num__focal_hours28,-0.15246876656785763
+ACD,num__focal_minutes90,-0.29600509656043184
+ACD,num__focal_days90,0.646782780522834
+ACD,num__focal_recent7_days,-0.46889179172595385
+ACD,num__focal_active_trend,0.33119521604955343
+ACD,num__last_update_minutes,0.06997624675662717
+ACD,num__focal_seen_days,-0.04176656346069428
+ACD,num__monitoring_days,0.01889297677262992
+ACD,num__covered_history90_days,-0.06035548610909559
+ACD,num__other_minutes_pause,-0.04469734397593541
+ACD,num__other_days_pause,-0.001701928799565105
+ACD,num__other_any_pause,-0.22592280360670555
+ACD,num__other_minutes28,-0.03337306820954691
+ACD,num__other_days28,0.10072171927867492
+ACD,num__other_titles_pause,0.06587735116520844
+ACD,num__other_top_share,0.09039519724559475
+ACD,num__other_hhi,0.12316430461439125
+ACD,num__other_first_observed_share,-0.11598985691416956
+ACD,game__appid_Advance Wars 1 2 Re Boot Camp,0.31330865786592627
+ACD,game__appid_Animal Crossing New Horizons,0.3658349576128746
+ACD,game__appid_Bayonetta 3,0.11242787531569655
+ACD,game__appid_Big Brain Academy Brain vs Brain,0.24632231048154143
+ACD,game__appid_Captain Toad Treasure Tracker,-0.08383176792869995
+ACD,game__appid_Clubhouse Games 51 Worldwide Classics,0.15853511380702087
+ACD,game__appid_Clubhouse Games 51 Worldwide Classics (Demo),-0.011905431803297315
+ACD,game__appid_Detective Pikachu Returns,-0.0009418757205556564
+ACD,game__appid_Donkey Kong Country Tropical Freeze,0.2482249075687572
+ACD,game__appid_F ZERO 99,-0.09532897222293107
+ACD,game__appid_Fire Emblem Engage,-0.05752332785610274
+ACD,game__appid_Fire Emblem Three Houses,-0.05118020405968837
+ACD,game__appid_Fire Emblem Warriors Three Hopes,-0.08414711666153155
+ACD,game__appid_Game Boy Advance Nintendo Classics,-0.10260932905948879
+ACD,game__appid_Game Boy Nintendo Switch Online,0.0455869930077448
+ACD,game__appid_Good Job,0.14679997530387848
+ACD,game__appid_Hyrule Warriors Age of Calamity,-0.04350796736672711
+ACD,game__appid_Kirby Star Allies,-0.01027948633848956
+ACD,game__appid_Kirby and the Forgotten Land,-0.2615735588397301
+ACD,game__appid_Kirby and the Forgotten Land (Demo),-0.018351187778374866
+ACD,game__appid_Kirbys Dream Buffet,0.23682599410604432
+ACD,game__appid_Kirbys Return to Dream Land Deluxe,-0.13991947080807327
+ACD,game__appid_Kirbys Return to Dream Land Deluxe (Demo),-0.04222756656742544
+ACD,game__appid_Luigis Mansion 2 HD,-0.0379227070338489
+ACD,game__appid_Luigis Mansion 3,-0.17025472069596603
+ACD,game__appid_Mario Golf Super Rush,-0.2146285885193124
+ACD,game__appid_Mario Kart 8 Deluxe,-0.09668140327778725
+ACD,game__appid_Mario Party Superstars,-0.2807325600295006
+ACD,game__appid_Mario Strikers Battle League,-0.08375564501380521
+ACD,game__appid_Mario Tennis Aces,-0.014667022104956825
+ACD,game__appid_Mario vs Donkey Kong,-0.04881312913052103
+ACD,game__appid_Mario vs Donkey Kong (Demo),-0.1773393435658353
+ACD,game__appid_Metroid Dread,-0.056420368621807764
+ACD,game__appid_Metroid Prime Remastered,0.10552416435038948
+ACD,game__appid_Miitopia,0.03799672869095853
+ACD,game__appid_New Pokemon Snap,-0.005079171349601306
+ACD,game__appid_New Super Mario Bros U Deluxe,-0.06760064588253586
+ACD,game__appid_Nintendo 64 Nintendo Classics,0.005567219703413277
+ACD,game__appid_Nintendo Entertainment System Nintendo Switch Online,0.13700073405114704
+ACD,game__appid_Nintendo Switch Sports,0.11980268863886409
+ACD,game__appid_Paper Mario The Thousand Year Door,0.03716630056153642
+ACD,game__appid_Pikmin 3 Deluxe,-0.1588846301373426
+ACD,game__appid_Pikmin 4,-0.2261494287681412
+ACD,game__appid_Pikmin 4 (Demo),-0.059639114913074866
+ACD,game__appid_Pokemon Brilliant Diamond / Shining Pearl,-0.08681483333846687
+ACD,game__appid_Pokemon Cafe ReMix,0.6208692197168081
+ACD,game__appid_Pokemon HOME,0.4391597289568794
+ACD,game__appid_Pokemon Legends Arceus,0.01667379262053942
+ACD,game__appid_Pokemon Lets Go Pikachu / Eevee,0.04465045822643774
+ACD,game__appid_Pokemon Mystery Dungeon Rescue Team DX,-0.018409501975074374
+ACD,game__appid_Pokemon Quest,-0.1455428276443487
+ACD,game__appid_Pokemon Scarlet / Violet,0.07852357416025721
+ACD,game__appid_Pokemon Sword / Shield,-0.017645643960498003
+ACD,game__appid_Pokemon UNITE,0.1974099298973605
+ACD,game__appid_Pokken Tournament DX,-0.15317073143700005
+ACD,game__appid_Princess Peach Showtime,-0.016521591458324478
+ACD,game__appid_Princess Peach Showtime (Demo),-0.2955193544410512
+ACD,game__appid_RingFit Adventure,0.24239230832564201
+ACD,game__appid_SEGA Genesis Nintendo Switch Online,0.08730487385938948
+ACD,game__appid_Shin Megami Tensei V,0.03528161987529795
+ACD,game__appid_Splatoon 2,0.21223128022991583
+ACD,game__appid_Splatoon 3,0.11905881811729274
+ACD,game__appid_Splatoon 3 (Demo | Splatfest World Premiere),-0.13291284257861422
+ACD,game__appid_Super Kirby Clash,-0.12303044604088366
+ACD,game__appid_Super Mario 3D All Stars,-0.7401002309887461
+ACD,game__appid_Super Mario 3D World Bowsers Fury,-0.003713727330157278
+ACD,game__appid_Super Mario Bros Wonder,0.30697294714137235
+ACD,game__appid_Super Mario Maker 2,0.174430307952439
+ACD,game__appid_Super Mario Odyssey,-0.021028629565412023
+ACD,game__appid_Super Mario Party,-0.5139453075702843
+ACD,game__appid_Super Mario Party Jamboree,-0.46593848107932406
+ACD,game__appid_Super Mario RPG,-0.08656077625172058
+ACD,game__appid_Super Nintendo Entertainment System Nintendo Classics,0.033996650322354736
+ACD,game__appid_Super Smash Bros Ultimate,0.2327784926551699
+ACD,game__appid_Tetris 99,0.6285794756557449
+ACD,game__appid_The Legend of Zelda Breath of the Wild,-0.15760655955100694
+ACD,game__appid_The Legend of Zelda Echoes of Wisdom,0.12949198410667093
+ACD,game__appid_The Legend of Zelda Links Awakening,-0.10012078825196115
+ACD,game__appid_The Legend of Zelda Skyward Sword HD,-0.2564918421052747
+ACD,game__appid_The Legend of Zelda Tears of the Kingdom,0.21225981041948633
+ACD,game__appid_WarioWare Get It Together,-0.1067780254450568
+ACD,game__appid_WarioWare Move It,-0.03357749437616406
+ACD,game__appid_Xenoblade Chronicles 3,-0.09448971807094511
+ACD,game__appid_Xenoblade Chronicles Definitive Edition,-0.05921069413574931
+ACD,game__appid_Yoshis Crafted World,-0.06135767766876299
+ACD,game__appid_infrequent_sklearn,-0.2442462791838696
+ACDT,num__focal_minutes28,0.24893560714157473
+ACDT,num__focal_days28,0.4368184721585537
+ACDT,num__focal_hours28,-0.058859445401023995
+ACDT,num__focal_minutes90,-0.284819126079049
+ACDT,num__focal_days90,0.6259226067653683
+ACDT,num__focal_recent7_days,-0.4233714255174311
+ACDT,num__focal_active_trend,0.3132514771558734
+ACDT,num__last_update_minutes,0.06908689476307038
+ACDT,num__focal_seen_days,-0.047129889110628494
+ACDT,num__monitoring_days,0.01632615954048836
+ACDT,num__covered_history90_days,-0.05620825490527552
+ACDT,num__other_minutes_pause,-0.014906947066047768
+ACDT,num__other_days_pause,1.503653446869853e-05
+ACDT,num__other_any_pause,-0.2488005424719571
+ACDT,num__other_minutes28,-0.021474743132447446
+ACDT,num__other_days28,0.15270416539230233
+ACDT,num__other_titles_pause,0.06819162618892817
+ACDT,num__other_top_share,0.08586629445370664
+ACDT,num__other_hhi,0.12664402379229434
+ACDT,num__other_first_observed_share,-0.11985508078251164
+ACDT,num__all_minutes28,-0.005696527252213259
+ACDT,num__all_days28,-0.010465852569775069
+ACDT,num__all_hours28,-0.16203115045075717
+ACDT,num__all_active_weeks28,0.10118090782070856
+ACDT,game__appid_Advance Wars 1 2 Re Boot Camp,0.31605182557228406
+ACDT,game__appid_Animal Crossing New Horizons,0.37346652452133716
+ACDT,game__appid_Bayonetta 3,0.11336394131681242
+ACDT,game__appid_Big Brain Academy Brain vs Brain,0.2471407002373851
+ACDT,game__appid_Captain Toad Treasure Tracker,-0.0841765528007948
+ACDT,game__appid_Clubhouse Games 51 Worldwide Classics,0.15761309517268302
+ACDT,game__appid_Clubhouse Games 51 Worldwide Classics (Demo),-0.01102095060373319
+ACDT,game__appid_Detective Pikachu Returns,0.0019236087334396391
+ACDT,game__appid_Donkey Kong Country Tropical Freeze,0.2529372187523045
+ACDT,game__appid_F ZERO 99,-0.09790011935986213
+ACDT,game__appid_Fire Emblem Engage,-0.0484901480269541
+ACDT,game__appid_Fire Emblem Three Houses,-0.04100946271317247
+ACDT,game__appid_Fire Emblem Warriors Three Hopes,-0.08430736115468881
+ACDT,game__appid_Game Boy Advance Nintendo Classics,-0.1018196756462535
+ACDT,game__appid_Game Boy Nintendo Switch Online,0.04800155502952056
+ACDT,game__appid_Good Job,0.1463213375135068
+ACDT,game__appid_Hyrule Warriors Age of Calamity,-0.04516375767727081
+ACDT,game__appid_Kirby Star Allies,-0.012997039580436518
+ACDT,game__appid_Kirby and the Forgotten Land,-0.26471387442346467
+ACDT,game__appid_Kirby and the Forgotten Land (Demo),-0.019958900762538218
+ACDT,game__appid_Kirbys Dream Buffet,0.24267951539704305
+ACDT,game__appid_Kirbys Return to Dream Land Deluxe,-0.14054978135204493
+ACDT,game__appid_Kirbys Return to Dream Land Deluxe (Demo),-0.04489011526686315
+ACDT,game__appid_Luigis Mansion 2 HD,-0.036734636331530575
+ACDT,game__appid_Luigis Mansion 3,-0.17052352526018325
+ACDT,game__appid_Mario Golf Super Rush,-0.21476054285923926
+ACDT,game__appid_Mario Kart 8 Deluxe,-0.10559128372719236
+ACDT,game__appid_Mario Party Superstars,-0.2803043734972437
+ACDT,game__appid_Mario Strikers Battle League,-0.08731210231988332
+ACDT,game__appid_Mario Tennis Aces,-0.012104266915127091
+ACDT,game__appid_Mario vs Donkey Kong,-0.04904054465365002
+ACDT,game__appid_Mario vs Donkey Kong (Demo),-0.17765379467369427
+ACDT,game__appid_Metroid Dread,-0.060747632896141615
+ACDT,game__appid_Metroid Prime Remastered,0.10690793787725619
+ACDT,game__appid_Miitopia,0.04365642235097334
+ACDT,game__appid_New Pokemon Snap,0.0006646768382822111
+ACDT,game__appid_New Super Mario Bros U Deluxe,-0.07185071146986159
+ACDT,game__appid_Nintendo 64 Nintendo Classics,0.0037965227630663363
+ACDT,game__appid_Nintendo Entertainment System Nintendo Switch Online,0.1461016339922562
+ACDT,game__appid_Nintendo Switch Sports,0.11533540191430856
+ACDT,game__appid_Paper Mario The Thousand Year Door,0.04207708465762268
+ACDT,game__appid_Pikmin 3 Deluxe,-0.16166924820809073
+ACDT,game__appid_Pikmin 4,-0.22384000923569364
+ACDT,game__appid_Pikmin 4 (Demo),-0.06347850304513969
+ACDT,game__appid_Pokemon Brilliant Diamond / Shining Pearl,-0.08779653341627527
+ACDT,game__appid_Pokemon Cafe ReMix,0.6102072777394664
+ACDT,game__appid_Pokemon HOME,0.4706491749208286
+ACDT,game__appid_Pokemon Legends Arceus,0.019214098316455853
+ACDT,game__appid_Pokemon Lets Go Pikachu / Eevee,0.04566344809433647
+ACDT,game__appid_Pokemon Mystery Dungeon Rescue Team DX,-0.021188845490559827
+ACDT,game__appid_Pokemon Quest,-0.14746321146877436
+ACDT,game__appid_Pokemon Scarlet / Violet,0.08909581872447941
+ACDT,game__appid_Pokemon Sword / Shield,-0.014894647274584411
+ACDT,game__appid_Pokemon UNITE,0.19187154786604482
+ACDT,game__appid_Pokken Tournament DX,-0.15363444710015012
+ACDT,game__appid_Princess Peach Showtime,-0.019018160439165634
+ACDT,game__appid_Princess Peach Showtime (Demo),-0.3026160803601537
+ACDT,game__appid_RingFit Adventure,0.23673756495880088
+ACDT,game__appid_SEGA Genesis Nintendo Switch Online,0.09010437768635413
+ACDT,game__appid_Shin Megami Tensei V,0.039219183254696165
+ACDT,game__appid_Splatoon 2,0.21700984748867053
+ACDT,game__appid_Splatoon 3,0.1165105612240952
+ACDT,game__appid_Splatoon 3 (Demo | Splatfest World Premiere),-0.13725382693452998
+ACDT,game__appid_Super Kirby Clash,-0.11972833246973055
+ACDT,game__appid_Super Mario 3D All Stars,-0.7345784491915738
+ACDT,game__appid_Super Mario 3D World Bowsers Fury,-0.008680302032937744
+ACDT,game__appid_Super Mario Bros Wonder,0.2976010994279576
+ACDT,game__appid_Super Mario Maker 2,0.17391822912561808
+ACDT,game__appid_Super Mario Odyssey,-0.02898550992273635
+ACDT,game__appid_Super Mario Party,-0.5096328661205408
+ACDT,game__appid_Super Mario Party Jamboree,-0.4670843302306048
+ACDT,game__appid_Super Mario RPG,-0.08870640664013993
+ACDT,game__appid_Super Nintendo Entertainment System Nintendo Classics,0.039756757944050536
+ACDT,game__appid_Super Smash Bros Ultimate,0.23154121251585272
+ACDT,game__appid_Tetris 99,0.628469732005541
+ACDT,game__appid_The Legend of Zelda Breath of the Wild,-0.15493137089393821
+ACDT,game__appid_The Legend of Zelda Echoes of Wisdom,0.13022276870313537
+ACDT,game__appid_The Legend of Zelda Links Awakening,-0.1067850582661396
+ACDT,game__appid_The Legend of Zelda Skyward Sword HD,-0.25222888158015
+ACDT,game__appid_The Legend of Zelda Tears of the Kingdom,0.2301692231121975
+ACDT,game__appid_WarioWare Get It Together,-0.10727157028329146
+ACDT,game__appid_WarioWare Move It,-0.034920558119023455
+ACDT,game__appid_Xenoblade Chronicles 3,-0.09562261478629609
+ACDT,game__appid_Xenoblade Chronicles Definitive Edition,-0.06014119469468585
+ACDT,game__appid_Yoshis Crafted World,-0.06184788034648571
+ACDT,game__appid_infrequent_sklearn,-0.24606841572839966
+ACDTR,num__focal_minutes28,0.2515004458943244
+ACDTR,num__focal_days28,0.461188123220954
+ACDTR,num__focal_hours28,-0.05610827816223716
+ACDTR,num__focal_minutes90,-0.2750644269061351
+ACDTR,num__focal_days90,0.6121611462705284
+ACDTR,num__focal_recent7_days,-0.47784285960945794
+ACDTR,num__focal_active_trend,0.3569816967776334
+ACDTR,num__last_update_minutes,0.06261948703620152
+ACDTR,num__focal_seen_days,-0.046512197874774334
+ACDTR,num__monitoring_days,0.015963233292492468
+ACDTR,num__covered_history90_days,-0.056260407275144565
+ACDTR,num__other_minutes_pause,-0.029359683455074045
+ACDTR,num__other_days_pause,0.0034264108037116315
+ACDTR,num__other_any_pause,-0.23290268281153387
+ACDTR,num__other_minutes28,0.010820185879194671
+ACDTR,num__other_days28,0.09417019941917935
+ACDTR,num__other_titles_pause,0.06457294243220638
+ACDTR,num__other_top_share,0.08858279172040816
+ACDTR,num__other_hhi,0.12240259000999071
+ACDTR,num__other_first_observed_share,-0.11965675217707622
+ACDTR,num__all_minutes28,-0.000305274093760399
+ACDTR,num__all_days28,-0.011351883448541475
+ACDTR,num__all_hours28,-0.17029475956682427
+ACDTR,num__all_active_weeks28,0.07140188206311703
+ACDTR,num__weekly_profile_similarity,-0.24387320139525134
+ACDTR,num__weekly_profile_overlap,0.31955624705419045
+ACDTR,num__focal_other_time_alignment,-0.033107252077285876
+ACDTR,num__weekly_profile_missing,-0.05184034562632214
+ACDTR,num__alignment_missing,0.006372210069318926
+ACDTR,game__appid_Advance Wars 1 2 Re Boot Camp,0.3300060088435582
+ACDTR,game__appid_Animal Crossing New Horizons,0.37097151176342813
+ACDTR,game__appid_Bayonetta 3,0.11838378241181244
+ACDTR,game__appid_Big Brain Academy Brain vs Brain,0.2663377095964931
+ACDTR,game__appid_Captain Toad Treasure Tracker,-0.08544206239627448
+ACDTR,game__appid_Clubhouse Games 51 Worldwide Classics,0.1669708823687573
+ACDTR,game__appid_Clubhouse Games 51 Worldwide Classics (Demo),-0.009835185251955666
+ACDTR,game__appid_Detective Pikachu Returns,0.0017029572839885067
+ACDTR,game__appid_Donkey Kong Country Tropical Freeze,0.26942019658192434
+ACDTR,game__appid_F ZERO 99,-0.09181738716597203
+ACDTR,game__appid_Fire Emblem Engage,-0.04379268567702915
+ACDTR,game__appid_Fire Emblem Three Houses,-0.03997258141298456
+ACDTR,game__appid_Fire Emblem Warriors Three Hopes,-0.09190407140949938
+ACDTR,game__appid_Game Boy Advance Nintendo Classics,-0.09615756637621699
+ACDTR,game__appid_Game Boy Nintendo Switch Online,0.057250265507460776
+ACDTR,game__appid_Good Job,0.15406110100501677
+ACDTR,game__appid_Hyrule Warriors Age of Calamity,-0.034260375406081914
+ACDTR,game__appid_Kirby Star Allies,-0.014166018714805155
+ACDTR,game__appid_Kirby and the Forgotten Land,-0.26201751469303364
+ACDTR,game__appid_Kirby and the Forgotten Land (Demo),-0.017322163876642503
+ACDTR,game__appid_Kirbys Dream Buffet,0.24687234510625786
+ACDTR,game__appid_Kirbys Return to Dream Land Deluxe,-0.15251596200909392
+ACDTR,game__appid_Kirbys Return to Dream Land Deluxe (Demo),-0.0484227674496491
+ACDTR,game__appid_Luigis Mansion 2 HD,-0.03980504677213369
+ACDTR,game__appid_Luigis Mansion 3,-0.1750656679892557
+ACDTR,game__appid_Mario Golf Super Rush,-0.2262100469906389
+ACDTR,game__appid_Mario Kart 8 Deluxe,-0.09192290637312889
+ACDTR,game__appid_Mario Party Superstars,-0.2804193720756054
+ACDTR,game__appid_Mario Strikers Battle League,-0.08634722953984986
+ACDTR,game__appid_Mario Tennis Aces,0.00017741696597001932
+ACDTR,game__appid_Mario vs Donkey Kong,-0.05127668197698426
+ACDTR,game__appid_Mario vs Donkey Kong (Demo),-0.18384807876019654
+ACDTR,game__appid_Metroid Dread,-0.05488709951007231
+ACDTR,game__appid_Metroid Prime Remastered,0.11378239515275199
+ACDTR,game__appid_Miitopia,0.052204075448669916
+ACDTR,game__appid_New Pokemon Snap,0.0034546874629059984
+ACDTR,game__appid_New Super Mario Bros U Deluxe,-0.06422860576769286
+ACDTR,game__appid_Nintendo 64 Nintendo Classics,0.0013247835468179633
+ACDTR,game__appid_Nintendo Entertainment System Nintendo Switch Online,0.1524225303726797
+ACDTR,game__appid_Nintendo Switch Sports,0.11675331759805137
+ACDTR,game__appid_Paper Mario The Thousand Year Door,0.03794001316299314
+ACDTR,game__appid_Pikmin 3 Deluxe,-0.17075110972154225
+ACDTR,game__appid_Pikmin 4,-0.22784575053751444
+ACDTR,game__appid_Pikmin 4 (Demo),-0.06757737370795738
+ACDTR,game__appid_Pokemon Brilliant Diamond / Shining Pearl,-0.08392142146234574
+ACDTR,game__appid_Pokemon Cafe ReMix,0.6215390098363506
+ACDTR,game__appid_Pokemon HOME,0.48632341987836425
+ACDTR,game__appid_Pokemon Legends Arceus,0.014675153048366378
+ACDTR,game__appid_Pokemon Lets Go Pikachu / Eevee,0.06850376713170077
+ACDTR,game__appid_Pokemon Mystery Dungeon Rescue Team DX,-0.019636215444083296
+ACDTR,game__appid_Pokemon Quest,-0.15255104094081187
+ACDTR,game__appid_Pokemon Scarlet / Violet,0.09752957846340878
+ACDTR,game__appid_Pokemon Sword / Shield,-0.01828771310807
+ACDTR,game__appid_Pokemon UNITE,0.19477328220664422
+ACDTR,game__appid_Pokken Tournament DX,-0.1634523375330609
+ACDTR,game__appid_Princess Peach Showtime,-0.01983362618129284
+ACDTR,game__appid_Princess Peach Showtime (Demo),-0.3155844626382749
+ACDTR,game__appid_RingFit Adventure,0.23255922767916126
+ACDTR,game__appid_SEGA Genesis Nintendo Switch Online,0.10114070667069755
+ACDTR,game__appid_Shin Megami Tensei V,0.04388468613008933
+ACDTR,game__appid_Splatoon 2,0.22962616664848068
+ACDTR,game__appid_Splatoon 3,0.1252108307373538
+ACDTR,game__appid_Splatoon 3 (Demo | Splatfest World Premiere),-0.14722821490393503
+ACDTR,game__appid_Super Kirby Clash,-0.12086808173224817
+ACDTR,game__appid_Super Mario 3D All Stars,-0.7354359623326661
+ACDTR,game__appid_Super Mario 3D World Bowsers Fury,-0.008910870453526386
+ACDTR,game__appid_Super Mario Bros Wonder,0.30481968252289215
+ACDTR,game__appid_Super Mario Maker 2,0.18508195410798775
+ACDTR,game__appid_Super Mario Odyssey,-0.025722511608381418
+ACDTR,game__appid_Super Mario Party,-0.506612989589584
+ACDTR,game__appid_Super Mario Party Jamboree,-0.48428571776952645
+ACDTR,game__appid_Super Mario RPG,-0.08608742336377076
+ACDTR,game__appid_Super Nintendo Entertainment System Nintendo Classics,0.043552600358571
+ACDTR,game__appid_Super Smash Bros Ultimate,0.22771574985625087
+ACDTR,game__appid_Tetris 99,0.6317603084700683
+ACDTR,game__appid_The Legend of Zelda Breath of the Wild,-0.16146493252074168
+ACDTR,game__appid_The Legend of Zelda Echoes of Wisdom,0.1381762148632021
+ACDTR,game__appid_The Legend of Zelda Links Awakening,-0.09986038171011391
+ACDTR,game__appid_The Legend of Zelda Skyward Sword HD,-0.26047251632665364
+ACDTR,game__appid_The Legend of Zelda Tears of the Kingdom,0.22409975181249722
+ACDTR,game__appid_WarioWare Get It Together,-0.11059717218562519
+ACDTR,game__appid_WarioWare Move It,-0.036166696653795495
+ACDTR,game__appid_Xenoblade Chronicles 3,-0.09536497374921811
+ACDTR,game__appid_Xenoblade Chronicles Definitive Edition,-0.06190200246825563
+ACDTR,game__appid_Yoshis Crafted World,-0.059125174105949564
+ACDTR,game__appid_infrequent_sklearn,-0.24553008698499218
