@@ -1,5 +1,7 @@
 # Coming back is not the same as coming back to play
 
+English · [日本語の概要](README.ja.md)
+
 **What 4,739 real seven-day breaks on Nintendo Switch say about the gap between a returning player and a re-engaged one**
 
 One-page version: **https://geraldine120712.github.io/openplay-pause-return/**
@@ -76,6 +78,11 @@ Splatoon 3's position depends on counting. Unstandardized, 40% of its returns pe
 
 The current headline is the eighth stage of this project. Each stage answered the previous one's weak point, and several conclusions along the way were later revised or withdrawn. They are kept here on purpose.
 
+**Revision record:** [REVISIONS.md](REVISIONS.md). Expand the sections below for the project history, earlier findings, and the original wording of revised or withdrawn claims.
+
+<details>
+<summary>Eight stages: questions, findings and current status</summary>
+
 | # | Stage | Question | What it found at the time | Status now |
 |---|---|---|---|---|
 | 1 | Prediction study ([`steam_v04/`](steam_v04/), [`switch_v05/`](switch_v05/)) | At the moment a 7-day break is confirmed, does anything beyond the game's own recent play predict a return? | Rhythm, other games and weekly timing add **less than 1%**. In 1 of 6 silent Steam weeks the player was on Switch | **Holds** |
@@ -86,6 +93,11 @@ The current headline is the eighth stage of this project. Each stage answered th
 | 6 | Pivot to live service: "story findings are obvious and useless for live ops" ([`live_service/`](live_service/RESULTS.md)) | How long can a player stay silent and still come back, by subtype and named title? | Competitive titles keep the window open longest: Steam PvP 47% back within 30 days after 14 silent days; Switch Smash 58%, Splatoon 3 59%. Story about 22–30% | **Holds as description**. Single-threshold rankings demoted; interval rule, labels and weighting corrected |
 | 7 | Titles that differ from their peers ([`live_service/`](live_service/RESULTS.md#4-titles-that-differ-from-their-peers)) | Which titles behave unlike their own subtype? | Balatro +23, Helldivers 2 +19, PEAK +15 points above peers; Schedule I −14 | **Exploratory**: cases to investigate, about 2 of 41 expected by chance |
 | 8 | Independent audit and review ([`reengagement/`](reengagement/)) | Does a return mean the player is back? | 85% come back within half a year; 29% come back to how they played before | **Current main line** |
+
+</details>
+
+<details>
+<summary>Earlier findings that still stand</summary>
 
 ### Earlier findings that still stand
 
@@ -116,6 +128,11 @@ The current headline is the eighth stage of this project. Each stage answered th
 
 ![Titles minus peers](docs/figures/live_titles_vs_peers.png)
 
+</details>
+
+<details>
+<summary>Claims revised or withdrawn after review</summary>
+
 ### Claims that did not survive, as first written
 
 > *"A short first session after coming back means they're about to leave." The opposite. On Switch, when a returning player's first session in a replayable game is less than half their usual length, they are **3.6 points less likely** to vanish for the next 14 days (95% interval −7.1 to −0.1). Short sessions look like routine check-ins, not disappointment.*
@@ -135,6 +152,8 @@ The current headline is the eighth stage of this project. Each stage answered th
 **Holds, demoted.** The within-title result was reproduced by the audit, but it mostly says that players finish story games.
 
 All corrections, with old and new numbers: [REVISIONS.md](REVISIONS.md).
+
+</details>
 
 ## How it was done
 
