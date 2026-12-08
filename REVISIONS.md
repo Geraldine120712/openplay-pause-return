@@ -1,5 +1,28 @@
 # Revisions
 
+## 2026-12-08: keep the funnel cohort fixed when conditioning on return
+
+- **Problem.** The funnel selected each player's first qualifying break for the return rate, but selected the first *returning* break again for post-return outcomes. It also recalculated player-equal weights among returning events. Those conditional columns therefore described a different population from the rates on the same row.
+- **Correction.** Fix first-break selection and `1 / qualifying breaks per player` weights within each full group before conditioning on return. Keep non-returning cases with zero conditional numerator and denominator. Resolve simultaneous first breaks by `event_id`, independently of outcomes. Resample players from the same full cohort; omit conditional bootstrap draws only if their denominator is zero.
+- **Results.** The open-ended first-break conditional re-engagement share changes from 31.5% to **32.0% [28.6, 35.4]**. Mario Kart 8 Deluxe changes from 27.6% to **27.9%** under player weighting and from 32.0% to **31.7%** under first-break selection. Splatoon 3's first-break point estimate stays 25.6%; its interval is now **[16.3, 35.4]**. Other conditional means, short-visit shares and intervals are updated in `reengagement/outputs/funnel_by_horizon.csv`.
+- **Unchanged.** All unconditional return/re-engagement rates and intervals, including **85.4% / 29.4%** and player-equal **71.8% / 20.5%**, are unchanged. The other five re-engagement output tables, including the **+20.1-point** early/late contrast, reproduce the previous values.
+- **Presentation.** The English README, page metadata and explanatory prose now describe the headline percentages as shares of qualifying breaks. Player-equal rates are explicitly described as averages of players' event proportions, not the percentage of unique players who ever returned.
+- **Rerun.** Downloaded pinned upstream data and verified all raw-file SHA-256 hashes; rebuilt the Steam and Switch event/features tables using the pinned dependency versions. The original re-engagement code reproduced all six committed CSV tables (`rtol=1e-10`, `atol=1e-12`). The corrected analysis was then rerun, and a separate direct group-by calculation agreed with all 27 funnel rows at every horizon (`atol=1e-12`). Regression tests cover outcome-dependent first-break selection, reweighting, ties and undefined conditional rates; the original published funnel failed the consistency check, and the corrected one passes.
+- **Reproduction prerequisite.** The Switch stage previously compared a newly generated Steam gzip file with a historical compressed-file hash. Gzip headers vary between runs. The manifest retains the historical artifact hash and adds a decompressed CSV hash from this verified rebuild; the script checks that content hash for this generated input only. All upstream checksums remain unchanged. Validation accepts differently compressed copies of the same CSV and rejects altered CSV content.
+
+Commands used for the data and corrected analysis:
+
+```sh
+python scripts/download_data.py
+(cd steam_v04 && python analyze_steam.py --source data)
+cp steam_v04/outputs/features.csv.gz switch_v05/data/steam_v04_features.csv.gz
+python switch_v05/analyze.py
+python reengagement/analyze.py
+python -m unittest discover -s reengagement -p 'test_*.py'
+```
+
+Run with `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1`; Python 3.12.16, NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, Matplotlib 3.10.8. Player-level intermediate data remain untracked.
+
 ## December 2026: independent review
 
 Two independent reviews were run in December 2026: an audit that re-ran the analysis package from the same inputs, and a follow-up review. Both re-ran the code from inputs with matching SHA-256 hashes.

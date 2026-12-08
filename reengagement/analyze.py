@@ -29,6 +29,9 @@ Estimands, reported side by side
 - player: each player's breaks in the group share weight 1 (1 / n per break)
 - first:  only each player's first qualifying break in the group, in this
           observation window (not the first break of their life)
+For the funnel, selection and weights are fixed on the full qualifying cohort,
+including when the denominator is restricted to returns. Ties for first break
+are resolved by event_id, independently of the outcome.
 Intervals: percentile intervals over player-cluster resamples.
 """
 from pathlib import Path
@@ -128,19 +131,31 @@ def per_player(codes, n, x):
     return np.bincount(codes, weights=x, minlength=n)
 
 
+def estimand_weights(z):
+    """Select one first break and assign weights before conditioning on outcomes."""
+    nb = z.groupby("pid").pid.transform("size").to_numpy()
+    first_ids = z.sort_values(["t0n", "event_id"]).drop_duplicates("pid").event_id
+    return {"event": np.ones(len(z)), "player": 1 / nb,
+            "first": z.event_id.isin(first_ids).to_numpy(float)}
+
+
 def ratio_stats(z, num_cols, den_col, reps=1000, seed=1):
     """Point estimates and intervals for sum(w*num)/sum(w*den) under the three estimands."""
     out = {}
     codes, n = player_index(z)
-    nb = z.groupby("pid").pid.transform("size").to_numpy()
-    first = (z.t0n == z.groupby("pid").t0n.transform("min")).to_numpy()
     C = boot_counts(n, reps, seed)
-    for est, w in [("event", np.ones(len(z))), ("player", 1 / nb), ("first", first.astype(float))]:
+    for est, w in estimand_weights(z).items():
         den = per_player(codes, n, w * z[den_col].to_numpy(float))
         for c in num_cols:
             num = per_player(codes, n, w * z[c].to_numpy(float))
-            b = (C @ num) / (C @ den)
-            out[(est, c)] = (num.sum() / den.sum(), *np.quantile(b, [.025, .975]))
+            bd = C @ den
+            # A conditional rate is undefined in resamples with no eligible return.
+            ok = bd > 0
+            if den.sum() == 0:
+                out[(est, c)] = (np.nan, np.nan, np.nan)
+            else:
+                b = (C @ num)[ok] / bd[ok]
+                out[(est, c)] = (num.sum() / den.sum(), *np.quantile(b, [.025, .975]))
     return out
 
 
@@ -159,17 +174,19 @@ def funnel(B):
             z[f"reengaged_{h}"] = (ret & z.rec).astype(float)
             cols += [f"returned_{h}", f"reengaged_{h}"]
         st = ratio_stats(z, cols, "one", seed=11)
-        # among returners by day 180
-        r = z[z.returned_180 == 1].reset_index(drop=True).copy()
-        r["one"] = 1.0
-        r["visit1"] = (r.D_post == 1).astype(float)
-        sr = ratio_stats(r, ["D_post", "visit1", "rec"], "one", seed=12)
+        # Condition on return without reselecting first breaks or reweighting players.
+        # Non-returners stay in the cohort with zero numerator and denominator;
+        # use where (not multiplication) because their D_post may be NaN.
+        ret = z.returned_180 == 1
+        z["post_days_returned"] = z.D_post.where(ret, 0.0)
+        z["visit1_returned"] = (ret & (z.D_post == 1)).astype(float)
+        sr = ratio_stats(z, ["post_days_returned", "visit1_returned", "reengaged_180"], "returned_180", seed=12)
         for est in ("event", "player", "first"):
-            row = {"group": name, "estimand": est, "breaks": len(z) if est != "first" else int((z.t0n == z.groupby("pid").t0n.transform("min")).sum()),
+            row = {"group": name, "estimand": est, "breaks": len(z) if est != "first" else z.pid.nunique(),
                    "players": z.pid.nunique()}
             for c in cols:
                 row[c], row[c + "_lo"], row[c + "_hi"] = st[(est, c)]
-            for c, lab in [("D_post", "mean_active_days_after_return"), ("visit1", "short_visit_share"), ("rec", "reengaged_share_of_returners")]:
+            for c, lab in [("post_days_returned", "mean_active_days_after_return"), ("visit1_returned", "short_visit_share"), ("reengaged_180", "reengaged_share_of_returners")]:
                 row[lab], row[lab + "_lo"], row[lab + "_hi"] = sr[(est, c)]
             rows.append(row)
     T = pd.DataFrame(rows)

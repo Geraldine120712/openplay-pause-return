@@ -6,13 +6,13 @@ English · [日本語の概要](README.ja.md)
 
 One-page version: **https://geraldine120712.github.io/openplay-pause-return/**
 
-Live-service dashboards count returning users. In the consented play logs of Open Play, most players who take a week off an open-ended Switch game do come back. But a return is usually not a comeback.
+Live-service dashboards count returning users. In the consented play logs of Open Play, most qualifying breaks from open-ended Switch games end with a return. But a return is usually not a comeback.
 
 ![Came back vs came back to prior frequency; late returns as single visits; titles](docs/figures/reengagement.png)
 
-- **85% come back within half a year; 29% come back to how they played before.** Of 4,739 breaks in open-ended titles (909 players, at least 4 active days in the prior 4 weeks), 85.4% [84.0, 86.7] ended with a return before day 180. Only 29.4% [27.7, 30.9] were followed by two weeks at the player's prior frequency. With each player weighted equally, the figures are 71.8% and 20.5%.
+- **85% of qualifying breaks end with a return within 180 days; 29% are followed by recovery to prior play frequency.** Of 4,739 breaks in open-ended titles (909 players, at least 4 active days in the prior 4 weeks), 85.4% [84.0, 86.7] ended with a return before day 180. Only 29.4% [27.7, 30.9] were followed by two weeks at the player's prior frequency. With each player weighted equally, the figures are 71.8% and 20.5%.
 - **The later the return, the more often it is a single visit.** Comparing the same titles and prior activity, returns after 30–179 days are a one-day visit 47.9% of the time, against 27.8% for returns after 7–13 days (**+20.1 points [+15.9, +23.9]**). They come back to prior frequency 13.6 points less often [−17.3, −9.7].
-- **Titles differ in what happens after the return, not in getting players back.** Mario Kart 8 Deluxe and the Mario Party titles get about 90% of lapsed players back, but only 25–31% of those returns turn into play at the old frequency. Splatoon 3, Animal Crossing and Smash Bros. keep 38–42%.
+- **Titles differ in what happens after the return, not in getting players back.** About 90% of qualifying breaks in Mario Kart 8 Deluxe and the Mario Party titles end with a return, but only 25–31% of those returns turn into play at the old frequency. Splatoon 3, Animal Crossing and Smash Bros. keep 38–42%.
 - **This is the project's eighth stage.** Earlier findings, including a one-year return analysis and silence windows by live-service subtype and title, and the claims withdrawn after an independent review, are kept in [How this project got here](#how-this-project-got-here).
 
 These are associations. They describe what tends to happen, not what a notification or an event would cause.
@@ -33,7 +33,9 @@ Every break in the cohort is observed for at least 194 days afterwards, so the d
 | Came back (each player equal) | 24.6% | 43.0% | 71.8% |
 | Came back to prior frequency (each player equal) | 8.4% | 13.5% | 20.5% |
 
-Between day 30 and day 180, another quarter of breaks see a return, but only 7 points more of them come back to prior frequency. Among everyone who came back before day 180, 36% played on exactly one day in the following two weeks.
+Player-equal rates average each player's proportion of qualifying breaks with the outcome. They are not the percentage of unique players who returned at least once.
+
+Between day 30 and day 180, another quarter of breaks see a return, but only 7 points more of them come back to prior frequency. Among breaks ending with a return before day 180, 36% were followed by exactly one active day in the next two weeks (each break counted once).
 
 Full tables, with intervals and a third estimand (each player's first break): [`reengagement/RESULTS.md`](reengagement/RESULTS.md).
 
@@ -70,7 +72,7 @@ Splatoon 3's position depends on counting. Unstandardized, 40% of its returns pe
 
 | Finding | Supports | Does not support |
 |---|---|---|
-| 85% come back; 29% come back to play | Reporting reactivations and re-engagement as separate KPIs; judging a win-back campaign by the second | Treating a returning-user count as recovered engagement |
+| 85% of breaks end with a return; 29% are followed by recovery to prior frequency | Reporting reactivations and re-engagement as separate KPIs; judging a win-back campaign by the second | Treating a returning-user count as recovered engagement |
 | Late returns are more often single visits | Expecting a long-lapsed cohort to return mostly as visitors; planning what the first session after a long gap offers | "Win-back must happen early". A low natural rate after a long gap says nothing about what an intervention would do; that needs a randomized test |
 | Titles differ in conversion, not in return | Looking at post-return engagement per title before copying a reactivation playbook from one title to another | Ranking titles by design quality: title-level logs cannot tell a party from a PvP session from a check-in |
 
@@ -92,7 +94,7 @@ The current headline is the eighth stage of this project. Each stage answered th
 | 5 | One year out ([`live_service/`](live_service/RESULTS.md)) | Do heavy players come back eventually? | Open-ended **91.7%** vs story **72.0%** within a year (Switch, 8+ prior days) | **Revised**: story 67.4% once the Pokémon titles are labelled correctly |
 | 6 | Pivot to live service: "story findings are obvious and useless for live ops" ([`live_service/`](live_service/RESULTS.md)) | How long can a player stay silent and still come back, by subtype and named title? | Competitive titles keep the window open longest: Steam PvP 47% back within 30 days after 14 silent days; Switch Smash 58%, Splatoon 3 59%. Story about 22–30% | **Holds as description**. Single-threshold rankings demoted; interval rule, labels and weighting corrected |
 | 7 | Titles that differ from their peers ([`live_service/`](live_service/RESULTS.md#4-titles-that-differ-from-their-peers)) | Which titles behave unlike their own subtype? | Balatro +23, Helldivers 2 +19, PEAK +15 points above peers; Schedule I −14 | **Exploratory**: cases to investigate, about 2 of 41 expected by chance |
-| 8 | Independent audit and review ([`reengagement/`](reengagement/)) | Does a return mean the player is back? | 85% come back within half a year; 29% come back to how they played before | **Current main line** |
+| 8 | Independent audit and review ([`reengagement/`](reengagement/)) | Does a return mean the player is back? | 85% of qualifying breaks end with a return within 180 days; 29% are followed by recovery to prior play frequency | **Current main line** |
 
 </details>
 

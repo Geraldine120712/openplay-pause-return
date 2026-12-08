@@ -1,6 +1,6 @@
 """Frozen v05 audit and Switch transport validation. See PROTOCOL.md."""
 from pathlib import Path
-import sys,json,hashlib,datetime
+import sys,json,hashlib,datetime,gzip
 import numpy as np
 import pandas as pd
 sys.path.insert(0,str(Path(__file__).parent/'reference'))
@@ -56,7 +56,13 @@ def nonoverlap(q):
 
 manifest=json.loads((ROOT/'source_manifest.json').read_text())
 assert hashlib.sha256((ROOT/'PROTOCOL.md').read_bytes()).hexdigest()==manifest['protocol_sha256_before_model_run']
-for ent in manifest['inputs']:assert hashlib.sha256((ROOT/'data'/ent['name']).read_bytes()).hexdigest()==ent['sha256']
+for ent in manifest['inputs']:
+    payload=(ROOT/'data'/ent['name']).read_bytes()
+    # Generated gzip headers contain run-specific metadata; verify CSV content.
+    if ent['name']=='steam_v04_features.csv.gz':
+        payload=gzip.decompress(payload); expected=ent['content_sha256']
+    else:expected=ent['sha256']
+    assert hashlib.sha256(payload).hexdigest()==expected,ent['name']
 intake=pd.read_csv(ROOT/'data/survey_intake.csv.gz',low_memory=False).set_index('pid')
 raw=pd.read_csv(ROOT/'data/telemetry_nintendo_raw.csv.gz',low_memory=False)
 for c in ['session_start','session_end','time_of_pull']:raw[c]=pd.to_datetime(raw[c],utc=True).astype('int64')

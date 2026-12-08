@@ -6,7 +6,8 @@
     {
       "name": "steam_v04_features.csv.gz",
       "sha256": "bc4eceaa1d839445439a70429d514293195133000c7102bfc3b2e16cb9a0430d",
-      "bytes": 4168776
+      "bytes": 4168776,
+      "content_sha256": "c8feed55ba06348b07572f32129c374d0e927f27e0c2ab473a3f5b78aa155014"
     },
     {
       "name": "nintendo.csv.gz",
@@ -27,5 +28,6 @@
   "raw_nintendo_url": "https://raw.githubusercontent.com/digital-wellbeing/open-play/7e55b04db889bfc2b2b1df5632271bd048dbe602/data/raw/telemetry_nintendo_raw.csv.gz",
   "initial_protocol_sha256": "074238dac75dfa30c0a3b2aa9aa42e9404fb2f20720f70a137ce01e0373cfef5",
   "quality_amendment_at_utc": "2026-12-01T12:15:07.968942+00:00",
-  "quality_amendment_reason": "Align raw QC to documented upstream >=1 minute activity definition; preserve initial >0 diagnostic run."
+  "quality_amendment_reason": "Align raw QC to documented upstream >=1 minute activity definition; preserve initial >0 diagnostic run.",
+  "generated_input_hash_note": "steam_v04_features.csv.gz: sha256 records the historical compressed artifact; content_sha256 verifies the decompressed CSV regenerated on 2026-12-08 from pinned, hash-verified upstream data. Gzip headers vary between runs."
 }

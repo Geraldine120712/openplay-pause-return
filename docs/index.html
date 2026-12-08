@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Coming back is not the same as coming back to play</title>
-<meta name="description" content="4,739 seven-day breaks on Nintendo Switch: 85% of lapsed players come back within half a year, 29% come back to how they played before.">
+<meta name="description" content="4,739 seven-day breaks on Nintendo Switch: 85% of qualifying breaks end with a return within 180 days; 29% are followed by recovery to prior play frequency.">
 <style>
 :root{--bg:#ffffff;--ink:#191919;--muted:#666666;--rule:#e6e6e6;--accent:#257de0;--panel:#f6f7f9;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--bg:#191919;--ink:#efefef;--muted:#9c9c9c;--rule:#333333;--accent:#338ced;--panel:#222326;color-scheme:dark}}
@@ -40,7 +40,7 @@ footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid 
 <h1>Coming back is not the same as coming back to play</h1>
 <p class="sub">What 4,739 real seven-day breaks on Nintendo Switch say about the gap between a returning player and a re-engaged one</p>
 
-<p class="lead">Live-service dashboards count <b>returning users</b>. In the consented play logs of Open Play, most players who take a week off an open-ended Switch game do come back. But a return is usually not a comeback.</p>
+<p class="lead">Live-service dashboards count <b>returning users</b>. In the consented play logs of Open Play, most qualifying breaks from open-ended Switch games end with a return. But a return is usually not a comeback.</p>
 
 <figure>
   <img src="figures/reengagement.png" alt="Three panels. a: share of breaks with a return rises from 37% by day 14 to 85% by day 180, while the share that came back to prior frequency rises only from 14% to 29%. b: returns after 30 to 179 days are a single visit 48% of the time versus 28% for returns after 7 to 13 days. c: share of returners back to prior frequency by title, highest for Splatoon 3 (42%) and lowest for Mario Party Jamboree (25%).">
@@ -63,7 +63,8 @@ footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid 
 <tr><td>Came back (each player equal)</td><td class="num">24.6%</td><td class="num">43.0%</td><td class="num">71.8%</td></tr>
 <tr><td>Came back to prior frequency (each player equal)</td><td class="num">8.4%</td><td class="num">13.5%</td><td class="num">20.5%</td></tr>
 </table></div>
-<p>Between day 30 and day 180 another quarter of breaks see a return, but only 7 points more of them come back to prior frequency. Of everyone who came back before day 180, 36% played on exactly one day in the following two weeks.</p>
+<p class="note">Player-equal rates average each player's proportion of qualifying breaks with the outcome. They are not the percentage of unique players who returned at least once.</p>
+<p>Between day 30 and day 180 another quarter of breaks see a return, but only 7 points more of them come back to prior frequency. Among breaks ending with a return before day 180, 36% were followed by exactly one active day in the next two weeks (each break counted once).</p>
 
 <h2>Late returns are visits</h2>
 <p>Same titles and prior activity (2,550 returns in 19 title × activity cells, standardized to one mix):</p>
@@ -86,12 +87,12 @@ footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid 
 <tr><td>Switch Sports</td><td class="num">164</td><td class="num">86%</td><td class="num">27% [19, 34]</td><td class="num">48%</td></tr>
 <tr><td>Mario Party Jamboree</td><td class="num">274</td><td class="num">90%</td><td class="num">25% [19, 32]</td><td class="num">44%</td></tr>
 </table></div>
-<p>Almost every title gets about nine in ten lapsed players back; they differ in what happens next. One hypothesis, not tested here: party and casual titles are played on occasions, while Splatoon 3 and Animal Crossing run on their own schedules. Splatoon 3's position depends on counting: with only each player's first break, its unstandardized share falls from 40% to 26%.</p>
+<p>Across the titles shown, 82–90% of qualifying breaks end with a return; post-return activity differs more. One hypothesis, not tested here: party and casual titles are played on occasions, while Splatoon 3 and Animal Crossing run on their own schedules. Splatoon 3's position depends on counting: with only each player's first break, its unstandardized share falls from 40% to 26%.</p>
 
 <h2>What it means for a live-ops team</h2>
 <div class="table-wrap"><table>
 <tr><th>Finding</th><th>Supports</th><th>Does not support</th></tr>
-<tr><td>85% come back; 29% come back to play</td><td>Separate KPIs for reactivation and re-engagement; judging win-back by the second</td><td>Reading a returning-user count as recovered engagement</td></tr>
+<tr><td>85% of breaks end with a return; 29% are followed by recovery to prior frequency</td><td>Separate KPIs for reactivation and re-engagement; judging win-back by the second</td><td>Reading a returning-user count as recovered engagement</td></tr>
 <tr><td>Late returns are more often single visits</td><td>Expecting long-lapsed cohorts to return mostly as visitors; planning what the first session after a long gap offers</td><td>"Win-back must happen early": a low natural rate says nothing about what an intervention would do</td></tr>
 <tr><td>Titles differ in conversion, not return</td><td>Checking post-return engagement per title before copying a reactivation playbook</td><td>Ranking titles by design quality from title-level logs</td></tr>
 </table></div>
@@ -107,7 +108,7 @@ footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid 
 <tr><td>5</td><td>Do heavy players come back within a year?</td><td>Open-ended 91.7% vs story 72.0% (Switch)</td><td><b>Revised</b>: story 67.4% after label fixes</td></tr>
 <tr><td>6</td><td>How long can players stay silent and still come back, by live-service subtype and title?</td><td>Competitive titles longest: Steam PvP 47%, Smash 58%, Splatoon 3 59% back within 30 days after 14 silent days; story 22–30%</td><td><b>Holds as description</b>; single thresholds demoted, weighting fixed</td></tr>
 <tr><td>7</td><td>Which titles differ from their own genre?</td><td>Balatro +23, Helldivers 2 +19, PEAK +15 points; Schedule I −14</td><td><b>Exploratory</b> cases</td></tr>
-<tr><td>8</td><td>Does a return mean the player is back?</td><td>85% come back; 29% come back to play</td><td><b>Current main line</b></td></tr>
+<tr><td>8</td><td>Does a return mean the player is back?</td><td>85% of breaks end with a return; 29% are followed by recovery to prior frequency</td><td><b>Current main line</b></td></tr>
 </table></div>
 <figure>
   <img src="figures/live_subtypes.png" alt="Return within 30 days after 14 days of silence, by live-service subtype, heavy players. Competitive subtypes are highest on both platforms; story games lowest.">

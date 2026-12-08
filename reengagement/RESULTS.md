@@ -21,15 +21,25 @@ Nintendo Switch, Open Play. Exploratory and descriptive. Everything here is asso
 
 Among breaks that ended with a return before day 180 (each break counted once):
 - **35.7% [33.8, 37.8] were a short visit**: one active day in the 14 days after.
-- 34.4% [32.8, 36.1] came back to prior frequency.
+- 34.4% [32.9, 36.1] came back to prior frequency.
 - The mean was 3.26 [3.12, 3.40] active days out of 14.
 
 Story / campaign titles in the same cohort (3,408 breaks, 801 players): 65.0% [62.8, 67.4] came back by day 180 and 20.5% [18.9, 22.1] came back to prior frequency.
 
 The three estimands answer different questions:
 - **Each break** is what an operator counting lapse events sees.
-- **Each player equal** asks what happens to a typical player. Players who pause and return often weigh less here, so every rate is lower.
+- **Each player equal** averages the outcome proportion within each player, giving all players the same total weight across their qualifying breaks. It is not the proportion of unique players who ever returned. All four headline rates are lower under this weighting.
 - **First qualifying break** is the first break in this observation window, not the first of a player's life.
+
+First-break selection and weights are fixed on the full qualifying cohort within each group, before conditioning on return. Ties for first break are resolved by `event_id`. Conditional shares retain these choices, so the re-engaged share among returns equals the re-engagement rate divided by the return rate under each estimand. Confidence intervals resample players from that same full cohort.
+
+Conditional re-engagement among returns before day 180, retaining the original cohort selection and weights:
+
+| Estimand | Re-engaged share among returns (95% interval) |
+|---|---|
+| Each break | 34.4% [32.9, 36.1] |
+| Each player equal | 28.5% [26.7, 30.4] |
+| First qualifying break per player | 32.0% [28.6, 35.4] |
 
 The gap between "came back" and "came back to prior frequency" is large under all three.
 
@@ -89,15 +99,15 @@ The safe statement: *across players*, how often someone played before a break te
 
 The full table, including smaller titles, is in the CSV.
 
-Almost every open-ended title gets 86–90% of its lapsed players back. They differ in what happens next:
+Among the open-ended titles shown, 82–90% of qualifying breaks end with a return. They differ in what happens next:
 - **Mario Kart 8 Deluxe** and the party and sports titles get the most returns and the most single visits.
 - **Splatoon 3, Animal Crossing and Smash** keep a larger share of their returners.
 
 Hypotheses only. Party and casual titles may be played on occasions such as visitors, holidays or a group, while Splatoon 3 and Animal Crossing have their own schedules (seasons, daily loops). That is testable against calendar dates and holiday weeks, but this table does not test it.
 
 Caveats:
-- The order is not stable for every title under every estimand. Unstandardized, Splatoon 3's re-engaged share of returners is 39.5% per break, but 25.6% [15.9, 35.4] when only each player's first qualifying break counts (`funnel_by_horizon.csv`; 103 players). A minority of its players pause and return many times.
-- Mario Kart 8 Deluxe stays low under all three estimands: 33.3% per break, 27.6% per player, 32.0% first break, all unstandardized.
+- The order is not stable for every title under every estimand. Unstandardized, Splatoon 3's re-engaged share of returners is 39.5% per break, but 25.6% [16.3, 35.4] when only each player's first qualifying break counts (`funnel_by_horizon.csv`; 103 players). A minority of its players pause and return many times.
+- Mario Kart 8 Deluxe stays low under all three estimands: 33.3% per break, 27.9% per player, 31.7% first break, all unstandardized.
 - Title-level logs cannot tell apart finishing a game, PvP, a party, a check-in, satisfaction or disappointment.
 
 ## 5. First session after a return: the answer depends on the endpoint
