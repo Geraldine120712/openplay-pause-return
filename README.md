@@ -203,4 +203,4 @@ The data are not included here. Open Play data are released under CC0 with **a c
 
 ## Use of generative AI
 
-Generative AI (ChatGPT, Claude, Gemini) was used for implementing, reviewing, and documenting the code. The research questions, analysis decisions, interpretation of results, and limitations are my own.
+Generative AI was used for implementing, reviewing, and documenting the code. The research questions, analysis decisions, interpretation of results, and limitations are my own.
